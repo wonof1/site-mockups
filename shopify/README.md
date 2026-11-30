@@ -9,7 +9,7 @@ The live store is https://wonof1.com, hosted by Shopify. The existing React desi
 - `media-inventory.json` lists the local media used by the storefront. `media-map.json` records their uploaded Shopify CDN URLs. Add new uploads to the map before rebuilding. Original Shopify product images remain on their existing CDN URLs.
 - The image JSX adapter adds intrinsic dimensions from the media metadata in both server and browser rendering.
 - `password/` is the source for the native Shopify password page. Shopify validates the password server-side; there is no password embedded in the bundle. The page leads with Shopify's native password form as an always-visible early access code field. Below it, a secondary email form submits to the existing Kit form (9810222) for visitors without a code. No subscriber migration or email campaign was performed.
-- `legal-pages.json` contains the existing policies ported to Shopify pages, with the hosting and newsletter-provider descriptions updated for this deployment.
+- `legal-pages.json` is the source for the Privacy Policy and Terms pages on Shopify (`/pages/privacy` and `/pages/terms`). They cover the storefront, early access, the email list and its first-order offer, orders, shipping, and refunds for faulty, damaged or wrong items. Updating this file does not change the live pages; copy the body into the matching Shopify page.
 
 ## Deployment
 

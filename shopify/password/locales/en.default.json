@@ -1,6 +1,7 @@
 {
   "wo1_entry": {
     "password": "Early access code",
+    "password_placeholder": "Enter your code",
     "email": "Email address",
     "join": "Join the list",
     "success": "Thank you. You’re on the list."

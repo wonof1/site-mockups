@@ -61,6 +61,9 @@ await writeFile(path.join(out,'layout/wo1.liquid'),`<!doctype html>
 </head><body>{{ content_for_layout }}<script src="{{ 'wo1-storefront.js' | asset_url }}" defer></script></body></html>\n`);
 await writeFile(path.join(out,'sections/wo1-storefront.liquid'),`{% liquid
   assign entry = page.handle | default: 'home'
+  if product != blank
+    assign entry = product.handle | prepend: 'shop-'
+  endif
   assign route = '/'
   case entry
 ${pages.map(p=>`    when '${p.handle}'\n      assign route = '${p.route}'`).join('\n')}
@@ -73,6 +76,6 @@ ${pages.map(p=>`{%- when '${p.handle}' -%}{% render 'wo1-${p.handle}' %}`).join(
 {%- endcase -%}
 </div>
 {% schema %}{"name":"WO1 storefront","settings":[]}{% endschema %}\n`);
-for(const p of ['index','page.wo1'])await writeFile(path.join(out,'templates',p+'.json'),JSON.stringify({layout:'wo1',sections:{main:{type:'wo1-storefront'}},order:['main']},null,2)+'\n');
+for(const p of ['index','page.wo1','product.wo1'])await writeFile(path.join(out,'templates',p+'.json'),JSON.stringify({layout:'wo1',sections:{main:{type:'wo1-storefront'}},order:['main']},null,2)+'\n');
 for(const dir of ['layout','sections','templates','locales'])await cp(path.join(root,'shopify/password',dir),path.join(out,dir),{recursive:true});
 console.log(`Built Shopify theme: ${pages.length} rendered routes; ${inventory.length} Shopify-hosted media assets.`);

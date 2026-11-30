@@ -8,6 +8,7 @@ import { MobileMenu } from "./MobileMenu";
 import { InstagramFeed } from "./InstagramFeed";
 import { backImage, catalogue, departments, departmentCategories, departmentProducts, formatPrice, isDepartment, type Department, type Product, type Variant } from "./catalog";
 import { PurchaseOptions } from "./PurchaseOptions";
+import { CartLink } from "./CartLink";
 import type { BuyOption } from "./shopify";
 import { ClothingRail } from "./ClothingRail";
 import { HangerRail } from "./HangerRail";
@@ -127,13 +128,14 @@ export default function Storefront({ buyOptions = [] }: { buyOptions?: BuyOption
         <Photo src={colour.image} alt={altText(p, colour, back ? "front" : undefined)} />
         {back && <Photo className="card-back" src={back} alt="" />}
       </Link>
-      <h2><Link href={url(p, dept)}>{tank ? "Women’s Cross-Back Tank" : p.name}</Link></h2>
+      <h2><Link href={url(p, dept)}>{p.name}</Link></h2>
+      <p className="card-category">{p.categoryLabel}</p>
       <p className="card-price">{formatPrice(p.price)}</p>
       <p className="card-colour">{colour.name}<span aria-hidden="true"> · </span>{p.variants.length} colours</p>
       {tank ? <div className="treatment-options" role="group" aria-label="Tank logo">{["w03", "w04"].map(id => <button key={id} aria-pressed={logoStyle === id} onClick={() => {
         const next = catalogue.find(item => item.styleId === id)!;
         setSelected(state => ({ ...state, tankLogo: id === "w04" ? 1 : 0, [next.id]: Math.max(0, next.variants.findIndex(v => v.name === colour.name)) }));
-      }}>{id === "w03" ? "WON OF ONE" : "WO1"}</button>)}</div> : p.treatment && <p className="card-treatment">{p.treatment.mark}</p>}
+      }}>{id === "w03" ? "Wordmark" : "Logo"}</button>)}</div> : null}
       {swatches(p)}
     </article>;
   }
@@ -190,7 +192,7 @@ export default function Storefront({ buyOptions = [] }: { buyOptions?: BuyOption
         <div className="product-title">
           <Link className="product-back" href={returnTo}>{returnLabel}</Link>
           <h1>{p.name}</h1>
-          {p.treatment && <p className="product-treatment">{p.treatment.detail}</p>}
+          <p className="product-category">{p.categoryLabel}</p>
         </div>
         <div className="gallery-stage">
           <button className={`gallery${enlarged ? " enlarged" : ""}`} onClick={() => setEnlarged(!enlarged)} aria-label={`${enlarged ? "Reduce" : "Enlarge"} ${p.name}`} aria-pressed={enlarged}>
@@ -232,7 +234,7 @@ export default function Storefront({ buyOptions = [] }: { buyOptions?: BuyOption
           e.preventDefault();
           transitionHome(() => router.push("/#top", { scroll: false }));
         }
-      }}><Photo src={assets.logo} alt="WON OF ONE" eager /></Link><nav className="edition-nav" onPointerEnter={() => setOpen(null)}><Link href="/unisex">Unisex</Link></nav></header>
+      }}><Photo src={assets.logo} alt="WON OF ONE" eager /></Link><nav className="edition-nav" onPointerEnter={() => setOpen(null)}><Link href="/unisex">Unisex</Link><CartLink /></nav></header>
       <div ref={menu} id="menu" className="menu" hidden={!open || open === "all"} onClick={() => setOpen(null)}>{(open === "all" ? departments : open ? [open] : []).map(d => <nav key={d} aria-label={`${title(d)} categories`}>{open === "all" && <strong><Link href={`/${d}`}>{title(d)}</Link></strong>}<Link href={`/${d}`}>Shop all {d}</Link>{departmentCategories(d).map(c => <Link key={c} href={categoryUrl(d, c)}>{c}</Link>)}</nav>)}</div>
       <MobileMenu open={open === "all"} close={closeMenu} groups={departments.map(d => ({ label: title(d), href: `/${d}`, links: departmentCategories(d).map(c => ({ label: c, href: categoryUrl(d, c) })) }))} />
     </div>

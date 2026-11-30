@@ -35,7 +35,7 @@ function App() {
         const colourIndex=names.findIndex((n:string)=>/^(color|colour)$/i.test(n));
         const sizeIndex=names.findIndex((n:string)=>/^size$/i.test(n));
         if(colourIndex<0||sizeIndex<0||(window as unknown as {Shopify?:{currency?:{active?:string}}}).Shopify?.currency?.active!=='CAD')return [];
-        return p.variants.filter((v:{available:boolean;price:number})=>v.available&&v.price===item.price).map((v:{id:number;options:string[]})=>({colour:v.options[colourIndex],size:v.options[sizeIndex],href:`/cart/${v.id}:1`}));
+        return p.variants.filter((v:{available:boolean;price:number})=>v.available&&v.price===item.price).map((v:{id:number;options:string[]})=>({colour:v.options[colourIndex],size:v.options[sizeIndex],href:`/cart/${v.id}:1`,variantId:v.id}));
       }).then(options=>setPurchase({path,options})).catch(error=>{if(error.name!=='AbortError')setPurchase({path,options:[]})});
     return()=>controller.abort();
   },[path]);

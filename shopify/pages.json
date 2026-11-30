@@ -16,77 +16,77 @@
   },
   {
     "handle": "shop-men-s-athletic-t-shirt",
-    "title": "Men’s Athletic T-Shirt",
+    "title": "Won Of One Performance T-Shirt",
     "route": "/product/men/men-s-athletic-t-shirt"
   },
   {
     "handle": "shop-men-s-athletic-shorts-won-of-one",
-    "title": "Men’s Athletic Shorts — WON OF ONE",
+    "title": "Won Of One Performance Shorts - Wordmark",
     "route": "/product/men/men-s-athletic-shorts-won-of-one"
   },
   {
     "handle": "shop-men-s-athletic-shorts-wo1",
-    "title": "Men’s Athletic Shorts — WO1",
+    "title": "Won Of One Performance Shorts - Logo",
     "route": "/product/men/men-s-athletic-shorts-wo1"
   },
   {
     "handle": "shop-men-s-compression-shorts",
-    "title": "Men’s Compression Shorts",
+    "title": "Won Of One Compression Shorts",
     "route": "/product/men/men-s-compression-shorts"
   },
   {
     "handle": "shop-men-s-quarter-zip-drop-shoulder-sweatshirt",
-    "title": "Men’s Quarter-Zip Drop Shoulder Sweatshirt",
+    "title": "Won Of One Quarter-Zip Sweatshirt",
     "route": "/product/men/men-s-quarter-zip-drop-shoulder-sweatshirt"
   },
   {
     "handle": "shop-women-s-athletic-t-shirt",
-    "title": "Women’s Athletic T-Shirt",
+    "title": "Won Of One Performance T-Shirt",
     "route": "/product/women/women-s-athletic-t-shirt"
   },
   {
     "handle": "shop-women-s-cropped-athletic-t-shirt",
-    "title": "Women’s Cropped Athletic T-Shirt",
+    "title": "Won Of One Cropped Performance Tee",
     "route": "/product/women/women-s-cropped-athletic-t-shirt"
   },
   {
     "handle": "shop-women-s-cross-back-tank-won-of-one",
-    "title": "Women’s Cross-Back Tank — WON OF ONE",
+    "title": "Won Of One Cross-Back Tank - Wordmark",
     "route": "/product/women/women-s-cross-back-tank-won-of-one"
   },
   {
     "handle": "shop-women-s-cross-back-tank-wo1",
-    "title": "Women’s Cross-Back Tank — WO1",
+    "title": "Won Of One Cross-Back Tank - Logo",
     "route": "/product/women/women-s-cross-back-tank-wo1"
   },
   {
     "handle": "shop-women-s-wide-leg-sweatpants",
-    "title": "Women’s Wide-Leg Sweatpants",
+    "title": "Won Of One Wide-Leg Sweatpants",
     "route": "/product/women/women-s-wide-leg-sweatpants"
   },
   {
     "handle": "shop-women-s-full-zip-sports-jacket",
-    "title": "Women’s Full-Zip Sports Jacket",
+    "title": "Won Of One Full-Zip Jacket",
     "route": "/product/women/women-s-full-zip-sports-jacket"
   },
   {
     "handle": "shop-women-s-lycra-yoga-flared-leggings",
-    "title": "Women’s Lycra Yoga Flared Leggings",
+    "title": "Won Of One Flared Leggings",
     "route": "/product/women/women-s-lycra-yoga-flared-leggings"
   },
   {
     "handle": "shop-women-s-lycra-high-waisted-leggings",
-    "title": "Women’s Lycra High-Waisted Leggings",
+    "title": "Won Of One High-Waisted Leggings",
     "route": "/product/women/women-s-lycra-high-waisted-leggings"
   },
   {
     "handle": "shop-essential-sorona-boxy-t-shirt",
-    "title": "Boxy T-Shirt — WO1",
+    "title": "Won Of One Casual Tee - Logo",
     "route": "/product/unisex/essential-sorona-boxy-t-shirt"
   },
   {
     "handle": "shop-unisex-sorona-boxy-t-shirt",
-    "title": "Boxy T-Shirt — WON OF ONE",
+    "title": "Won Of One Casual Tee - Wordmark",
     "route": "/product/unisex/unisex-sorona-boxy-t-shirt"
   }
 ]

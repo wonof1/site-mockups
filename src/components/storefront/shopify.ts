@@ -15,7 +15,7 @@ type Variant = {
   selectedOptions: { name: string; value: string }[];
   price: { amount: string; currencyCode: string };
 };
-export type BuyOption = { colour: string; size: string; href: string };
+export type BuyOption = { colour: string; size: string; href: string; variantId?: number };
 
 export async function buyingOptions(handle: string, priceMinor: number): Promise<BuyOption[]> {
   const token = process.env.SHOPIFY_STOREFRONT_ACCESS_TOKEN;

@@ -6,7 +6,7 @@ export function shopifyUrl(href: string) {
   const u = new URL(href, 'https://wonof1.com');
   const parts = u.pathname.split('/').filter(Boolean);
   if (parts[0] === 'product' && parts[2]) {
-    u.pathname = '/pages/shop-' + parts[2];
+    u.pathname = '/products/' + parts[2];
     u.searchParams.set('department', parts[1]);
   } else if (['men', 'women', 'unisex'].includes(parts[0])) {
     u.pathname = '/pages/' + parts[0];

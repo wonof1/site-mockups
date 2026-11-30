@@ -1,0 +1,11 @@
+{
+  "layout": "wo1",
+  "sections": {
+    "main": {
+      "type": "wo1-storefront"
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

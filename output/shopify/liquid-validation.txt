@@ -1,0 +1,330 @@
+## Validation Summary
+
+**Overall Status:** ⚠️ VALID (with warnings)
+**Total Files:** 28
+
+## Detailed Results
+
+### File 1
+**Artifact ID:** wo1-shopify-storefront
+**Revision:** 4
+*Use same ID & increment revision when retrying on an improvement of this artifact*
+
+**Status:** ✅ SUCCESS
+**Details:** layout/password.liquid passed all checks.
+
+### File 2
+**Artifact ID:** wo1-shopify-storefront
+**Revision:** 4
+*Use same ID & increment revision when retrying on an improvement of this artifact*
+
+**Status:** ⚠️ INFORM
+**Details:** layout/wo1.liquid passed all checks (with non-error findings):
+WARNING [line 8, col 24]: Asset should be served by the Shopify CDN for better performance.
+WARNING [line 8, col 83]: Asset should be served by the Shopify CDN for better performance.
+WARNING [line 9, col 7]: Asset should be served by the Shopify CDN for better performance.
+
+### File 3
+**Artifact ID:** wo1-shopify-storefront
+**Revision:** 4
+*Use same ID & increment revision when retrying on an improvement of this artifact*
+
+**Status:** ✅ SUCCESS
+**Details:** sections/wo1-legal.liquid passed all checks.
+
+### File 4
+**Artifact ID:** wo1-shopify-storefront
+**Revision:** 4
+*Use same ID & increment revision when retrying on an improvement of this artifact*
+
+**Status:** ✅ SUCCESS
+**Details:** sections/wo1-password.liquid passed all checks.
+
+### File 5
+**Artifact ID:** wo1-shopify-storefront
+**Revision:** 4
+*Use same ID & increment revision when retrying on an improvement of this artifact*
+
+**Status:** ✅ SUCCESS
+**Details:** sections/wo1-storefront.liquid passed all checks.
+
+### File 6
+**Artifact ID:** wo1-shopify-storefront
+**Revision:** 4
+*Use same ID & increment revision when retrying on an improvement of this artifact*
+
+**Status:** ⚠️ INFORM
+**Details:** snippets/wo1-home.liquid passed all checks (with non-error findings):
+WARNING [line 1, col 88]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 214]: For better performance, prefer using the preload argument of the image_tag filter
+
+### File 7
+**Artifact ID:** wo1-shopify-storefront
+**Revision:** 4
+*Use same ID & increment revision when retrying on an improvement of this artifact*
+
+**Status:** ⚠️ INFORM
+**Details:** snippets/wo1-men.liquid passed all checks (with non-error findings):
+WARNING [line 1, col 88]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 3610]: Use routes object {{ routes.root_url }} instead of hardcoding /
+
+### File 8
+**Artifact ID:** wo1-shopify-storefront
+**Revision:** 4
+*Use same ID & increment revision when retrying on an improvement of this artifact*
+
+**Status:** ⚠️ INFORM
+**Details:** snippets/wo1-shop-essential-sorona-boxy-t-shirt.liquid passed all checks (with non-error findings):
+WARNING [line 1, col 88]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 214]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 363]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 511]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 661]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 4208]: Use routes object {{ routes.root_url }} instead of hardcoding /
+
+### File 9
+**Artifact ID:** wo1-shopify-storefront
+**Revision:** 4
+*Use same ID & increment revision when retrying on an improvement of this artifact*
+
+**Status:** ⚠️ INFORM
+**Details:** snippets/wo1-shop-men-s-athletic-shorts-wo1.liquid passed all checks (with non-error findings):
+WARNING [line 1, col 88]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 214]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 358]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 3906]: Use routes object {{ routes.root_url }} instead of hardcoding /
+
+### File 10
+**Artifact ID:** wo1-shopify-storefront
+**Revision:** 4
+*Use same ID & increment revision when retrying on an improvement of this artifact*
+
+**Status:** ⚠️ INFORM
+**Details:** snippets/wo1-shop-men-s-athletic-shorts-won-of-one.liquid passed all checks (with non-error findings):
+WARNING [line 1, col 88]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 214]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 368]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 523]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 650]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 4174]: Use routes object {{ routes.root_url }} instead of hardcoding /
+
+### File 11
+**Artifact ID:** wo1-shopify-storefront
+**Revision:** 4
+*Use same ID & increment revision when retrying on an improvement of this artifact*
+
+**Status:** ⚠️ INFORM
+**Details:** snippets/wo1-shop-men-s-athletic-t-shirt.liquid passed all checks (with non-error findings):
+WARNING [line 1, col 88]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 214]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 358]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 501]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 646]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 791]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 943]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 4492]: Use routes object {{ routes.root_url }} instead of hardcoding /
+
+### File 12
+**Artifact ID:** wo1-shopify-storefront
+**Revision:** 4
+*Use same ID & increment revision when retrying on an improvement of this artifact*
+
+**Status:** ⚠️ INFORM
+**Details:** snippets/wo1-shop-men-s-compression-shorts.liquid passed all checks (with non-error findings):
+WARNING [line 1, col 88]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 214]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 3753]: Use routes object {{ routes.root_url }} instead of hardcoding /
+
+### File 13
+**Artifact ID:** wo1-shopify-storefront
+**Revision:** 4
+*Use same ID & increment revision when retrying on an improvement of this artifact*
+
+**Status:** ⚠️ INFORM
+**Details:** snippets/wo1-shop-men-s-quarter-zip-drop-shoulder-sweatshirt.liquid passed all checks (with non-error findings):
+WARNING [line 1, col 88]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 214]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 3753]: Use routes object {{ routes.root_url }} instead of hardcoding /
+
+### File 14
+**Artifact ID:** wo1-shopify-storefront
+**Revision:** 4
+*Use same ID & increment revision when retrying on an improvement of this artifact*
+
+**Status:** ⚠️ INFORM
+**Details:** snippets/wo1-shop-unisex-sorona-boxy-t-shirt.liquid passed all checks (with non-error findings):
+WARNING [line 1, col 88]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 214]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 368]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 3919]: Use routes object {{ routes.root_url }} instead of hardcoding /
+
+### File 15
+**Artifact ID:** wo1-shopify-storefront
+**Revision:** 4
+*Use same ID & increment revision when retrying on an improvement of this artifact*
+
+**Status:** ⚠️ INFORM
+**Details:** snippets/wo1-shop-women-s-athletic-t-shirt.liquid passed all checks (with non-error findings):
+WARNING [line 1, col 88]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 214]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 364]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 513]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 4057]: Use routes object {{ routes.root_url }} instead of hardcoding /
+
+### File 16
+**Artifact ID:** wo1-shopify-storefront
+**Revision:** 4
+*Use same ID & increment revision when retrying on an improvement of this artifact*
+
+**Status:** ⚠️ INFORM
+**Details:** snippets/wo1-shop-women-s-cropped-athletic-t-shirt.liquid passed all checks (with non-error findings):
+WARNING [line 1, col 88]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 214]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 3757]: Use routes object {{ routes.root_url }} instead of hardcoding /
+
+### File 17
+**Artifact ID:** wo1-shopify-storefront
+**Revision:** 4
+*Use same ID & increment revision when retrying on an improvement of this artifact*
+
+**Status:** ⚠️ INFORM
+**Details:** snippets/wo1-shop-women-s-cross-back-tank-wo1.liquid passed all checks (with non-error findings):
+WARNING [line 1, col 88]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 214]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 359]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 503]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 4042]: Use routes object {{ routes.root_url }} instead of hardcoding /
+
+### File 18
+**Artifact ID:** wo1-shopify-storefront
+**Revision:** 4
+*Use same ID & increment revision when retrying on an improvement of this artifact*
+
+**Status:** ⚠️ INFORM
+**Details:** snippets/wo1-shop-women-s-cross-back-tank-won-of-one.liquid passed all checks (with non-error findings):
+WARNING [line 1, col 88]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 214]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 3753]: Use routes object {{ routes.root_url }} instead of hardcoding /
+
+### File 19
+**Artifact ID:** wo1-shopify-storefront
+**Revision:** 4
+*Use same ID & increment revision when retrying on an improvement of this artifact*
+
+**Status:** ⚠️ INFORM
+**Details:** snippets/wo1-shop-women-s-full-zip-sports-jacket.liquid passed all checks (with non-error findings):
+WARNING [line 1, col 88]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 214]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 359]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 503]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 4042]: Use routes object {{ routes.root_url }} instead of hardcoding /
+
+### File 20
+**Artifact ID:** wo1-shopify-storefront
+**Revision:** 4
+*Use same ID & increment revision when retrying on an improvement of this artifact*
+
+**Status:** ⚠️ INFORM
+**Details:** snippets/wo1-shop-women-s-lycra-high-waisted-leggings.liquid passed all checks (with non-error findings):
+WARNING [line 1, col 88]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 214]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 3753]: Use routes object {{ routes.root_url }} instead of hardcoding /
+
+### File 21
+**Artifact ID:** wo1-shopify-storefront
+**Revision:** 4
+*Use same ID & increment revision when retrying on an improvement of this artifact*
+
+**Status:** ⚠️ INFORM
+**Details:** snippets/wo1-shop-women-s-lycra-yoga-flared-leggings.liquid passed all checks (with non-error findings):
+WARNING [line 1, col 88]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 214]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 3753]: Use routes object {{ routes.root_url }} instead of hardcoding /
+
+### File 22
+**Artifact ID:** wo1-shopify-storefront
+**Revision:** 4
+*Use same ID & increment revision when retrying on an improvement of this artifact*
+
+**Status:** ⚠️ INFORM
+**Details:** snippets/wo1-shop-women-s-wide-leg-sweatpants.liquid passed all checks (with non-error findings):
+WARNING [line 1, col 88]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 214]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 3753]: Use routes object {{ routes.root_url }} instead of hardcoding /
+
+### File 23
+**Artifact ID:** wo1-shopify-storefront
+**Revision:** 4
+*Use same ID & increment revision when retrying on an improvement of this artifact*
+
+**Status:** ⚠️ INFORM
+**Details:** snippets/wo1-unisex.liquid passed all checks (with non-error findings):
+WARNING [line 1, col 88]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 3610]: Use routes object {{ routes.root_url }} instead of hardcoding /
+
+### File 24
+**Artifact ID:** wo1-shopify-storefront
+**Revision:** 4
+*Use same ID & increment revision when retrying on an improvement of this artifact*
+
+**Status:** ⚠️ INFORM
+**Details:** snippets/wo1-women.liquid passed all checks (with non-error findings):
+WARNING [line 1, col 88]: For better performance, prefer using the preload argument of the image_tag filter
+WARNING [line 1, col 3610]: Use routes object {{ routes.root_url }} instead of hardcoding /
+
+### File 25
+**Artifact ID:** wo1-shopify-storefront
+**Revision:** 4
+*Use same ID & increment revision when retrying on an improvement of this artifact*
+
+**Status:** ✅ SUCCESS
+**Details:** templates/index.json passed all checks.
+
+### File 26
+**Artifact ID:** wo1-shopify-storefront
+**Revision:** 4
+*Use same ID & increment revision when retrying on an improvement of this artifact*
+
+**Status:** ✅ SUCCESS
+**Details:** templates/page.wo1-legal.json passed all checks.
+
+### File 27
+**Artifact ID:** wo1-shopify-storefront
+**Revision:** 4
+*Use same ID & increment revision when retrying on an improvement of this artifact*
+
+**Status:** ✅ SUCCESS
+**Details:** templates/page.wo1.json passed all checks.
+
+### File 28
+**Artifact ID:** wo1-shopify-storefront
+**Revision:** 4
+*Use same ID & increment revision when retrying on an improvement of this artifact*
+
+**Status:** ✅ SUCCESS
+**Details:** templates/password.json passed all checks.
+
+
+(node:25548) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:25548) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+Failed to setup with the following error: request to https://raw.githubusercontent.com/Shopify/theme-liquid-docs/main/data/latest.json failed, reason: getaddrinfo ENOTFOUND raw.githubusercontent.com
+Loaded resource from /Users/kepler/Library/Caches/theme-liquid-docs-nodejs/manifest_theme.json
+Loaded schema from /Users/kepler/Library/Caches/theme-liquid-docs-nodejs/translations.json
+Loaded schema from /Users/kepler/Library/Caches/theme-liquid-docs-nodejs/section.json
+Loaded schema from /Users/kepler/Library/Caches/theme-liquid-docs-nodejs/theme_block.json
+Loaded schema from /Users/kepler/Library/Caches/theme-liquid-docs-nodejs/theme_settings.json
+Loaded schema from /Users/kepler/Library/Caches/theme-liquid-docs-nodejs/strict_settings.json
+Loaded schema from /Users/kepler/Library/Caches/theme-liquid-docs-nodejs/default_setting_values.json
+Loaded schema from /Users/kepler/Library/Caches/theme-liquid-docs-nodejs/app_block_entry.json
+Loaded schema from /Users/kepler/Library/Caches/theme-liquid-docs-nodejs/setting.json
+Loaded schema from /Users/kepler/Library/Caches/theme-liquid-docs-nodejs/theme_block_entry.json
+Loaded schema from /Users/kepler/Library/Caches/theme-liquid-docs-nodejs/preset.json
+Loaded schema from /Users/kepler/Library/Caches/theme-liquid-docs-nodejs/settings.json
+Loaded schema from /Users/kepler/Library/Caches/theme-liquid-docs-nodejs/targetted_block_entry.json
+Loaded schema from /Users/kepler/Library/Caches/theme-liquid-docs-nodejs/local_block_entry.json
+Loaded schema from /Users/kepler/Library/Caches/theme-liquid-docs-nodejs/preset_blocks.json
+Loaded resource from /Users/kepler/Library/Caches/theme-liquid-docs-nodejs/tags.json
+Loaded resource from /Users/kepler/Library/Caches/theme-liquid-docs-nodejs/filters.json
+Loaded resource from /Users/kepler/Library/Caches/theme-liquid-docs-nodejs/shopify_system_translations.json
+Loaded resource from /Users/kepler/Library/Caches/theme-liquid-docs-nodejs/objects.json

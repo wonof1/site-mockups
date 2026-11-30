@@ -1,0 +1,552 @@
+[
+  {
+    "path": "/storefront/court.jpg",
+    "filename": "wo1-store-court.jpg",
+    "bytes": 241014
+  },
+  {
+    "path": "/storefront/hanger-rotations/m01-black-back.webp",
+    "filename": "wo1-store-hanger-rotations-m01-black-back.webp",
+    "bytes": 7196
+  },
+  {
+    "path": "/storefront/hanger-rotations/m01-black-front.webp",
+    "filename": "wo1-store-hanger-rotations-m01-black-front.webp",
+    "bytes": 7318
+  },
+  {
+    "path": "/storefront/hanger-rotations/m01-black-side.webp",
+    "filename": "wo1-store-hanger-rotations-m01-black-side.webp",
+    "bytes": 4540
+  },
+  {
+    "path": "/storefront/hanger-rotations/m01-black.mp4",
+    "filename": "wo1-store-hanger-rotations-m01-black.mp4",
+    "bytes": 770886
+  },
+  {
+    "path": "/storefront/hanger-rotations/m01-light-gray-back.webp",
+    "filename": "wo1-store-hanger-rotations-m01-light-gray-back.webp",
+    "bytes": 12512
+  },
+  {
+    "path": "/storefront/hanger-rotations/m01-light-gray-front.webp",
+    "filename": "wo1-store-hanger-rotations-m01-light-gray-front.webp",
+    "bytes": 12624
+  },
+  {
+    "path": "/storefront/hanger-rotations/m01-light-gray-side.webp",
+    "filename": "wo1-store-hanger-rotations-m01-light-gray-side.webp",
+    "bytes": 3812
+  },
+  {
+    "path": "/storefront/hanger-rotations/m01-light-gray.mp4",
+    "filename": "wo1-store-hanger-rotations-m01-light-gray.mp4",
+    "bytes": 831729
+  },
+  {
+    "path": "/storefront/hanger-rotations/m01-navy-blue-back.webp",
+    "filename": "wo1-store-hanger-rotations-m01-navy-blue-back.webp",
+    "bytes": 8422
+  },
+  {
+    "path": "/storefront/hanger-rotations/m01-navy-blue-front.webp",
+    "filename": "wo1-store-hanger-rotations-m01-navy-blue-front.webp",
+    "bytes": 9248
+  },
+  {
+    "path": "/storefront/hanger-rotations/m01-navy-blue-side.webp",
+    "filename": "wo1-store-hanger-rotations-m01-navy-blue-side.webp",
+    "bytes": 5632
+  },
+  {
+    "path": "/storefront/hanger-rotations/m01-navy-blue.mp4",
+    "filename": "wo1-store-hanger-rotations-m01-navy-blue.mp4",
+    "bytes": 851603
+  },
+  {
+    "path": "/storefront/hanger-rotations/m01-white-back.webp",
+    "filename": "wo1-store-hanger-rotations-m01-white-back.webp",
+    "bytes": 9880
+  },
+  {
+    "path": "/storefront/hanger-rotations/m01-white-front.webp",
+    "filename": "wo1-store-hanger-rotations-m01-white-front.webp",
+    "bytes": 9370
+  },
+  {
+    "path": "/storefront/hanger-rotations/m01-white-side.webp",
+    "filename": "wo1-store-hanger-rotations-m01-white-side.webp",
+    "bytes": 4706
+  },
+  {
+    "path": "/storefront/hanger-rotations/m01-white.mp4",
+    "filename": "wo1-store-hanger-rotations-m01-white.mp4",
+    "bytes": 769054
+  },
+  {
+    "path": "/storefront/hero/studio-intro-end.webp",
+    "filename": "wo1-store-hero-studio-intro-end.webp",
+    "bytes": 33460
+  },
+  {
+    "path": "/storefront/hero/studio-intro-start.webp",
+    "filename": "wo1-store-hero-studio-intro-start.webp",
+    "bytes": 19746
+  },
+  {
+    "path": "/storefront/hero/studio-intro.mp4",
+    "filename": "wo1-store-hero-studio-intro.mp4",
+    "bytes": 959392
+  },
+  {
+    "path": "/storefront/instagram/DcCNBKaylHX.jpg",
+    "filename": "wo1-store-instagram-DcCNBKaylHX.jpg",
+    "bytes": 76521
+  },
+  {
+    "path": "/storefront/instagram/Dd1zvRQKQM9.jpg",
+    "filename": "wo1-store-instagram-Dd1zvRQKQM9.jpg",
+    "bytes": 34832
+  },
+  {
+    "path": "/storefront/instagram/Dd624wVix7l.jpg",
+    "filename": "wo1-store-instagram-Dd624wVix7l.jpg",
+    "bytes": 23910
+  },
+  {
+    "path": "/storefront/instagram/DdmOLtmI7Hz.jpg",
+    "filename": "wo1-store-instagram-DdmOLtmI7Hz.jpg",
+    "bytes": 22903
+  },
+  {
+    "path": "/storefront/instagram/Ddr0TtNyjuC.jpg",
+    "filename": "wo1-store-instagram-Ddr0TtNyjuC.jpg",
+    "bytes": 21743
+  },
+  {
+    "path": "/storefront/instagram/Ddz5Hofifcu.jpg",
+    "filename": "wo1-store-instagram-Ddz5Hofifcu.jpg",
+    "bytes": 25178
+  },
+  {
+    "path": "/storefront/logo.png",
+    "filename": "wo1-store-logo.png",
+    "bytes": 308417
+  },
+  {
+    "path": "/storefront/products/m03-blue.webp",
+    "filename": "wo1-store-products-m03-blue.webp",
+    "bytes": 116194
+  },
+  {
+    "path": "/storefront/products/m03-light-gray.webp",
+    "filename": "wo1-store-products-m03-light-gray.webp",
+    "bytes": 91900
+  },
+  {
+    "path": "/storefront/products/m04-black.webp",
+    "filename": "wo1-store-products-m04-black.webp",
+    "bytes": 122696
+  },
+  {
+    "path": "/storefront/products/m04-white.webp",
+    "filename": "wo1-store-products-m04-white.webp",
+    "bytes": 130496
+  },
+  {
+    "path": "/storefront/products/m05-beige.webp",
+    "filename": "wo1-store-products-m05-beige.webp",
+    "bytes": 103210
+  },
+  {
+    "path": "/storefront/products/m05-black.webp",
+    "filename": "wo1-store-products-m05-black.webp",
+    "bytes": 49278
+  },
+  {
+    "path": "/storefront/products/m05-white.webp",
+    "filename": "wo1-store-products-m05-white.webp",
+    "bytes": 61126
+  },
+  {
+    "path": "/storefront/products/u01-charcoal.webp",
+    "filename": "wo1-store-products-u01-charcoal.webp",
+    "bytes": 68618
+  },
+  {
+    "path": "/storefront/products/u01-dark-blue.webp",
+    "filename": "wo1-store-products-u01-dark-blue.webp",
+    "bytes": 48594
+  },
+  {
+    "path": "/storefront/products/u01-white.webp",
+    "filename": "wo1-store-products-u01-white.webp",
+    "bytes": 32166
+  },
+  {
+    "path": "/storefront/products/u02-charcoal.webp",
+    "filename": "wo1-store-products-u02-charcoal.webp",
+    "bytes": 67424
+  },
+  {
+    "path": "/storefront/products/u02-dark-blue.webp",
+    "filename": "wo1-store-products-u02-dark-blue.webp",
+    "bytes": 48170
+  },
+  {
+    "path": "/storefront/products/u02-white.webp",
+    "filename": "wo1-store-products-u02-white.webp",
+    "bytes": 36820
+  },
+  {
+    "path": "/storefront/products/w01-coffee-brown.webp",
+    "filename": "wo1-store-products-w01-coffee-brown.webp",
+    "bytes": 47928
+  },
+  {
+    "path": "/storefront/products/w01-royal-blue.webp",
+    "filename": "wo1-store-products-w01-royal-blue.webp",
+    "bytes": 51236
+  },
+  {
+    "path": "/storefront/products/w01-wine-red.webp",
+    "filename": "wo1-store-products-w01-wine-red.webp",
+    "bytes": 82052
+  },
+  {
+    "path": "/storefront/products/w02-black.webp",
+    "filename": "wo1-store-products-w02-black.webp",
+    "bytes": 41926
+  },
+  {
+    "path": "/storefront/products/w02-coffee-brown.webp",
+    "filename": "wo1-store-products-w02-coffee-brown.webp",
+    "bytes": 63996
+  },
+  {
+    "path": "/storefront/products/w02-navy-blue.webp",
+    "filename": "wo1-store-products-w02-navy-blue.webp",
+    "bytes": 81956
+  },
+  {
+    "path": "/storefront/products/w02-white.webp",
+    "filename": "wo1-store-products-w02-white.webp",
+    "bytes": 29092
+  },
+  {
+    "path": "/storefront/products/w03-black.webp",
+    "filename": "wo1-store-products-w03-black.webp",
+    "bytes": 65358
+  },
+  {
+    "path": "/storefront/products/w03-dark-brown.webp",
+    "filename": "wo1-store-products-w03-dark-brown.webp",
+    "bytes": 69452
+  },
+  {
+    "path": "/storefront/products/w03-dark-purple.webp",
+    "filename": "wo1-store-products-w03-dark-purple.webp",
+    "bytes": 97088
+  },
+  {
+    "path": "/storefront/products/w03-navy-blue.webp",
+    "filename": "wo1-store-products-w03-navy-blue.webp",
+    "bytes": 68080
+  },
+  {
+    "path": "/storefront/products/w03-pink.webp",
+    "filename": "wo1-store-products-w03-pink.webp",
+    "bytes": 69702
+  },
+  {
+    "path": "/storefront/products/w03-white.webp",
+    "filename": "wo1-store-products-w03-white.webp",
+    "bytes": 56396
+  },
+  {
+    "path": "/storefront/products/w04-black.webp",
+    "filename": "wo1-store-products-w04-black.webp",
+    "bytes": 81764
+  },
+  {
+    "path": "/storefront/products/w04-dark-brown.webp",
+    "filename": "wo1-store-products-w04-dark-brown.webp",
+    "bytes": 63906
+  },
+  {
+    "path": "/storefront/products/w04-dark-purple.webp",
+    "filename": "wo1-store-products-w04-dark-purple.webp",
+    "bytes": 86424
+  },
+  {
+    "path": "/storefront/products/w04-navy-blue.webp",
+    "filename": "wo1-store-products-w04-navy-blue.webp",
+    "bytes": 65590
+  },
+  {
+    "path": "/storefront/products/w04-pink.webp",
+    "filename": "wo1-store-products-w04-pink.webp",
+    "bytes": 81684
+  },
+  {
+    "path": "/storefront/products/w04-white.webp",
+    "filename": "wo1-store-products-w04-white.webp",
+    "bytes": 80626
+  },
+  {
+    "path": "/storefront/products/w05-black.webp",
+    "filename": "wo1-store-products-w05-black.webp",
+    "bytes": 29434
+  },
+  {
+    "path": "/storefront/products/w05-brown.webp",
+    "filename": "wo1-store-products-w05-brown.webp",
+    "bytes": 47490
+  },
+  {
+    "path": "/storefront/products/w05-heather-gray.webp",
+    "filename": "wo1-store-products-w05-heather-gray.webp",
+    "bytes": 97544
+  },
+  {
+    "path": "/storefront/products/w05-pink.webp",
+    "filename": "wo1-store-products-w05-pink.webp",
+    "bytes": 41522
+  },
+  {
+    "path": "/storefront/products/w06-black.webp",
+    "filename": "wo1-store-products-w06-black.webp",
+    "bytes": 39844
+  },
+  {
+    "path": "/storefront/products/w06-brown.webp",
+    "filename": "wo1-store-products-w06-brown.webp",
+    "bytes": 69900
+  },
+  {
+    "path": "/storefront/products/w06-heather-gray.webp",
+    "filename": "wo1-store-products-w06-heather-gray.webp",
+    "bytes": 114860
+  },
+  {
+    "path": "/storefront/products/w06-pink.webp",
+    "filename": "wo1-store-products-w06-pink.webp",
+    "bytes": 47688
+  },
+  {
+    "path": "/storefront/products/w07-black.webp",
+    "filename": "wo1-store-products-w07-black.webp",
+    "bytes": 24250
+  },
+  {
+    "path": "/storefront/products/w07-caramel.webp",
+    "filename": "wo1-store-products-w07-caramel.webp",
+    "bytes": 42350
+  },
+  {
+    "path": "/storefront/products/w07-khaki.webp",
+    "filename": "wo1-store-products-w07-khaki.webp",
+    "bytes": 30522
+  },
+  {
+    "path": "/storefront/products/w07-light-purple.webp",
+    "filename": "wo1-store-products-w07-light-purple.webp",
+    "bytes": 27414
+  },
+  {
+    "path": "/storefront/products/w07-pink.webp",
+    "filename": "wo1-store-products-w07-pink.webp",
+    "bytes": 23288
+  },
+  {
+    "path": "/storefront/products/w08-black.webp",
+    "filename": "wo1-store-products-w08-black.webp",
+    "bytes": 21804
+  },
+  {
+    "path": "/storefront/products/w08-caramel.webp",
+    "filename": "wo1-store-products-w08-caramel.webp",
+    "bytes": 32586
+  },
+  {
+    "path": "/storefront/products/w08-khaki.webp",
+    "filename": "wo1-store-products-w08-khaki.webp",
+    "bytes": 31314
+  },
+  {
+    "path": "/storefront/products/w08-light-purple.webp",
+    "filename": "wo1-store-products-w08-light-purple.webp",
+    "bytes": 49270
+  },
+  {
+    "path": "/storefront/products/w08-pink.webp",
+    "filename": "wo1-store-products-w08-pink.webp",
+    "bytes": 23162
+  },
+  {
+    "path": "/storefront/shoot/boxy-black-wo1-back.webp",
+    "filename": "wo1-store-shoot-boxy-black-wo1-back.webp",
+    "bytes": 45400
+  },
+  {
+    "path": "/storefront/shoot/boxy-black-wo1-front.webp",
+    "filename": "wo1-store-shoot-boxy-black-wo1-front.webp",
+    "bytes": 63954
+  },
+  {
+    "path": "/storefront/shoot/boxy-black-wordmark-back.webp",
+    "filename": "wo1-store-shoot-boxy-black-wordmark-back.webp",
+    "bytes": 93336
+  },
+  {
+    "path": "/storefront/shoot/boxy-black-wordmark-front.webp",
+    "filename": "wo1-store-shoot-boxy-black-wordmark-front.webp",
+    "bytes": 68628
+  },
+  {
+    "path": "/storefront/shoot/m01-black-action.webp",
+    "filename": "wo1-store-shoot-m01-black-action.webp",
+    "bytes": 149708
+  },
+  {
+    "path": "/storefront/shoot/m01-black-back.webp",
+    "filename": "wo1-store-shoot-m01-black-back.webp",
+    "bytes": 158214
+  },
+  {
+    "path": "/storefront/shoot/m01-black-detail.webp",
+    "filename": "wo1-store-shoot-m01-black-detail.webp",
+    "bytes": 183032
+  },
+  {
+    "path": "/storefront/shoot/m01-black-front.webp",
+    "filename": "wo1-store-shoot-m01-black-front.webp",
+    "bytes": 46140
+  },
+  {
+    "path": "/storefront/shoot/m01-black-product-back.webp",
+    "filename": "wo1-store-shoot-m01-black-product-back.webp",
+    "bytes": 95866
+  },
+  {
+    "path": "/storefront/shoot/m01-black-product-front.webp",
+    "filename": "wo1-store-shoot-m01-black-product-front.webp",
+    "bytes": 89434
+  },
+  {
+    "path": "/storefront/shoot/m01-light-gray-front-colour-preview.webp",
+    "filename": "wo1-store-shoot-m01-light-gray-front-colour-preview.webp",
+    "bytes": 43010
+  },
+  {
+    "path": "/storefront/shoot/m01-light-gray-product-back.webp",
+    "filename": "wo1-store-shoot-m01-light-gray-product-back.webp",
+    "bytes": 114618
+  },
+  {
+    "path": "/storefront/shoot/m01-light-gray-product-front.webp",
+    "filename": "wo1-store-shoot-m01-light-gray-product-front.webp",
+    "bytes": 108910
+  },
+  {
+    "path": "/storefront/shoot/m01-navy-blue-back.webp",
+    "filename": "wo1-store-shoot-m01-navy-blue-back.webp",
+    "bytes": 282958
+  },
+  {
+    "path": "/storefront/shoot/m01-navy-blue-front.webp",
+    "filename": "wo1-store-shoot-m01-navy-blue-front.webp",
+    "bytes": 234638
+  },
+  {
+    "path": "/storefront/shoot/m01-navy-blue-full-body.webp",
+    "filename": "wo1-store-shoot-m01-navy-blue-full-body.webp",
+    "bytes": 252790
+  },
+  {
+    "path": "/storefront/shoot/m01-navy-blue-product-back.webp",
+    "filename": "wo1-store-shoot-m01-navy-blue-product-back.webp",
+    "bytes": 106656
+  },
+  {
+    "path": "/storefront/shoot/m01-navy-blue-product-front.webp",
+    "filename": "wo1-store-shoot-m01-navy-blue-product-front.webp",
+    "bytes": 101388
+  },
+  {
+    "path": "/storefront/shoot/m01-white-front-colour-preview.webp",
+    "filename": "wo1-store-shoot-m01-white-front-colour-preview.webp",
+    "bytes": 42864
+  },
+  {
+    "path": "/storefront/shoot/m01-white-product-back.webp",
+    "filename": "wo1-store-shoot-m01-white-product-back.webp",
+    "bytes": 93760
+  },
+  {
+    "path": "/storefront/shoot/m01-white-product-front.webp",
+    "filename": "wo1-store-shoot-m01-white-product-front.webp",
+    "bytes": 88892
+  },
+  {
+    "path": "/storefront/shoot/m02-black-front-retouched.webp",
+    "filename": "wo1-store-shoot-m02-black-front-retouched.webp",
+    "bytes": 80104
+  },
+  {
+    "path": "/storefront/shoot/m02-black-outfit-retouched.webp",
+    "filename": "wo1-store-shoot-m02-black-outfit-retouched.webp",
+    "bytes": 76532
+  },
+  {
+    "path": "/storefront/shoot/m03-black-back-outfit.webp",
+    "filename": "wo1-store-shoot-m03-black-back-outfit.webp",
+    "bytes": 137820
+  },
+  {
+    "path": "/storefront/shoot/m03-black-front.webp",
+    "filename": "wo1-store-shoot-m03-black-front.webp",
+    "bytes": 166572
+  },
+  {
+    "path": "/storefront/womens/boxy-wo1-black-back.webp",
+    "filename": "wo1-store-womens-boxy-wo1-black-back.webp",
+    "bytes": 21696
+  },
+  {
+    "path": "/storefront/womens/boxy-wo1-black-front.webp",
+    "filename": "wo1-store-womens-boxy-wo1-black-front.webp",
+    "bytes": 22554
+  },
+  {
+    "path": "/storefront/womens/w01-royal-blue-back.webp",
+    "filename": "wo1-store-womens-w01-royal-blue-back.webp",
+    "bytes": 25622
+  },
+  {
+    "path": "/storefront/womens/w01-royal-blue-front.webp",
+    "filename": "wo1-store-womens-w01-royal-blue-front.webp",
+    "bytes": 25048
+  },
+  {
+    "path": "/storefront/womens/w04-black-back.webp",
+    "filename": "wo1-store-womens-w04-black-back.webp",
+    "bytes": 24960
+  },
+  {
+    "path": "/storefront/womens/w04-black-front.webp",
+    "filename": "wo1-store-womens-w04-black-front.webp",
+    "bytes": 24192
+  },
+  {
+    "path": "/storefront/womens/w06-black-back.webp",
+    "filename": "wo1-store-womens-w06-black-back.webp",
+    "bytes": 22882
+  },
+  {
+    "path": "/storefront/womens/w06-black-front.webp",
+    "filename": "wo1-store-womens-w06-black-front.webp",
+    "bytes": 22108
+  }
+]

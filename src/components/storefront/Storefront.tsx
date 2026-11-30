@@ -6,7 +6,7 @@ import { usePathname, useRouter } from "next/navigation";
 import { productReturnPath, transitionHome, useProductTransitions } from "./useProductTransitions";
 import { MobileMenu } from "./MobileMenu";
 import { InstagramFeed } from "./InstagramFeed";
-import { backImage, catalogue, departments, departmentCategories, departmentProducts, formatPrice, isDepartment, photoStatus, photoStatusLabel, type Department, type Product, type Variant, type PhotoStatus } from "./catalog";
+import { backImage, catalogue, departments, departmentCategories, departmentProducts, formatPrice, isDepartment, type Department, type Product, type Variant } from "./catalog";
 import { PurchaseOptions } from "./PurchaseOptions";
 import type { BuyOption } from "./shopify";
 import { ClothingRail } from "./ClothingRail";
@@ -27,14 +27,8 @@ function Breadcrumb({ children }: { children: ReactNode }) {
   return <nav className="breadcrumb" aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span>{children}</nav>;
 }
 
-// Placeholder and preview art stays labelled wherever it appears.
-function PhotoFlag({ variant, status }: { variant: Variant; status?: PhotoStatus }) {
-  const label = photoStatusLabel[status ?? photoStatus(variant)];
-  return label ? <span className="photo-flag">{label}</span> : null;
-}
-function altText(p: Product, v: Variant, view?: string, status = photoStatus(v)) {
-  const note = status === "placeholder" ? " (placeholder image)" : status === "preview" ? " (colour preview)" : status === "generated" ? " (AI outfit preview)" : status === "mockup" ? " (digital product preview)" : status === "retouched" ? " (retouched shoot photo)" : "";
-  return `${p.name}, ${v.name}${view ? `, ${view}` : ""}${note}`;
+function altText(p: Product, v: Variant, view?: string) {
+  return `${p.name}, ${v.name}${view ? `, ${view}` : ""}`;
 }
 // Each route remounts Storefront, so the previous path must outlive the component.
 let lastPath: string | null = null;
@@ -132,7 +126,6 @@ export default function Storefront({ buyOptions = [] }: { buyOptions?: BuyOption
       <Link className={`picture${back ? " has-back" : ""}`} href={url(p, dept)}>
         <Photo src={colour.image} alt={altText(p, colour, back ? "front" : undefined)} />
         {back && <Photo className="card-back" src={back} alt="" />}
-        <PhotoFlag variant={colour} />
       </Link>
       <h2><Link href={url(p, dept)}>{tank ? "Women’s Cross-Back Tank" : p.name}</Link></h2>
       <p className="card-price">{formatPrice(p.price)}</p>
@@ -157,7 +150,7 @@ export default function Storefront({ buyOptions = [] }: { buyOptions?: BuyOption
           const href = categoryUrl(p.audience.toLowerCase(), p.category);
           const colour = p.variants.find(v => v.name === colourName) ?? p.variants[0];
           return <article className="category-story" key={p.id}>
-            <Link className="story-image" href={href} tabIndex={-1} aria-hidden="true"><Photo src={colour.image} alt="" /><PhotoFlag variant={colour} /></Link>
+            <Link className="story-image" href={href} tabIndex={-1} aria-hidden="true"><Photo src={colour.image} alt="" /></Link>
             <div className="story-caption"><h2>{p.category}</h2><Link href={href}>Shop {p.audience.toLowerCase()}’s {p.category.toLowerCase()}</Link></div>
           </article>;
         })}
@@ -191,7 +184,6 @@ export default function Storefront({ buyOptions = [] }: { buyOptions?: BuyOption
     const activeView = gallerySelection?.sku === colour.sku ? gallerySelection.index : 0;
     const currentPhoto = views[activeView] ?? views[0];
     const current = currentPhoto.src;
-    const status = currentPhoto.status;
     return <section className="product-page">
       <Breadcrumb><Link href={back}>{title(dept)}</Link><span aria-hidden="true">/</span><Link href={category}>{p.category}</Link></Breadcrumb>
       <div className={`product-layout${enlarged ? " is-enlarged" : ""}`}>
@@ -202,8 +194,7 @@ export default function Storefront({ buyOptions = [] }: { buyOptions?: BuyOption
         </div>
         <div className="gallery-stage">
           <button className={`gallery${enlarged ? " enlarged" : ""}`} onClick={() => setEnlarged(!enlarged)} aria-label={`${enlarged ? "Reduce" : "Enlarge"} ${p.name}`} aria-pressed={enlarged}>
-            <Photo key={current} src={current} alt={altText(p, colour, currentPhoto.label, status)} eager />
-            <PhotoFlag variant={colour} status={status} />
+            <Photo key={current} src={current} alt={altText(p, colour, currentPhoto.label)} eager />
           </button>
           {views.length > 1 && <div className="gallery-thumbs" role="group" aria-label={`${colour.name} views`}>
             {views.map((view, index) => <button key={view.src} aria-pressed={index === activeView} onClick={() => { setGallerySelection({ sku: colour.sku, index }); setEnlarged(false); }}>
@@ -214,8 +205,6 @@ export default function Storefront({ buyOptions = [] }: { buyOptions?: BuyOption
         <div className="product-info">
           <p className="detail-price">{formatPrice(p.price)}</p>
           <p className="chosen"><span>Colour</span> {colour.name}</p>{swatches(p)}
-          {currentPhoto.note && <p className="photo-note">{currentPhoto.note}</p>}
-          {status !== "photo" && <p className="photo-note">{status === "retouched" ? "Original shoot photograph retouched to remove the compression layer beneath the athletic shorts." : status === "generated" ? "AI-generated outfit preview using our model. Fit, colour and proposed logo placement are illustrative." : status === "mockup" ? "Digital product rendering. Colour and print placement are illustrative." : status === "preview" ? "Digitally recoloured preview. See the product views for colour and print details." : "Placeholder image shown. Product photography for this colour is pending."}</p>}
           <PurchaseOptions key={colour.sku} styleId={p.styleId} productName={p.name} options={buyOptions.filter(o => o.colour.toLowerCase() === colour.name.toLowerCase())} />
           <div className="product-controls"><button onClick={() => setEnlarged(!enlarged)}>{enlarged ? "Reduce image" : "Enlarge image"}</button></div>
           <Link className="category-link" href={category}>All {p.category.toLowerCase()}</Link>

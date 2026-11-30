@@ -23,6 +23,13 @@ function Hanger({ bottoms = false }: { bottoms?: boolean }) {
   </svg>;
 }
 
+// Hangers either side of the selected one slide along the bar to make room, like pushing clothes apart on a rack.
+// Values are a percentage of the hanger's own width; the push fades out with distance.
+const partByDistance = [0, 22, 13, 7, 3];
+function railPart(offset: number) {
+  return Math.sign(offset) * (partByDistance[Math.abs(offset)] ?? 0);
+}
+
 export function HangerRail() {
   const [preferences, setPreferences] = useStorePreferences();
   const active = Math.min(Math.max(preferences.homeHangerRail ?? 0, 0), railSelection.length - 1);
@@ -86,7 +93,7 @@ export function HangerRail() {
               event.preventDefault();
               select(event.key === "Home" ? 0 : event.key === "End" ? railSelection.length - 1 : index + (event.key === "ArrowRight" ? 1 : -1), true);
             }}
-            style={{ "--hanger-angle": `${chosen ? back ? 180 : 0 : 38}deg`, "--sway-delay": `${index * -.9}s` } as CSSProperties}>
+            style={{ "--hanger-angle": `${chosen ? back ? 180 : 0 : 38}deg`, "--sway-delay": `${index * -.9}s`, "--rail-part": `${railPart(index - active)}%` } as CSSProperties}>
             {clip ? <GarmentRotation clip={clip} view={chosen ? back ? "back" : "front" : "side"} moving={moving} /> : <span className="shoot-rail-sway"><span className="shoot-rail-turn">
               <Hanger bottoms={item.category === "Sweatpants" || item.category === "Leggings"} />
               {productViews.map((photo, side) => <span key={photo.src} className={`shoot-rail-face${side ? " shoot-rail-back" : ""}`}>

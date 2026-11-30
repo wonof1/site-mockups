@@ -431,6 +431,7 @@ html.reduced .rail-sway{animation:none}
 .shoot-rail .clothes-bar{height:4px;border-radius:2px;background:linear-gradient(#b5b3aa,#deddd5 45%,#99978e);box-shadow:0 2px 3px #343a2612}
 .shoot-rail .clothes-bar:before,.shoot-rail .clothes-bar:after{top:-1px;width:4px;height:6px;border-radius:1px}
 .shoot-rail-item[aria-pressed=true]{z-index:2}
+.shoot-rail-item{transform:translateX(var(--rail-part,0%));transition:transform .65s cubic-bezier(.22,.8,.2,1)}
 .shoot-rail-sway,.shoot-rail-turn{display:block;position:absolute;inset:0;transform-style:preserve-3d;transform-origin:50% 0;pointer-events:none}
 .shoot-rail-sway{animation:rail-sway 5s ease-in-out infinite;animation-delay:var(--sway-delay);animation-play-state:paused}
 .shoot-rail[data-moving=true] .shoot-rail-sway{animation-play-state:running}
@@ -452,7 +453,7 @@ html.reduced .rail-sway{animation:none}
 @media(max-width:700px){.boxy-collection.has-preceding-styles{margin-top:48px}.boxy-collection-heading{align-items:start;flex-direction:column;gap:12px}.collection-heading{flex-wrap:wrap;gap:10px 20px}}
 @media(max-width:650px){.shoot-rail-track{height:380px;padding-inline:calc((100vw - 200px)/2)}.shoot-rail-item{flex-basis:200px;width:200px;height:350px}.shoot-rail .rail-heading{align-items:flex-start}.shoot-rail .rail-heading nav{padding-top:5px}.shoot-rail .rail-summary{max-width:230px}.shoot-rail .rail-description{min-width:0;max-width:220px}.shoot-rail .rail-caption{gap:16px;padding-inline:16px}}
 @media(prefers-reduced-motion:reduce){.shoot-rail-sway{animation:none}.shoot-rail-turn{transition:none}}
-html.reduced .shoot-rail-sway{animation:none}html.reduced .shoot-rail-turn{transition:none}
+html.reduced .shoot-rail-sway{animation:none}html.reduced .shoot-rail-turn{transition:none}html.reduced .shoot-rail-item{transition:none}
 
 /* Generated garment rotations: real video frames rather than rotating a flat plane. */
 .garment-rotation{display:block;position:absolute;left:50%;top:0;width:calc(155% * var(--garment-scale,1));aspect-ratio:3/4;transform:translate(-50%,-1.666667%);pointer-events:none;mix-blend-mode:multiply}

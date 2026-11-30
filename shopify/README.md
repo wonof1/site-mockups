@@ -13,7 +13,7 @@ The live store is https://wonof1.com, hosted by Shopify. The existing React desi
 
 ## Deployment
 
-This is a partial theme overlay for the Horizon theme. The live copy is "Horizon (expanded rail)", ID `196664131906`, duplicated on 2026-11-30 from the original Horizon theme (`196341006658`, kept unpublished as a fallback). Update only these files; do not replace or delete unrelated theme files. In particular, the locale JSON files are **fragments** and must be merged with the existing theme locale objects. The existing password layout dependencies remain in Horizon. The native footer group has `show_powered_by` set to false.
+This is a partial theme overlay for the Horizon theme. The live copy is "Horizon (product page)", ID `196665540930`, published on 2026-11-30. The previous live theme, "Horizon (expanded rail)" (`196664131906`), and the original Horizon theme (`196341006658`) are kept unpublished as fallbacks. Update only these files; do not replace or delete unrelated theme files. In particular, the locale JSON files are **fragments** and must be merged with the existing theme locale objects. The existing password layout dependencies remain in Horizon. The native footer group has `show_powered_by` set to false.
 
 Use the Shopify connected theme tools to stage the files, preview desktop/mobile, commit, and publish. The theme shell accepts at most 65,536 characters per call. For larger assets, append newline-aligned chunks with quoted heredocs; do not insert newlines inside JavaScript strings. Publishing the GitHub branch alone does not deploy Shopify.
 

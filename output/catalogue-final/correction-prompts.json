@@ -1,0 +1,79 @@
+[
+  {
+    "sku": "M03-LIGHT-GRAY",
+    "style": "m03",
+    "colour": "Light Gray",
+    "prompt": "Use case: precise-object-edit. ONE square front-view ecommerce garment-only photograph on white, 1024x1024. Image 1 is the exact supplier garment shape. Image 2 is the real manufactured sample and MUST control the branding and garment details. Image 3 is the curved WO1 symbol. Show only the loose athletic shorts. No person or mannequin. Preserve construction of image 1 and match details visible in image 2. Colour Light Gray, approx #c0c3c8. Place the small curved WO1 symbol ON THE WEARER’S LEFT LOWER LEG JUST ABOVE THE HEM (viewer’s right), exactly as in image 2. Absolutely no logo near waist or upper hip. Use white ink on dark colours and navy on light colours. The rest of the garment is unbranded. Preserve the garment's real length and shape, don't invent extra seams, pockets, drawstrings or text. Fully visible garment fills about 80% canvas. Natural fabric and subtle shadow. Remove all labels and captions outside garment. No placeholder words or colour cards.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/m03-light-gray.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-photo-audit/shorts-6725.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "M03-BLUE",
+    "style": "m03",
+    "colour": "Blue",
+    "prompt": "Use case: precise-object-edit. ONE square front-view ecommerce garment-only photograph on white, 1024x1024. Image 1 is the exact supplier garment shape. Image 2 is the real manufactured sample and MUST control the branding and garment details. Image 3 is the curved WO1 symbol. Show only the loose athletic shorts. No person or mannequin. Preserve construction of image 1 and match details visible in image 2. Colour Blue, approx #225b78. Place the small curved WO1 symbol ON THE WEARER’S LEFT LOWER LEG JUST ABOVE THE HEM (viewer’s right), exactly as in image 2. Absolutely no logo near waist or upper hip. Use white ink on dark colours and navy on light colours. The rest of the garment is unbranded. Preserve the garment's real length and shape, don't invent extra seams, pockets, drawstrings or text. Fully visible garment fills about 80% canvas. Natural fabric and subtle shadow. Remove all labels and captions outside garment. No placeholder words or colour cards.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/m03-blue.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-photo-audit/shorts-6725.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "M04-BLACK",
+    "style": "m04",
+    "colour": "Black",
+    "prompt": "Use case: precise-object-edit. ONE square front-view ecommerce garment-only photograph on white, 1024x1024. Image 1 is the exact supplier garment shape. Image 2 is the real manufactured sample and MUST control the branding and garment details. Image 3 is the curved WO1 symbol. Show only the FITTED COMPRESSION SHORTS worn underneath in image 2; absolutely no loose outer shorts. No person or mannequin. Preserve construction of image 1 and match details visible in image 2. Colour Black, approx #202020. Place the small curved WO1 symbol ON THE WEARER’S LEFT LOWER LEG JUST ABOVE THE HEM (viewer’s right), exactly as in image 2. Absolutely no logo near waist or upper hip. Use white ink on dark colours and navy on light colours. The rest of the garment is unbranded. Preserve the garment's real length and shape, don't invent extra seams, pockets, drawstrings or text. Fully visible garment fills about 80% canvas. Natural fabric and subtle shadow. Remove all labels and captions outside garment. No placeholder words or colour cards.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/m04-black.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-photo-audit/shorts-6825.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "M04-WHITE",
+    "style": "m04",
+    "colour": "White",
+    "prompt": "Use case: precise-object-edit. ONE square front-view ecommerce garment-only photograph on white, 1024x1024. Image 1 is the exact supplier garment shape. Image 2 is the real manufactured sample and MUST control the branding and garment details. Image 3 is the curved WO1 symbol. Show only the FITTED COMPRESSION SHORTS worn underneath in image 2; absolutely no loose outer shorts. No person or mannequin. Preserve construction of image 1 and match details visible in image 2. Colour White, approx #e4e5e8. Place the small curved WO1 symbol ON THE WEARER’S LEFT LOWER LEG JUST ABOVE THE HEM (viewer’s right), exactly as in image 2. Absolutely no logo near waist or upper hip. Use white ink on dark colours and navy on light colours. The rest of the garment is unbranded. Preserve the garment's real length and shape, don't invent extra seams, pockets, drawstrings or text. Fully visible garment fills about 80% canvas. Natural fabric and subtle shadow. Remove all labels and captions outside garment. No placeholder words or colour cards.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/m04-white.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-photo-audit/shorts-6825.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "U02-WHITE",
+    "style": "u02",
+    "colour": "White",
+    "prompt": "Use case: precise-object-edit. ONE square front-view ecommerce garment-only photograph on white, 1024x1024. Image 1 is the exact supplier garment shape. Image 2 is the real manufactured sample and MUST control the branding and garment details. Image 3 is the curved WO1 symbol. Show only the oversized boxy T-shirt. No person or mannequin. Preserve construction of image 1 and match details visible in image 2. Colour White, approx #f3f3f3. The print is LARGE centered WON OF ONE in bold condensed capitals across the chest, exactly like image 2, occupying about half the torso width; not a small logo. Use low-contrast charcoal ink for dark colours and dark navy ink for white. Preserve the garment's real length and shape, don't invent extra seams, pockets, drawstrings or text. Fully visible garment fills about 80% canvas. Natural fabric and subtle shadow. Remove all labels and captions outside garment. No placeholder words or colour cards.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/u02-white.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/womens-catalogue/references/boxy-wordmark-front.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "U02-DARK-BLUE",
+    "style": "u02",
+    "colour": "Dark Blue",
+    "prompt": "Use case: precise-object-edit. ONE square front-view ecommerce garment-only photograph on white, 1024x1024. Image 1 is the exact supplier garment shape. Image 2 is the real manufactured sample and MUST control the branding and garment details. Image 3 is the curved WO1 symbol. Show only the oversized boxy T-shirt. No person or mannequin. Preserve construction of image 1 and match details visible in image 2. Colour Dark Blue, approx #273447. The print is LARGE centered WON OF ONE in bold condensed capitals across the chest, exactly like image 2, occupying about half the torso width; not a small logo. Use low-contrast charcoal ink for dark colours and dark navy ink for white. Preserve the garment's real length and shape, don't invent extra seams, pockets, drawstrings or text. Fully visible garment fills about 80% canvas. Natural fabric and subtle shadow. Remove all labels and captions outside garment. No placeholder words or colour cards.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/u02-black.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/womens-catalogue/references/boxy-wordmark-front.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "U02-CHARCOAL",
+    "style": "u02",
+    "colour": "Charcoal",
+    "prompt": "Use case: precise-object-edit. ONE square front-view ecommerce garment-only photograph on white, 1024x1024. Image 1 is the exact supplier garment shape. Image 2 is the real manufactured sample and MUST control the branding and garment details. Image 3 is the curved WO1 symbol. Show only the oversized boxy T-shirt. No person or mannequin. Preserve construction of image 1 and match details visible in image 2. Colour Charcoal, approx #515256. The print is LARGE centered WON OF ONE in bold condensed capitals across the chest, exactly like image 2, occupying about half the torso width; not a small logo. Use low-contrast charcoal ink for dark colours and dark navy ink for white. Preserve the garment's real length and shape, don't invent extra seams, pockets, drawstrings or text. Fully visible garment fills about 80% canvas. Natural fabric and subtle shadow. Remove all labels and captions outside garment. No placeholder words or colour cards.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/u02-black.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/womens-catalogue/references/boxy-wordmark-front.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  }
+]

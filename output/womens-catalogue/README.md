@@ -1,15 +1,15 @@
 # Women's catalogue model previews
 
-The final selection follows the user's correction: a few modelled looks, with existing product-only imagery for other colours. No additional model generations are queued.
+The final selection follows the user's correction: a few modelled looks, with completed garment-only renders for other colours. No additional model generations are queued.
 
 ## Served selection
 
 - W01 Royal Blue: athletic tee, front/back in the product gallery.
 - W04 Black: WO1 cross-back tank, front/back in the product gallery.
 - W06 Black: full-zip jacket, front/back in the product gallery.
-- Black WO1 boxy tee: front/back editorial on the women's department and T-shirts pages. Not assigned to U01/U02 without identifying the sample's supplier blank.
+- Black WO1 boxy tee: front/back preview in the confirmed U01 product gallery. The user confirmed U01 = WO1 and U02 = wordmark.
 
-Only these eight optimised WebP views are exported to `public/storefront/womens/`. `src/components/storefront/womens-media.json` deliberately contains three colour variants, not every colour. All other women's colours keep the existing Shopify product images.
+Only these eight optimised WebP views are exported to `public/storefront/womens/`. `src/components/storefront/womens-media.json` deliberately contains three colour variants, not every colour. All women’s colours now have finished garment-only renders from `output/catalogue-final/`; these replace the old Shopify placeholder graphics. Only the selected variants also include model views.
 
 ## Sources and generation
 
@@ -23,4 +23,4 @@ The full colour batch had largely rendered before the user narrowed the scope. U
 
 These are AI-generated styling previews, not photographs of manufactured samples or exact fit simulations. Identity was guided by the real model's references; exact pixel preservation is not claimed. Women's logo placements are proposed because the supplied garment references do not establish final placement. The storefront labels every served generated view as an outfit preview.
 
-The brief's W03/W04 tanks share a blank but have different logo treatments. They were not merged. U01/U02 are different supplier references; no sample-to-SKU mapping was invented. The wordmark and WO1 boxy mockups are named by visible treatment, not guessed SKU.
+The brief's W03/W04 tanks share a blank but have different logo treatments. They were not merged. The user confirmed the boxy sample mapping: U01 is WO1 and U02 is the large wordmark. Their actual black shoot photos now lead the respective product galleries.

@@ -1,4 +1,5 @@
 import { launchStyles } from "./launch-styles";
+import productMedia from "./product-media.json";
 import { shootPhotos, type ProductPhoto, type PhotoStatus } from "./shoot-media";
 export type { PhotoStatus } from "./shoot-media";
 
@@ -18,20 +19,23 @@ const treatments: Partial<Record<(typeof launchStyles)[number]["id"], { mark: st
   m03: { mark: "WO1 logo", detail: "WO1 logo treatment" },
   w03: { mark: "WON OF ONE wordmark", detail: "WON OF ONE wordmark treatment" },
   w04: { mark: "WO1 logo", detail: "WO1 logo treatment" },
+  u01: { mark: "WO1 chest logo", detail: "WO1 chest logo" },
+  u02: { mark: "WON OF ONE wordmark", detail: "WON OF ONE chest wordmark" },
 };
 
 export const catalogue = launchStyles.map(style => ({
   styleId: style.id,
-  id: style.slug, name: style.name, category: categories[style.id], audience: style.group,
+  id: style.slug, name: style.id === "u01" ? "Boxy T-Shirt — WO1" : style.id === "u02" ? "Boxy T-Shirt — WON OF ONE" : style.name, category: categories[style.id], audience: style.group,
   price: style.priceMinor, treatment: treatments[style.id],
   variants: style.colours.map(colour => {
     const originalBack = "backImage" in colour ? colour.backImage : undefined;
     const sourceStatus: PhotoStatus = originalBack ? "photo" : colour.image.includes("colour-preview") ? "preview" : "placeholder";
     const model = shootPhotos[colour.sku];
+    const productImage = (productMedia as Record<string, string>)[colour.sku];
     const localProduct = style.id === "m01" ? `/storefront/shoot/m01-${colour.name.toLowerCase().replaceAll(" ", "-")}-product-` : undefined;
     const photos: ProductPhoto[] = [
       ...(model ?? []),
-      ...(!model || sourceStatus !== "placeholder" ? [{ src: localProduct ? `${localProduct}front.webp` : colour.image, label: model ? "Product · front" : originalBack ? "Front" : "Product", status: sourceStatus }] : []),
+      ...(productImage ? [{ src: productImage, label: "Product · front", status: "mockup" as const, view: "front" as const }] : !model || sourceStatus !== "placeholder" ? [{ src: localProduct ? `${localProduct}front.webp` : colour.image, label: model ? "Product · front" : originalBack ? "Front" : "Product", status: sourceStatus }] : []),
       ...(originalBack ? [{ src: localProduct ? `${localProduct}back.webp` : originalBack, label: model ? "Product · back" : "Back", status: sourceStatus }] : []),
     ];
     return { ...colour, image: photos[0].src, backImage: model?.find(photo => photo.view === "back")?.src ?? originalBack, photos, mediaStatus: photos[0].status };
@@ -48,7 +52,7 @@ export function backImage(variant: Variant) {
   return "backImage" in variant && typeof variant.backImage === "string" ? variant.backImage : undefined;
 }
 export const photoStatusLabel: Record<PhotoStatus, string> = {
-  photo: "", preview: "Colour preview", placeholder: "Placeholder image", generated: "Outfit preview",
+  photo: "", preview: "Colour preview", placeholder: "Placeholder image", generated: "Outfit preview", mockup: "Product preview",
 };
 
 export function isDepartment(value: string): value is Department {

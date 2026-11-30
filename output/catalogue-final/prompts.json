@@ -1,0 +1,532 @@
+[
+  {
+    "sku": "M03-BLACK",
+    "style": "m03",
+    "colour": "Black",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Black, approx #212121, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left thigh near hip print, never typed W O 1 letters, white ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/m03-black.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "M03-LIGHT-GRAY",
+    "style": "m03",
+    "colour": "Light Gray",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Light Gray, approx #c0c3c8, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left thigh near hip print, never typed W O 1 letters, dark navy ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/m03-light-gray.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "M03-BLUE",
+    "style": "m03",
+    "colour": "Blue",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Blue, approx #225b78, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left thigh near hip print, never typed W O 1 letters, white ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/m03-blue.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "M04-BLACK",
+    "style": "m04",
+    "colour": "Black",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Black, approx #202020, preserving real fabric shading. Fitted compression shorts ONLY, no outer shorts. Add the exact curved WO1 symbol from image 2 as a small wearer’s left thigh near hip print, never typed W O 1 letters, white ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/m04-black.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "M04-WHITE",
+    "style": "m04",
+    "colour": "White",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: White, approx #e4e5e8, preserving real fabric shading. Fitted compression shorts ONLY, no outer shorts. Add the exact curved WO1 symbol from image 2 as a small wearer’s left thigh near hip print, never typed W O 1 letters, dark navy ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/m04-white.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "M05-BLACK",
+    "style": "m05",
+    "colour": "Black",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Black, approx #161618, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left chest print, never typed W O 1 letters, white ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/m05-black.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "M05-WHITE",
+    "style": "m05",
+    "colour": "White",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: White, approx #F4F3EF, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left chest print, never typed W O 1 letters, dark navy ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/m05-black.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "M05-BEIGE",
+    "style": "m05",
+    "colour": "Beige",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Beige, approx #D9CCB5, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left chest print, never typed W O 1 letters, dark navy ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/m05-black.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W01-ROYAL-BLUE",
+    "style": "w01",
+    "colour": "Royal Blue",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Royal Blue, approx #162337, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left chest print, never typed W O 1 letters, white ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w01-royal-blue.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W01-COFFEE-BROWN",
+    "style": "w01",
+    "colour": "Coffee Brown",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Coffee Brown, approx #2f241e, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left chest print, never typed W O 1 letters, white ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w01-coffee-brown.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W01-WINE-RED",
+    "style": "w01",
+    "colour": "Wine Red",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Wine Red, approx #6b122a, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left chest print, never typed W O 1 letters, white ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w01-wine-red.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W02-NAVY-BLUE",
+    "style": "w02",
+    "colour": "Navy Blue",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Navy Blue, approx #1c2238, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left chest print, never typed W O 1 letters, white ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w02-navy-blue.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W02-COFFEE-BROWN",
+    "style": "w02",
+    "colour": "Coffee Brown",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Coffee Brown, approx #4a3b34, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left chest print, never typed W O 1 letters, white ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w02-coffee-brown.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W02-BLACK",
+    "style": "w02",
+    "colour": "Black",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Black, approx #212121, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left chest print, never typed W O 1 letters, white ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w02-black.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W02-WHITE",
+    "style": "w02",
+    "colour": "White",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: White, approx #f3f4ef, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left chest print, never typed W O 1 letters, dark navy ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w02-white.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W03-BLACK",
+    "style": "w03",
+    "colour": "Black",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Black, approx #0c0c0c, preserving real fabric shading. Short cropped cross-back tank: preserve the short body and crossed thin straps exactly, do not lengthen the body. Add a small centered chest print of the exact words \"WON OF ONE\", clean condensed sans serif, white ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w03-black.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W03-WHITE",
+    "style": "w03",
+    "colour": "White",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: White, approx #F4F3EF, preserving real fabric shading. Short cropped cross-back tank: preserve the short body and crossed thin straps exactly, do not lengthen the body. Add a small centered chest print of the exact words \"WON OF ONE\", clean condensed sans serif, dark navy ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w03-black.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W03-PINK",
+    "style": "w03",
+    "colour": "Pink",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Pink, approx #f5dfe2, preserving real fabric shading. Short cropped cross-back tank: preserve the short body and crossed thin straps exactly, do not lengthen the body. Add a small centered chest print of the exact words \"WON OF ONE\", clean condensed sans serif, dark navy ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w03-pink.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W03-NAVY-BLUE",
+    "style": "w03",
+    "colour": "Navy Blue",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Navy Blue, approx #1d2f3d, preserving real fabric shading. Short cropped cross-back tank: preserve the short body and crossed thin straps exactly, do not lengthen the body. Add a small centered chest print of the exact words \"WON OF ONE\", clean condensed sans serif, white ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w03-navy-blue.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W03-DARK-PURPLE",
+    "style": "w03",
+    "colour": "Dark Purple",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Dark Purple, approx #7f7689, preserving real fabric shading. Short cropped cross-back tank: preserve the short body and crossed thin straps exactly, do not lengthen the body. Add a small centered chest print of the exact words \"WON OF ONE\", clean condensed sans serif, white ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w03-dark-purple.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W03-DARK-BROWN",
+    "style": "w03",
+    "colour": "Dark Brown",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Dark Brown, approx #3f3a34, preserving real fabric shading. Short cropped cross-back tank: preserve the short body and crossed thin straps exactly, do not lengthen the body. Add a small centered chest print of the exact words \"WON OF ONE\", clean condensed sans serif, white ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w03-dark-brown.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W04-BLACK",
+    "style": "w04",
+    "colour": "Black",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Black, approx #0c0c0c, preserving real fabric shading. Short cropped cross-back tank: preserve the short body and crossed thin straps exactly, do not lengthen the body. Add the exact curved WO1 symbol from image 2 as a small wearer’s left chest print, never typed W O 1 letters, white ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w04-black.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W04-WHITE",
+    "style": "w04",
+    "colour": "White",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: White, approx #F4F3EF, preserving real fabric shading. Short cropped cross-back tank: preserve the short body and crossed thin straps exactly, do not lengthen the body. Add the exact curved WO1 symbol from image 2 as a small wearer’s left chest print, never typed W O 1 letters, dark navy ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w04-black.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W04-PINK",
+    "style": "w04",
+    "colour": "Pink",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Pink, approx #f5dfe2, preserving real fabric shading. Short cropped cross-back tank: preserve the short body and crossed thin straps exactly, do not lengthen the body. Add the exact curved WO1 symbol from image 2 as a small wearer’s left chest print, never typed W O 1 letters, dark navy ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w04-pink.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W04-NAVY-BLUE",
+    "style": "w04",
+    "colour": "Navy Blue",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Navy Blue, approx #1d2f3d, preserving real fabric shading. Short cropped cross-back tank: preserve the short body and crossed thin straps exactly, do not lengthen the body. Add the exact curved WO1 symbol from image 2 as a small wearer’s left chest print, never typed W O 1 letters, white ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w04-navy-blue.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W04-DARK-PURPLE",
+    "style": "w04",
+    "colour": "Dark Purple",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Dark Purple, approx #7f7689, preserving real fabric shading. Short cropped cross-back tank: preserve the short body and crossed thin straps exactly, do not lengthen the body. Add the exact curved WO1 symbol from image 2 as a small wearer’s left chest print, never typed W O 1 letters, white ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w04-dark-purple.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W04-DARK-BROWN",
+    "style": "w04",
+    "colour": "Dark Brown",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Dark Brown, approx #3f3a34, preserving real fabric shading. Short cropped cross-back tank: preserve the short body and crossed thin straps exactly, do not lengthen the body. Add the exact curved WO1 symbol from image 2 as a small wearer’s left chest print, never typed W O 1 letters, white ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w04-dark-brown.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W05-BLACK",
+    "style": "w05",
+    "colour": "Black",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Black, approx #111417, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left thigh near hip print, never typed W O 1 letters, white ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w05-black.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W05-HEATHER-GRAY",
+    "style": "w05",
+    "colour": "Heather Gray",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Heather Gray, approx #dfddd6, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left thigh near hip print, never typed W O 1 letters, dark navy ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w05-heather-gray.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W05-PINK",
+    "style": "w05",
+    "colour": "Pink",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Pink, approx #f8d5ce, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left thigh near hip print, never typed W O 1 letters, dark navy ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w05-pink.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W05-BROWN",
+    "style": "w05",
+    "colour": "Brown",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Brown, approx #3c3024, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left thigh near hip print, never typed W O 1 letters, white ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w05-brown.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W06-BLACK",
+    "style": "w06",
+    "colour": "Black",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Black, approx #111417, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left chest print, never typed W O 1 letters, white ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w06-black.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W06-HEATHER-GRAY",
+    "style": "w06",
+    "colour": "Heather Gray",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Heather Gray, approx #dfddd6, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left chest print, never typed W O 1 letters, dark navy ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w06-heather-gray.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W06-PINK",
+    "style": "w06",
+    "colour": "Pink",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Pink, approx #f8d5ce, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left chest print, never typed W O 1 letters, dark navy ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w06-pink.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W06-BROWN",
+    "style": "w06",
+    "colour": "Brown",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Brown, approx #3c3024, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left chest print, never typed W O 1 letters, white ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w06-brown.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W07-BLACK",
+    "style": "w07",
+    "colour": "Black",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Black, approx #1d1e20, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left thigh near hip print, never typed W O 1 letters, white ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w07-black.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W07-PINK",
+    "style": "w07",
+    "colour": "Pink",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Pink, approx #fbdbdc, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left thigh near hip print, never typed W O 1 letters, dark navy ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w07-pink.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W07-KHAKI",
+    "style": "w07",
+    "colour": "Khaki",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Khaki, approx #aea294, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left thigh near hip print, never typed W O 1 letters, dark navy ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w07-khaki.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W07-LIGHT-PURPLE",
+    "style": "w07",
+    "colour": "Light Purple",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Light Purple, approx #d4c7e5, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left thigh near hip print, never typed W O 1 letters, dark navy ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w07-light-purple.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W07-CARAMEL",
+    "style": "w07",
+    "colour": "Caramel",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Caramel, approx #9a5f3d, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left thigh near hip print, never typed W O 1 letters, white ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w07-caramel.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W08-BLACK",
+    "style": "w08",
+    "colour": "Black",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Black, approx #18181a, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left thigh near hip print, never typed W O 1 letters, white ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w08-black.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W08-PINK",
+    "style": "w08",
+    "colour": "Pink",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Pink, approx #f5d7d9, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left thigh near hip print, never typed W O 1 letters, dark navy ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w08-pink.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W08-KHAKI",
+    "style": "w08",
+    "colour": "Khaki",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Khaki, approx #e4ceb6, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left thigh near hip print, never typed W O 1 letters, dark navy ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w08-khaki.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W08-LIGHT-PURPLE",
+    "style": "w08",
+    "colour": "Light Purple",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Light Purple, approx #CEBEDB, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left thigh near hip print, never typed W O 1 letters, dark navy ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w08-black.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "W08-CARAMEL",
+    "style": "w08",
+    "colour": "Caramel",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Caramel, approx #ba744c, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left thigh near hip print, never typed W O 1 letters, white ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/w08-caramel.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "U01-BLACK",
+    "style": "u01",
+    "colour": "Black",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Black, approx #222222, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left chest print, never typed W O 1 letters, white ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/u01-black.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "U01-WHITE",
+    "style": "u01",
+    "colour": "White",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: White, approx #f6f6f8, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left chest print, never typed W O 1 letters, dark navy ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/u01-white.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "U01-DARK-BLUE",
+    "style": "u01",
+    "colour": "Dark Blue",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Dark Blue, approx #1a202e, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left chest print, never typed W O 1 letters, white ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/u01-dark-blue.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "U01-CHARCOAL",
+    "style": "u01",
+    "colour": "Charcoal",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Charcoal, approx #4f5052, preserving real fabric shading. Add the exact curved WO1 symbol from image 2 as a small wearer’s left chest print, never typed W O 1 letters, white ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/u01-charcoal.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "U02-BLACK",
+    "style": "u02",
+    "colour": "Black",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Black, approx #1b1c1e, preserving real fabric shading. Add a small centered chest print of the exact words \"WON OF ONE\", clean condensed sans serif, white ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/u02-black.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "U02-WHITE",
+    "style": "u02",
+    "colour": "White",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: White, approx #f3f3f3, preserving real fabric shading. Add a small centered chest print of the exact words \"WON OF ONE\", clean condensed sans serif, dark navy ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/u02-white.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "U02-DARK-BLUE",
+    "style": "u02",
+    "colour": "Dark Blue",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Dark Blue, approx #273447, preserving real fabric shading. Add a small centered chest print of the exact words \"WON OF ONE\", clean condensed sans serif, white ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/u02-black.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  },
+  {
+    "sku": "U02-CHARCOAL",
+    "style": "u02",
+    "colour": "Charcoal",
+    "prompt": "Use case: precise-object-edit. Create ONE finished front-view garment-only ecommerce product image, square 1024x1024. Image 1 is the garment construction reference. Image 2 is only the brand logo reference. Preserve the exact garment silhouette, proportions, length, seams, neck or waist shape, sleeves and leg shape from image 1. Show only the garment, no model, body, mannequin, hanger, props or second garment. Colour: Charcoal, approx #515256, preserving real fabric shading. Add a small centered chest print of the exact words \"WON OF ONE\", clean condensed sans serif, white ink. Brand must be on the fabric. Remove all outside captions, colour cards, placeholder labels and outside words. White seamless background, soft subtle product shadow, natural fabric texture, centered garment occupying 75–85% of the canvas height, fully visible with even margins. No decorative text, no watermark. This is a digital product mockup; prioritize exact garment construction.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/output/catalogue-final/references/u02-black.jpg",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/brand/won-of-one-logo.png"
+    ]
+  }
+]

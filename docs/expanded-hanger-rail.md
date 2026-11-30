@@ -19,7 +19,7 @@ Local Apple Vision foreground masks remove the generated studio backgrounds. Fin
 - Product selection, keyboard End, selected product links and colour indices verified.
 - Pause displays still posters for all eight items; resume restores animation.
 - Front and side frames inspected for all six additions. No new unverified back views are exposed.
-- Removed hover-triggered selection because scrolling moved another item under the pointer and changed the selection unexpectedly.
+- Hover-triggered selection was briefly removed because scrolling moved another item under the pointer and changed the selection unexpectedly. It is back, but a hanger is only selected when the mouse itself moves, so scrolling under a still pointer leaves the selection alone.
 
 ## Final hanger treatment
 

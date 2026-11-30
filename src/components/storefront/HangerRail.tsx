@@ -34,6 +34,9 @@ export function HangerRail() {
   const activeClip = hangerClips[variant.sku];
   const hasBack = activeClip ? activeClip.backAvailable !== false : Boolean(backPhoto);
   const initialSelection = useRef(active);
+  // Last pointer position over the rail. Scrolling can slide a different hanger under a still mouse and fire
+  // pointer events at the same coordinates, so hover only selects when the mouse itself has moved.
+  const pointer = useRef<{ x: number; y: number } | null>(null);
 
   useLayoutEffect(() => {
     const button = buttons.current[initialSelection.current];
@@ -63,7 +66,7 @@ export function HangerRail() {
       <div><h2 id="hanger-rail-title">On the rail</h2><p className="rail-summary">Court essentials. Everyday layers.</p></div>
       <nav aria-label="Shop collections"><Link href="/men">Men</Link><Link href="/women">Women</Link></nav>
     </div>
-    <div className="rail-viewport" ref={viewport}>
+    <div className="rail-viewport" ref={viewport} onPointerMove={event => { pointer.current = { x: event.clientX, y: event.clientY }; }} onPointerLeave={() => { pointer.current = null; }}>
       <div className="shoot-rail-track">
         <div className="clothes-bar" aria-hidden="true" />
         {railSelection.map(({ product: item, variant: colour, front, back: reverse }, index) => {
@@ -73,6 +76,11 @@ export function HangerRail() {
           return <button key={colour.sku} ref={element => { buttons.current[index] = element; }}
             className="shoot-rail-item" data-video={Boolean(clip)} aria-label={`${item.name}, ${colour.name}`} aria-pressed={chosen}
             tabIndex={chosen ? 0 : -1} onClick={() => select(index)}
+            onPointerMove={event => {
+              const last = pointer.current;
+              if (event.pointerType !== "mouse" || chosen || (last && last.x === event.clientX && last.y === event.clientY)) return;
+              select(index, false, false);
+            }}
             onKeyDown={event => {
               if (!["ArrowLeft", "ArrowRight", "Home", "End"].includes(event.key)) return;
               event.preventDefault();

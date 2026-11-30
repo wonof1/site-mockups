@@ -33,7 +33,7 @@ function PhotoFlag({ variant, status }: { variant: Variant; status?: PhotoStatus
   return label ? <span className="photo-flag">{label}</span> : null;
 }
 function altText(p: Product, v: Variant, view?: string, status = photoStatus(v)) {
-  const note = status === "placeholder" ? " (placeholder image)" : status === "preview" ? " (colour preview)" : status === "generated" ? " (AI outfit preview)" : status === "mockup" ? " (digital product preview)" : "";
+  const note = status === "placeholder" ? " (placeholder image)" : status === "preview" ? " (colour preview)" : status === "generated" ? " (AI outfit preview)" : status === "mockup" ? " (digital product preview)" : status === "retouched" ? " (retouched shoot photo)" : "";
   return `${p.name}, ${v.name}${view ? `, ${view}` : ""}${note}`;
 }
 // Each route remounts Storefront, so the previous path must outlive the component.
@@ -215,7 +215,7 @@ export default function Storefront({ buyOptions = [] }: { buyOptions?: BuyOption
           <p className="detail-price">{formatPrice(p.price)}</p>
           <p className="chosen"><span>Colour</span> {colour.name}</p>{swatches(p)}
           {currentPhoto.note && <p className="photo-note">{currentPhoto.note}</p>}
-          {status !== "photo" && <p className="photo-note">{status === "generated" ? "AI-generated outfit preview using our model. Fit, colour and proposed logo placement are illustrative." : status === "mockup" ? "Digital product rendering. Colour and print placement are illustrative." : status === "preview" ? "Digitally recoloured preview. See the product views for colour and print details." : "Placeholder image shown. Product photography for this colour is pending."}</p>}
+          {status !== "photo" && <p className="photo-note">{status === "retouched" ? "Original shoot photograph retouched to remove the compression layer beneath the athletic shorts." : status === "generated" ? "AI-generated outfit preview using our model. Fit, colour and proposed logo placement are illustrative." : status === "mockup" ? "Digital product rendering. Colour and print placement are illustrative." : status === "preview" ? "Digitally recoloured preview. See the product views for colour and print details." : "Placeholder image shown. Product photography for this colour is pending."}</p>}
           <PurchaseOptions key={colour.sku} styleId={p.styleId} productName={p.name} options={buyOptions.filter(o => o.colour.toLowerCase() === colour.name.toLowerCase())} />
           <div className="product-controls"><button onClick={() => setEnlarged(!enlarged)}>{enlarged ? "Reduce image" : "Enlarge image"}</button></div>
           <Link className="category-link" href={category}>All {p.category.toLowerCase()}</Link>

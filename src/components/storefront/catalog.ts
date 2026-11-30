@@ -52,7 +52,7 @@ export function backImage(variant: Variant) {
   return "backImage" in variant && typeof variant.backImage === "string" ? variant.backImage : undefined;
 }
 export const photoStatusLabel: Record<PhotoStatus, string> = {
-  photo: "", preview: "Colour preview", placeholder: "Placeholder image", generated: "Outfit preview", mockup: "Product preview",
+  photo: "", preview: "Colour preview", placeholder: "Placeholder image", generated: "Outfit preview", mockup: "Product preview", retouched: "Retouched photo",
 };
 
 export function isDepartment(value: string): value is Department {

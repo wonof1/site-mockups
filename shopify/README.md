@@ -13,9 +13,13 @@ The live store is https://wonof1.com, hosted by Shopify. The existing React desi
 
 ## Deployment
 
-This is a partial theme overlay for the existing Horizon theme, ID `196341006658`. Update only these files; do not replace or delete unrelated theme files. In particular, the locale JSON files are **fragments** and must be merged with the existing theme locale objects. The existing password layout dependencies remain in Horizon. The native footer group has `show_powered_by` set to false.
+This is a partial theme overlay for the Horizon theme. The live copy is "Horizon (expanded rail)", ID `196664131906`, duplicated on 2026-11-30 from the original Horizon theme (`196341006658`, kept unpublished as a fallback). Update only these files; do not replace or delete unrelated theme files. In particular, the locale JSON files are **fragments** and must be merged with the existing theme locale objects. The existing password layout dependencies remain in Horizon. The native footer group has `show_powered_by` set to false.
 
 Use the Shopify connected theme tools to stage the files, preview desktop/mobile, commit, and publish. The theme shell accepts at most 65,536 characters per call. For larger assets, append newline-aligned chunks with quoted heredocs; do not insert newlines inside JavaScript strings. Publishing the GitHub branch alone does not deploy Shopify.
+
+Large files can also be deployed without chunking: push the build to GitHub (the repo is public), duplicate the live theme, then call `themeFilesUpsert` on the unpublished copy with `body: {type: URL}` pointing at the pinned `raw.githubusercontent.com` commit URLs. Check the files with `md5sum` in the theme shell before publishing. The connector can only publish themes it created with its own tools, so a duplicated theme has to be published from Shopify admin.
+
+Media comes in the same way: `fileCreate` accepts public URLs for images. Videos uploaded as `VIDEO` must go through staged uploads and are transcoded; the rail clips are uploaded as `FILE` instead, so Shopify serves the original all-intra encoding with range requests, which keeps scrubbing responsive.
 
 The latest commerce release uses native `/products/<handle>` URLs with the `product.wo1` template. Existing `/pages/shop-*` URLs still render. The product name and category presentation is shared between the rendered pages and browser bundle. Customer imagery has no provenance or retouching labels.
 

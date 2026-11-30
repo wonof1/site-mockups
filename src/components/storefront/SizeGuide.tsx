@@ -206,10 +206,11 @@ export function SizeGuide({ styleId, productName, availableSizes, selectedSize, 
                 <p>{result.between ? "You’re between sizes." : "Your best match."}<small>{result.between ? `Compare ${result.size} with the size next to it in the chart.` : fit === "same" ? "Closest to the garment you measured." : `${result.baseline} is closest; we went one size ${fit === "closer" ? "down" : "up"}.`}</small></p>
               </div>
               <dl className="fit-compare">{guide.compare.map(key => {
-                const theirs = guide.measurements[key]![result.index];
-                const delta = Number(fromCm(theirs - measurements[key]!, unit).toFixed(1));
-                return <div key={key}><dt>{key}</dt><dd>{display(measurements[key]!)} → {display(theirs)} {unit}</dd>
-                  <dd className="fit-delta">{delta === 0 ? "same" : `${delta > 0 ? "+" : "−"}${Math.abs(delta)}`}</dd></div>;
+                // Say how this size differs from their garment in words; under half a centimetre reads as the same.
+                const difference = guide.measurements[key]![result.index] - measurements[key]!;
+                const lengthwise = key === "Length" || key === "Sleeve length";
+                const word = difference > 0 ? lengthwise ? "longer" : "wider" : lengthwise ? "shorter" : "narrower";
+                return <div key={key}><dt>{key}</dt><dd>{Math.abs(difference) < .5 ? "Same" : `${display(Math.abs(difference))} ${unit} ${word}`}</dd></div>;
               })}</dl>
             </> : <p className="fit-empty">Those measurements don’t sit close to any size in this style. Check them against the <button type="button" className="fit-inline" onClick={() => onView("chart")}>size chart</button>.</p>}
         </div>

@@ -8,7 +8,7 @@ The live store is https://wonof1.com, hosted by Shopify. The existing React desi
 - `runtime/router.tsx` adapts the original routes to native Shopify pages. The 18 catalogue pages are listed in `pages.json`; each uses the `wo1` template suffix.
 - `media-inventory.json` lists the local media used by the storefront. `media-map.json` records their uploaded Shopify CDN URLs. Add new uploads to the map before rebuilding. Original Shopify product images remain on their existing CDN URLs.
 - The image JSX adapter adds intrinsic dimensions from the media metadata in both server and browser rendering.
-- `password/` is the source for the native Shopify password page. Shopify validates the password server-side; there is no password embedded in the bundle. Newsletter submissions use Shopify's native customer form. Earlier Kit subscribers remain in Kit; no subscriber migration or email campaign was performed.
+- `password/` is the source for the native Shopify password page. Shopify validates the password server-side; there is no password embedded in the bundle. The primary email form submits to the existing Kit form (9810222); a collapsed ‘Have an early access code?’ section contains Shopify's native password form. No subscriber migration or email campaign was performed.
 - `legal-pages.json` contains the existing policies ported to Shopify pages, with the hosting and newsletter-provider descriptions updated for this deployment.
 
 ## Deployment
@@ -17,11 +17,23 @@ This is a partial theme overlay for the existing Horizon theme, ID `196341006658
 
 Use the Shopify connected theme tools to stage the files, preview desktop/mobile, commit, and publish. The theme shell accepts at most 65,536 characters per call. For larger assets, append newline-aligned chunks with quoted heredocs; do not insert newlines inside JavaScript strings. Publishing the GitHub branch alone does not deploy Shopify.
 
-The November 29, 2026 release was published from theme version `595fb1e085369e97be1e51aa835ebbec6c2178b7`. Password rejection and successful entry were checked on the live domain, together with product colours, gallery views, category navigation, and the size chart. Desktop homepage and shorts detail plus mobile women's collection were visually checked. No image-origin labels or explanatory image captions are shown to customers; provenance remains in source metadata.
+The latest commerce release uses native `/products/<handle>` URLs with the `product.wo1` template. Existing `/pages/shop-*` URLs still render. The product name and category presentation is shared between the rendered pages and browser bundle. Customer imagery has no provenance or retouching labels.
 
-## Buying is not enabled yet
+## Buying and fulfillment
 
-The current 15 Shopify products are drafts with colour-only variants. Their supplier size and fulfillment mapping still needs completing. The storefront therefore displays “Coming soon.” It enables a purchase only when Shopify returns an available variant with both colour and size, in CAD, at the catalogue's expected price. Complete and verify Tapstitch mapping, product availability, and an end-to-end checkout before opening sales. The catalogue pages are not a substitute for publishing correctly configured Shopify product records.
+The 15 products are active on Online Store, with 297 supplier-size/colour variants. Each was initialized to 50 available units at the merchant's existing stock location, as requested. This is a merchant-set selling allowance, not a verified Tapstitch warehouse count. Variant prices, SKUs and colour media are stored in Shopify Admin; do not regenerate them from the theme.
+
+The Shopify runtime fetches current availability and enables Add to cart only for matching CAD-priced colour/size variants. The branded native Liquid cart supports quantity changes, removal, discount totals and Shopify checkout. Checkout keeps Shopify's standard interface. The password gate remains enabled.
+
+Live checks covered adding a size M tee, updating its quantity from one to two, removing the test line, opening checkout, and percentage, BOGO and free-shipping discount calculations. No order was placed, payment submitted, or newsletter subscription created.
+
+### Shipping status
+
+Standard shipping is configured at CAD $13 per order, free from CAD $150. Canada checkout was verified at $13. The US, Mexico and 27 EU countries have an active market with the same standard rate and free-shipping threshold, plus CAD $75 express. Canada's existing CAD $20 express rate remains.
+
+International checkout is **not enabled end to end**: those new shipping options have no stock origin attached. The supplier ships from China, while the current merchant and Tapstitch/ODMPOD locations report Canada. Automatic approval review blocked attaching the Canadian stock origin and blocked creating an unverified China fulfillment location. Resolve the supplier location/mapping before claiming international delivery is available. Shopify also warns that Tapstitch may not work with the newer Markets shipping configuration.
+
+Supplier product pages and the shipping calculator show fabric GSM and first/additional-item shipping estimates, not verified garment shipping weights. Do not enter GSM as product mass or use Canadian carrier quotes for China fulfillment. Tapstitch order synchronization and warehouse weights remain unverified; flat customer-facing rates do not establish that connection.
 
 ## Validation
 

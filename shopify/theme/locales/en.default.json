@@ -1,8 +1,32 @@
 {
   "wo1_entry": {
-    "password": "Store password",
+    "password": "Early access code",
     "email": "Email address",
-    "join": "Join",
+    "join": "Join the list",
     "success": "Thank you. You’re on the list."
+  },
+  "wo1_cart": {
+    "shop": "Shop",
+    "men": "Men",
+    "women": "Women",
+    "unisex": "Unisex",
+    "cart": "Cart",
+    "your_cart": "Your cart",
+    "continue": "Continue shopping",
+    "empty": "Your cart is empty.",
+    "shop_men": "Shop men",
+    "shop_women": "Shop women",
+    "quantity": "Quantity",
+    "remove": "Remove",
+    "update": "Update cart",
+    "summary": "Order summary",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping and taxes calculated at checkout.",
+    "checkout": "Checkout",
+    "legal": "Legal",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "free_shipping": "Your order meets the free standard shipping minimum. Availability confirmed at checkout.",
+    "shipping_remaining": "Add {{ amount }} to reach the free standard shipping minimum. Availability confirmed at checkout."
   }
 }

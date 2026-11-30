@@ -1,5 +1,8 @@
 {% liquid
   assign entry = page.handle | default: 'home'
+  if product != blank
+    assign entry = product.handle | prepend: 'shop-'
+  endif
   assign route = '/'
   case entry
     when 'home'

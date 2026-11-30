@@ -1,4 +1,5 @@
 import { launchStyles } from "./launch-styles";
+import { productPresentation } from "./product-presentation";
 import productMedia from "./product-media.json";
 import { shootPhotos, type ProductPhoto, type PhotoStatus } from "./shoot-media";
 export type { PhotoStatus } from "./shoot-media";
@@ -25,7 +26,7 @@ const treatments: Partial<Record<(typeof launchStyles)[number]["id"], { mark: st
 
 export const catalogue = launchStyles.map(style => ({
   styleId: style.id,
-  id: style.slug, name: style.id === "u01" ? "Boxy T-Shirt — WO1" : style.id === "u02" ? "Boxy T-Shirt — WON OF ONE" : style.name, category: categories[style.id], audience: style.group,
+  id: style.slug, ...productPresentation[style.id], category: categories[style.id], audience: style.group,
   price: style.priceMinor, treatment: treatments[style.id],
   variants: style.colours.map(colour => {
     const originalBack = "backImage" in colour ? colour.backImage : undefined;

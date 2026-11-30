@@ -1,0 +1,42 @@
+<div class="strip"></div>
+<header class="header wo1-cart-header">
+  <nav aria-label="{{ 'wo1_cart.shop' | t }}"><a href="/pages/men">{{ 'wo1_cart.men' | t }}</a><a href="/pages/women">{{ 'wo1_cart.women' | t }}</a></nav>
+  <a class="brand" href="{{ routes.root_url }}" aria-label="WON OF ONE"><img src="https://cdn.shopify.com/s/files/1/1050/9038/4194/files/wo1-store-logo.png?v=1796001112" width="200" height="100" alt="WON OF ONE"></a>
+  <nav><a href="/pages/unisex">{{ 'wo1_cart.unisex' | t }}</a><a href="{{ routes.cart_url }}" aria-current="page">{{ 'wo1_cart.cart' | t }} ({{ cart.item_count }})</a></nav>
+</header>
+<main id="main" class="wo1-cart-page">
+  <div class="wo1-cart-heading"><h1>{{ 'wo1_cart.your_cart' | t }}</h1><a href="/pages/men">{{ 'wo1_cart.continue' | t }}</a></div>
+  {% if cart.empty? %}
+    <div class="wo1-cart-empty"><p>{{ 'wo1_cart.empty' | t }}</p><div><a class="buy-link" href="/pages/men">{{ 'wo1_cart.shop_men' | t }}</a><a class="buy-link" href="/pages/women">{{ 'wo1_cart.shop_women' | t }}</a></div></div>
+  {% else %}
+    <form action="{{ routes.cart_url }}" method="post" class="wo1-cart-layout">
+      <div class="wo1-cart-items">
+        {% for item in cart.items %}
+          <article class="wo1-cart-item">
+            <a href="{{ item.url }}" class="wo1-cart-image">{% if item.image %}{{ item.image | image_url: width: 480 | image_tag: widths: '160,320,480', sizes: '(max-width: 650px) 100px, 160px', loading: 'lazy', alt: item.product.title }}{% endif %}</a>
+            <div class="wo1-cart-details"><h2><a href="{{ item.url }}">{{ item.product.title | escape }}</a></h2><p>{{ item.product.type | escape }}</p>
+              {% unless item.product.has_only_default_variant %}<p>{{ item.variant.title | escape }}</p>{% endunless %}
+              {% if item.selling_plan_allocation %}<p>{{ item.selling_plan_allocation.selling_plan.name | escape }}</p>{% endif %}
+              {% for property in item.properties %}{% assign first_character = property.first | slice: 0 %}{% if property.last != blank and first_character != '_' %}<p>{{ property.first | escape }}: {{ property.last | escape }}</p>{% endif %}{% endfor %}
+              <div class="wo1-cart-actions"><label for="Quantity-{{ forloop.index }}">{{ 'wo1_cart.quantity' | t }}<input id="Quantity-{{ forloop.index }}" type="number" name="updates[]" value="{{ item.quantity }}" min="0" step="1" inputmode="numeric" aria-label="{{ 'wo1_cart.quantity' | t }}: {{ item.product.title | escape }}, {{ item.variant.title | escape }}"></label><a href="{{ item.url_to_remove }}">{{ 'wo1_cart.remove' | t }}</a></div>
+            </div>
+            <div class="wo1-cart-price">{% if item.original_line_price > item.final_line_price %}<s>{{ item.original_line_price | money }}</s>{% endif %}<span>{{ item.final_line_price | money }}</span>{% for discount in item.line_level_discount_allocations %}<small>{{ discount.discount_application.title | escape }}</small>{% endfor %}</div>
+          </article>
+        {% endfor %}
+        <button type="submit" name="update" class="wo1-cart-update">{{ 'wo1_cart.update' | t }}</button>
+      </div>
+      <aside class="wo1-cart-summary">
+        <h2>{{ 'wo1_cart.summary' | t }}</h2>
+        {% if cart.currency.iso_code == 'CAD' %}
+          <p class="wo1-cart-shipping">{% if cart.total_price >= 15000 %}{{ 'wo1_cart.free_shipping' | t }}{% else %}{% assign remaining = 15000 | minus: cart.total_price | money_with_currency %}{{ 'wo1_cart.shipping_remaining' | t: amount: remaining }}{% endif %}</p>
+        {% endif %}
+        {% for discount in cart.cart_level_discount_applications %}<p class="wo1-cart-total"><span>{{ discount.title | escape }}</span><span>−{{ discount.total_allocated_amount | money }}</span></p>{% endfor %}
+        <p class="wo1-cart-total"><span>{{ 'wo1_cart.subtotal' | t }}</span><strong>{{ cart.total_price | money_with_currency }}</strong></p>
+        <p class="wo1-cart-note">{{ 'wo1_cart.shipping' | t }}</p>
+        <button type="submit" name="checkout" class="buy-link">{{ 'wo1_cart.checkout' | t }}</button>
+      </aside>
+    </form>
+  {% endif %}
+</main>
+<footer class="live-footer"><span>WO1 · WON OF ONE</span><nav aria-label="{{ 'wo1_cart.legal' | t }}"><a href="/pages/privacy">{{ 'wo1_cart.privacy' | t }}</a><a href="/pages/terms">{{ 'wo1_cart.terms' | t }}</a></nav><span>© {{ 'now' | date: '%Y' }}</span></footer>
+{% schema %}{"name":"WO1 cart","settings":[]}{% endschema %}

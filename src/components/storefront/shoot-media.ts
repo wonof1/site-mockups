@@ -1,6 +1,6 @@
 import womensMedia from "./womens-media.json";
 
-export type PhotoStatus = "photo" | "preview" | "placeholder" | "generated" | "mockup";
+export type PhotoStatus = "photo" | "preview" | "placeholder" | "generated" | "mockup" | "retouched";
 export type ProductPhoto = {
   src: string;
   label: string;
@@ -12,6 +12,10 @@ export type ProductPhoto = {
 // Boxy sample mapping confirmed by the user: U01 = WO1, U02 = wordmark.
 const shoot = (name: string) => `/storefront/shoot/${name}.webp`;
 export const shootPhotos: Record<string, ProductPhoto[]> = {
+  "M02-BLACK": [
+    { src: shoot("m02-black-front-retouched"), label: "On model · front", status: "retouched", view: "front" },
+    { src: shoot("m02-black-outfit-retouched"), label: "On model · outfit", status: "retouched", view: "outfit" },
+  ],
   "U01-BLACK": [
     { src: shoot("boxy-black-wo1-front"), label: "On model · front", status: "photo", view: "front" },
     { src: shoot("boxy-black-wo1-back"), label: "On model · back", status: "photo", view: "back" },

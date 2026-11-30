@@ -1,0 +1,19 @@
+{
+  "wo1_entry": {
+    "name": "WO1 password page",
+    "logo": "Logo",
+    "image": "Studio photograph",
+    "background": "Background",
+    "foreground": "Text",
+    "collection": "Collection",
+    "heading": "Heading",
+    "intro": "Introduction",
+    "button_label": "Enter button",
+    "signup_label": "Newsletter toggle",
+    "consent": "Newsletter consent",
+    "footer": "Footer",
+    "caption": "Photo caption",
+    "social_label": "Social label",
+    "social_url": "Social link"
+  }
+}

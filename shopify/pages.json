@@ -1,0 +1,92 @@
+[
+  {
+    "handle": "men",
+    "title": "Men",
+    "route": "/men"
+  },
+  {
+    "handle": "women",
+    "title": "Women",
+    "route": "/women"
+  },
+  {
+    "handle": "unisex",
+    "title": "Unisex",
+    "route": "/unisex"
+  },
+  {
+    "handle": "shop-men-s-athletic-t-shirt",
+    "title": "Men’s Athletic T-Shirt",
+    "route": "/product/men/men-s-athletic-t-shirt"
+  },
+  {
+    "handle": "shop-men-s-athletic-shorts-won-of-one",
+    "title": "Men’s Athletic Shorts — WON OF ONE",
+    "route": "/product/men/men-s-athletic-shorts-won-of-one"
+  },
+  {
+    "handle": "shop-men-s-athletic-shorts-wo1",
+    "title": "Men’s Athletic Shorts — WO1",
+    "route": "/product/men/men-s-athletic-shorts-wo1"
+  },
+  {
+    "handle": "shop-men-s-compression-shorts",
+    "title": "Men’s Compression Shorts",
+    "route": "/product/men/men-s-compression-shorts"
+  },
+  {
+    "handle": "shop-men-s-quarter-zip-drop-shoulder-sweatshirt",
+    "title": "Men’s Quarter-Zip Drop Shoulder Sweatshirt",
+    "route": "/product/men/men-s-quarter-zip-drop-shoulder-sweatshirt"
+  },
+  {
+    "handle": "shop-women-s-athletic-t-shirt",
+    "title": "Women’s Athletic T-Shirt",
+    "route": "/product/women/women-s-athletic-t-shirt"
+  },
+  {
+    "handle": "shop-women-s-cropped-athletic-t-shirt",
+    "title": "Women’s Cropped Athletic T-Shirt",
+    "route": "/product/women/women-s-cropped-athletic-t-shirt"
+  },
+  {
+    "handle": "shop-women-s-cross-back-tank-won-of-one",
+    "title": "Women’s Cross-Back Tank — WON OF ONE",
+    "route": "/product/women/women-s-cross-back-tank-won-of-one"
+  },
+  {
+    "handle": "shop-women-s-cross-back-tank-wo1",
+    "title": "Women’s Cross-Back Tank — WO1",
+    "route": "/product/women/women-s-cross-back-tank-wo1"
+  },
+  {
+    "handle": "shop-women-s-wide-leg-sweatpants",
+    "title": "Women’s Wide-Leg Sweatpants",
+    "route": "/product/women/women-s-wide-leg-sweatpants"
+  },
+  {
+    "handle": "shop-women-s-full-zip-sports-jacket",
+    "title": "Women’s Full-Zip Sports Jacket",
+    "route": "/product/women/women-s-full-zip-sports-jacket"
+  },
+  {
+    "handle": "shop-women-s-lycra-yoga-flared-leggings",
+    "title": "Women’s Lycra Yoga Flared Leggings",
+    "route": "/product/women/women-s-lycra-yoga-flared-leggings"
+  },
+  {
+    "handle": "shop-women-s-lycra-high-waisted-leggings",
+    "title": "Women’s Lycra High-Waisted Leggings",
+    "route": "/product/women/women-s-lycra-high-waisted-leggings"
+  },
+  {
+    "handle": "shop-essential-sorona-boxy-t-shirt",
+    "title": "Boxy T-Shirt — WO1",
+    "route": "/product/unisex/essential-sorona-boxy-t-shirt"
+  },
+  {
+    "handle": "shop-unisex-sorona-boxy-t-shirt",
+    "title": "Boxy T-Shirt — WON OF ONE",
+    "route": "/product/unisex/unisex-sorona-boxy-t-shirt"
+  }
+]

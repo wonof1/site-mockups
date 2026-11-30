@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="{{ request.locale.iso_code }}">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ page_title | escape }} | WON OF ONE</title>
+<meta name="description" content="{{ page_description | default: shop.description | escape }}">
+<link rel="canonical" href="{{ canonical_url }}">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap" rel="stylesheet">
+{{ 'wo1-storefront.css' | asset_url | stylesheet_tag }}
+{{ content_for_header }}
+</head><body>{{ content_for_layout }}<script src="{{ 'wo1-storefront.js' | asset_url }}" defer></script></body></html>

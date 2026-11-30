@@ -92,7 +92,6 @@ export function HangerRail() {
           <button onClick={() => setBack(value => !value)} aria-pressed={back}>{back ? "Show front" : "Show back"}</button>
           <Link href={`/product/men/${tee.id}`} onClick={() => setPreferences(state => ({ ...state, [tee.id]: active }))}>View product</Link>
         </div>
-        <small className="rail-preview-note">Animated product preview</small>
       </div>
       <button className="rail-text-control" aria-label="Next hanger" onClick={() => select(active + 1)}>Next</button>
     </div>

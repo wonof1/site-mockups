@@ -39,5 +39,5 @@ for (const [sku, mark] of [['U01-BLACK', 'wo1'], ['U02-BLACK', 'wordmark']]) {
   assert(variant.backImage.includes(`boxy-black-${mark}-back`), `${sku}: matching back`);
 }
 const shorts = variants.find(v => v.sku === 'M02-BLACK');
-assert(shorts.image.includes('m02-black-front'), 'Wordmark shorts should show the clean product view');
+assert(shorts.image.includes('m02-black-front-retouched'), 'Wordmark shorts should show the edited shoot photo without the compression layer');
 console.log('Passed: 15 styles, 60 unique colour variants; all gallery files present; no placeholders or layered shorts; confirmed boxy photos.');

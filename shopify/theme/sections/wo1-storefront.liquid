@@ -1,0 +1,69 @@
+{% liquid
+  assign entry = page.handle | default: 'home'
+  assign route = '/'
+  case entry
+    when 'home'
+      assign route = '/'
+    when 'men'
+      assign route = '/men'
+    when 'women'
+      assign route = '/women'
+    when 'unisex'
+      assign route = '/unisex'
+    when 'shop-men-s-athletic-t-shirt'
+      assign route = '/product/men/men-s-athletic-t-shirt'
+    when 'shop-men-s-athletic-shorts-won-of-one'
+      assign route = '/product/men/men-s-athletic-shorts-won-of-one'
+    when 'shop-men-s-athletic-shorts-wo1'
+      assign route = '/product/men/men-s-athletic-shorts-wo1'
+    when 'shop-men-s-compression-shorts'
+      assign route = '/product/men/men-s-compression-shorts'
+    when 'shop-men-s-quarter-zip-drop-shoulder-sweatshirt'
+      assign route = '/product/men/men-s-quarter-zip-drop-shoulder-sweatshirt'
+    when 'shop-women-s-athletic-t-shirt'
+      assign route = '/product/women/women-s-athletic-t-shirt'
+    when 'shop-women-s-cropped-athletic-t-shirt'
+      assign route = '/product/women/women-s-cropped-athletic-t-shirt'
+    when 'shop-women-s-cross-back-tank-won-of-one'
+      assign route = '/product/women/women-s-cross-back-tank-won-of-one'
+    when 'shop-women-s-cross-back-tank-wo1'
+      assign route = '/product/women/women-s-cross-back-tank-wo1'
+    when 'shop-women-s-wide-leg-sweatpants'
+      assign route = '/product/women/women-s-wide-leg-sweatpants'
+    when 'shop-women-s-full-zip-sports-jacket'
+      assign route = '/product/women/women-s-full-zip-sports-jacket'
+    when 'shop-women-s-lycra-yoga-flared-leggings'
+      assign route = '/product/women/women-s-lycra-yoga-flared-leggings'
+    when 'shop-women-s-lycra-high-waisted-leggings'
+      assign route = '/product/women/women-s-lycra-high-waisted-leggings'
+    when 'shop-essential-sorona-boxy-t-shirt'
+      assign route = '/product/unisex/essential-sorona-boxy-t-shirt'
+    when 'shop-unisex-sorona-boxy-t-shirt'
+      assign route = '/product/unisex/unisex-sorona-boxy-t-shirt'
+  endcase
+%}
+<div id="wo1-storefront" data-path="{{ route | escape }}">
+{%- case entry -%}
+{%- when 'home' -%}{% render 'wo1-home' %}
+{%- when 'men' -%}{% render 'wo1-men' %}
+{%- when 'women' -%}{% render 'wo1-women' %}
+{%- when 'unisex' -%}{% render 'wo1-unisex' %}
+{%- when 'shop-men-s-athletic-t-shirt' -%}{% render 'wo1-shop-men-s-athletic-t-shirt' %}
+{%- when 'shop-men-s-athletic-shorts-won-of-one' -%}{% render 'wo1-shop-men-s-athletic-shorts-won-of-one' %}
+{%- when 'shop-men-s-athletic-shorts-wo1' -%}{% render 'wo1-shop-men-s-athletic-shorts-wo1' %}
+{%- when 'shop-men-s-compression-shorts' -%}{% render 'wo1-shop-men-s-compression-shorts' %}
+{%- when 'shop-men-s-quarter-zip-drop-shoulder-sweatshirt' -%}{% render 'wo1-shop-men-s-quarter-zip-drop-shoulder-sweatshirt' %}
+{%- when 'shop-women-s-athletic-t-shirt' -%}{% render 'wo1-shop-women-s-athletic-t-shirt' %}
+{%- when 'shop-women-s-cropped-athletic-t-shirt' -%}{% render 'wo1-shop-women-s-cropped-athletic-t-shirt' %}
+{%- when 'shop-women-s-cross-back-tank-won-of-one' -%}{% render 'wo1-shop-women-s-cross-back-tank-won-of-one' %}
+{%- when 'shop-women-s-cross-back-tank-wo1' -%}{% render 'wo1-shop-women-s-cross-back-tank-wo1' %}
+{%- when 'shop-women-s-wide-leg-sweatpants' -%}{% render 'wo1-shop-women-s-wide-leg-sweatpants' %}
+{%- when 'shop-women-s-full-zip-sports-jacket' -%}{% render 'wo1-shop-women-s-full-zip-sports-jacket' %}
+{%- when 'shop-women-s-lycra-yoga-flared-leggings' -%}{% render 'wo1-shop-women-s-lycra-yoga-flared-leggings' %}
+{%- when 'shop-women-s-lycra-high-waisted-leggings' -%}{% render 'wo1-shop-women-s-lycra-high-waisted-leggings' %}
+{%- when 'shop-essential-sorona-boxy-t-shirt' -%}{% render 'wo1-shop-essential-sorona-boxy-t-shirt' %}
+{%- when 'shop-unisex-sorona-boxy-t-shirt' -%}{% render 'wo1-shop-unisex-sorona-boxy-t-shirt' %}
+{%- else -%}{% render 'wo1-home' %}
+{%- endcase -%}
+</div>
+{% schema %}{"name":"WO1 storefront","settings":[]}{% endschema %}

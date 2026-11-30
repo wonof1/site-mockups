@@ -44,16 +44,9 @@ export const catalogue = launchStyles.map(style => ({
 export type Product = (typeof catalogue)[number];
 export type Variant = Product["variants"][number];
 
-/** "photo" = verified front/back photography; everything else must stay labelled. */
-export function photoStatus(variant: Variant): PhotoStatus {
-  return variant.mediaStatus;
-}
 export function backImage(variant: Variant) {
   return "backImage" in variant && typeof variant.backImage === "string" ? variant.backImage : undefined;
 }
-export const photoStatusLabel: Record<PhotoStatus, string> = {
-  photo: "", preview: "Colour preview", placeholder: "Placeholder image", generated: "Outfit preview", mockup: "Product preview",
-};
 
 export function isDepartment(value: string): value is Department {
   return departments.some(dept => dept === value);

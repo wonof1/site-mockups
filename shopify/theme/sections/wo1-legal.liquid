@@ -1,0 +1,10 @@
+<header class="header"><a href="{{ routes.root_url }}">WON OF ONE</a></header>
+<main id="main" class="wo1-legal">{{ page.content }}</main>
+{% style %}
+.wo1-legal {max-width:800px;margin:60px auto;padding:0 24px 60px;line-height:1.8}
+.wo1-legal h1 {font-size:36px;line-height:1.2;margin:18px 0 24px}
+.wo1-legal h2 {font-size:22px;margin:32px 0 12px}
+.wo1-legal a {text-decoration:underline}
+.wo1-legal .effective {margin-top:16px;color:#657067}
+{% endstyle %}
+{% schema %}{"name":"Legal page","settings":[]}{% endschema %}

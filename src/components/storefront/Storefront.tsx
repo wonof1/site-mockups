@@ -47,8 +47,6 @@ export default function Storefront({ buyOptions = [] }: { buyOptions?: BuyOption
   const [productColour, setProductColour] = useState<{ path: string; index: number } | null>(null);
   const [open, setOpen] = useState<Department | "all" | null>(null);
   const closeMenu = useCallback(() => setOpen(null), []);
-  const [enlarged, setEnlarged] = useState(false);
-  const [gallerySelection, setGallerySelection] = useState<{ sku: string; index: number } | null>(null);
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
@@ -69,14 +67,11 @@ export default function Storefront({ buyOptions = [] }: { buyOptions?: BuyOption
   const choose = (p: Product, index: number) => {
     if (page === "product") setProductColour({ path: pathname, index });
     else setSelected(s => ({ ...s, [p.id]: index }));
-    setGallerySelection(null);
-    setEnlarged(false);
   };
 
   useEffect(() => {
-    setOpen(null); setEnlarged(false);
+    setOpen(null);
     setProductColour(null);
-    setGallerySelection(null);
     const from = lastPath;
     lastPath = pathname;
     if (from && from !== pathname) {
@@ -103,7 +98,7 @@ export default function Storefront({ buyOptions = [] }: { buyOptions?: BuyOption
     const closeOutside = (e: Event) => { if (!navigation.current?.contains(e.target as Node)) setOpen(null); };
     const escape = (e: KeyboardEvent) => {
       if (e.key !== "Escape") return;
-      setOpen(null); setEnlarged(false);
+      setOpen(null);
       if (navigation.current?.contains(document.activeElement)) {
         suppressFocus.current = true; trigger.current?.focus(); suppressFocus.current = false;
       }
@@ -181,21 +176,16 @@ export default function Storefront({ buyOptions = [] }: { buyOptions?: BuyOption
     const category = categoryUrl(dept, p.category);
     const colour = variant(p);
     const views = colour.photos;
-    const activeView = gallerySelection?.sku === colour.sku ? gallerySelection.index : 0;
-    const currentPhoto = views[activeView] ?? views[0];
-    const current = currentPhoto.src;
+    const related = (isDepartment(dept) ? departmentProducts(dept) : catalogue)
+      .filter(item => item.styleId !== p.styleId && item.styleId !== "w04" && !(p.styleId === "w04" && item.styleId === "w03"))
+      .slice(0, 4);
     return <section className="product-page">
       <Breadcrumb><Link href={back}>{title(dept)}</Link><span aria-hidden="true">/</span><Link href={category}>{p.category}</Link></Breadcrumb>
-      <div className={`product-layout product-layout--split${enlarged ? " is-enlarged" : ""}`}>
-        <div className="gallery-stage">
-          <button className={`gallery${enlarged ? " enlarged" : ""}`} onClick={() => setEnlarged(!enlarged)} aria-label={`${enlarged ? "Reduce" : "Enlarge"} ${p.name}`} aria-pressed={enlarged}>
-            <Photo key={current} src={current} alt={altText(p, colour, currentPhoto.label)} eager />
-          </button>
-          {views.length > 1 && <div className="gallery-thumbs" role="group" aria-label={`${colour.name} views`}>
-            {views.map((view, index) => <button key={view.src} aria-pressed={index === activeView} onClick={() => { setGallerySelection({ sku: colour.sku, index }); setEnlarged(false); }}>
-              <span className="thumb-frame"><img src={view.src} alt="" decoding="async" /></span><span>{view.label}</span>
-            </button>)}
-          </div>}
+      <div className="product-layout product-layout--split">
+        <div className={`product-gallery${views.length > 1 ? " has-many" : ""}`} role="group" aria-label={`${p.name}, ${colour.name} photos`}>
+          {views.map((view, index) => <figure key={view.src} className={`product-photo${/^product/i.test(view.label) ? " is-product" : ""}`}>
+            <Photo src={view.src} alt={altText(p, colour, view.label)} eager={index < 2} />
+          </figure>)}
         </div>
         <div className="product-info">
           <p className="product-eyebrow"><Link href={back}>{title(dept)}</Link><span aria-hidden="true"> · </span><Link href={category}>{p.category}</Link></p>
@@ -203,8 +193,29 @@ export default function Storefront({ buyOptions = [] }: { buyOptions?: BuyOption
           <p className="detail-price">{formatPrice(p.price)}</p>
           <p className="chosen"><span>Colour</span> {colour.name}</p>{swatches(p)}
           <PurchaseOptions key={colour.sku} styleId={p.styleId} productName={p.name} options={buyOptions.filter(o => o.colour.toLowerCase() === colour.name.toLowerCase())} />
+          <div className="product-sections">
+            <details>
+              <summary>Details</summary>
+              <ul>
+                <li>{p.categoryLabel}</li>
+                <li>Colour: {colour.name}</li>
+                <li>Style: {colour.sku}</li>
+                <li>Produced and shipped by our manufacturing partner.</li>
+              </ul>
+            </details>
+            <details>
+              <summary>Shipping &amp; returns</summary>
+              <p>Shipping is calculated at checkout. Orders may ship from outside Canada, and delivery times shown at checkout are estimates.</p>
+              <p>If an item arrives faulty, damaged or wrong, email <a href="mailto:support@wonof1.com">support@wonof1.com</a> within 14 days of delivery and we’ll send a replacement or a refund. We don’t accept change-of-mind returns, including the wrong size, so please check the size guide first.</p>
+              <p><Link href="https://wonof1.com/terms/">Full terms</Link></p>
+            </details>
+          </div>
         </div>
       </div>
+      {related.length > 0 && <section className="related-products" aria-labelledby="related-title">
+        <h2 id="related-title">You may also like</h2>
+        <div className="products">{related.map(item => card(item, dept))}</div>
+      </section>}
     </section>;
   }
 

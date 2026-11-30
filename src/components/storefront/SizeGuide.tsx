@@ -210,7 +210,9 @@ export function SizeGuide({ styleId, productName, availableSizes, selectedSize, 
                 const difference = guide.measurements[key]![result.index] - measurements[key]!;
                 const lengthwise = key === "Length" || key === "Sleeve length";
                 const word = difference > 0 ? lengthwise ? "longer" : "wider" : lengthwise ? "shorter" : "narrower";
-                return <div key={key}><dt>{key}</dt><dd>{Math.abs(difference) < .5 ? "Same" : `${display(Math.abs(difference))} ${unit} ${word}`}</dd></div>;
+                const amount = display(Math.abs(difference));
+                const unitWord = unit === "cm" ? "cm" : amount === "1" ? "inch" : "inches";
+                return <div key={key}><dt>{key}</dt><dd>{Math.abs(difference) < .5 ? "Same" : `${amount} ${unitWord} ${word}`}</dd></div>;
               })}</dl>
             </> : <p className="fit-empty">Those measurements don’t sit close to any size in this style. Check them against the <button type="button" className="fit-inline" onClick={() => onView("chart")}>size chart</button>.</p>}
         </div>

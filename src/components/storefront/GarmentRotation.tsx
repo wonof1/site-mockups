@@ -1,12 +1,14 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { prefersReducedMotion } from "./motion";
 
 export type RotationClip = {
   src: string;
   posters: { front: string; back: string; side: string };
   times: { front: number; back: number; side: number };
+  backAvailable?: boolean;
+  scale?: number;
 };
 
 /** A real garment video, scrubbed between inspected front/side/back frames. */
@@ -56,7 +58,8 @@ export function GarmentRotation({ clip, view, moving }: {
   }, [clip, view, moving, nearby, ready, failed, reduced]);
 
   const animate = !reduced && moving && !failed;
-  return <span className="garment-rotation" ref={container} data-ready={ready && animate}>
+  const placement = { "--garment-scale": clip.scale ?? 1 } as CSSProperties;
+  return <span className="garment-rotation" ref={container} style={placement} data-ready={ready && animate}>
     <img className="garment-rotation-poster" src={clip.posters[view]} alt="" loading="lazy" decoding="async" draggable={false} />
     {!failed && <video ref={video} src={(nearby && animate) || ready ? clip.src : undefined} muted playsInline preload="auto" aria-hidden="true" tabIndex={-1}
       onLoadedData={event => {

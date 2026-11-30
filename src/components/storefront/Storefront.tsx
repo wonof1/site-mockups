@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { productReturnPath, transitionHome, useProductTransitions } from "./useProductTransitions";
+import { transitionHome, useProductTransitions } from "./useProductTransitions";
 import { MobileMenu } from "./MobileMenu";
 import { InstagramFeed } from "./InstagramFeed";
 import { backImage, catalogue, departments, departmentCategories, departmentProducts, formatPrice, isDepartment, type Department, type Product, type Variant } from "./catalog";
@@ -179,8 +179,6 @@ export default function Storefront({ buyOptions = [] }: { buyOptions?: BuyOption
   function ProductPage({ p, dept }: { p: Product; dept: string }) {
     const back = `/${dept}`;
     const category = categoryUrl(dept, p.category);
-    const returnTo = productReturnPath(pathname, back);
-    const returnLabel = returnTo === "/" ? "Home" : decodeURIComponent(returnTo.split("/").filter(Boolean).map(title).join(" / "));
     const colour = variant(p);
     const views = colour.photos;
     const activeView = gallerySelection?.sku === colour.sku ? gallerySelection.index : 0;
@@ -188,12 +186,7 @@ export default function Storefront({ buyOptions = [] }: { buyOptions?: BuyOption
     const current = currentPhoto.src;
     return <section className="product-page">
       <Breadcrumb><Link href={back}>{title(dept)}</Link><span aria-hidden="true">/</span><Link href={category}>{p.category}</Link></Breadcrumb>
-      <div className={`product-layout${enlarged ? " is-enlarged" : ""}`}>
-        <div className="product-title">
-          <Link className="product-back" href={returnTo}>{returnLabel}</Link>
-          <h1>{p.name}</h1>
-          <p className="product-category">{p.categoryLabel}</p>
-        </div>
+      <div className={`product-layout product-layout--split${enlarged ? " is-enlarged" : ""}`}>
         <div className="gallery-stage">
           <button className={`gallery${enlarged ? " enlarged" : ""}`} onClick={() => setEnlarged(!enlarged)} aria-label={`${enlarged ? "Reduce" : "Enlarge"} ${p.name}`} aria-pressed={enlarged}>
             <Photo key={current} src={current} alt={altText(p, colour, currentPhoto.label)} eager />
@@ -205,11 +198,11 @@ export default function Storefront({ buyOptions = [] }: { buyOptions?: BuyOption
           </div>}
         </div>
         <div className="product-info">
+          <p className="product-eyebrow"><Link href={back}>{title(dept)}</Link><span aria-hidden="true"> · </span><Link href={category}>{p.category}</Link></p>
+          <h1 className="product-name">{p.name.replace(/^won of one\s+/i, "")}</h1>
           <p className="detail-price">{formatPrice(p.price)}</p>
           <p className="chosen"><span>Colour</span> {colour.name}</p>{swatches(p)}
           <PurchaseOptions key={colour.sku} styleId={p.styleId} productName={p.name} options={buyOptions.filter(o => o.colour.toLowerCase() === colour.name.toLowerCase())} />
-          <div className="product-controls"><button onClick={() => setEnlarged(!enlarged)}>{enlarged ? "Reduce image" : "Enlarge image"}</button></div>
-          <Link className="category-link" href={category}>All {p.category.toLowerCase()}</Link>
         </div>
       </div>
     </section>;

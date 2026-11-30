@@ -1,0 +1,248 @@
+[
+  {
+    "sku": "w05-heather-gray",
+    "description": "Heather-gray wide-leg sweatpants, elastic drawstring waistband, small WO1 at left hip, wide straight draped legs",
+    "hanger": "a natural light wood trouser clip hanger with two small silver clips gripping the waistband",
+    "index": 0,
+    "job_id": "3c3d0a87-a6ee-4f6b-80f6-aa909b4bc5ba",
+    "status": "pending",
+    "adjustments": {
+      "medias[0].role": {
+        "requested": "image",
+        "used": "image_references",
+        "reason": "Seedance 2.5 backend expects schema-key media roles"
+      },
+      "medias[1].role": {
+        "requested": "image",
+        "used": "image_references",
+        "reason": "Seedance 2.5 backend expects schema-key media roles"
+      }
+    },
+    "params": {
+      "model": "seedance_2_5",
+      "mode": "omni_reference",
+      "duration": 8,
+      "aspect_ratio": "3:4",
+      "resolution": "1080p",
+      "generate_audio": false,
+      "count": 1,
+      "prompt": "Single photoreal e-commerce hanging garment rotation for an interactive clothing rail. Product reference image 1 is the exact garment: Heather-gray wide-leg sweatpants, elastic drawstring waistband, small WO1 at left hip, wide straight draped legs. Preserve its colour, silhouette, seams and exact logo shape, size and placement. Reference image 2 is ONLY the hanger/framing style; do not copy its T-shirt. Hang this one garment naturally on a natural light wood trouser clip hanger with two small silver clips gripping the waistband, with a slim dark silver curved hook at the top. Empty garment, no mannequin or person, naturally draped fabric. Pure uniform white #FFFFFF background, no ground, no contact shadow, no rack, no captions, no extra objects. Fixed straight-on orthographic-style camera, no pan or zoom. Entire hanger and garment visible at all times in portrait 3:4, hook top at 6% of image height, garment hem at 92%, centered horizontally. Rotate hanger and garment together uniformly around a fixed vertical axis: exact front at 0 seconds, side at 2 seconds, back at 4 seconds, other side at 6 seconds, exact front at 8 seconds. Physically coherent cloth, no flapping or deformation, no changing print, no new back logo. Back is plain with only the garment's existing construction. Hook stays centered throughout. Silent.",
+      "medias": [
+        {
+          "role": "image",
+          "value": "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/wo1-store-products-w05-heather-gray.webp?v=1796001112"
+        },
+        {
+          "role": "image",
+          "value": "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/wo1-store-hanger-rotations-m01-navy-blue-front.webp?v=1796001112"
+        }
+      ]
+    },
+    "quotedCredits": 128
+  },
+  {
+    "sku": "w03-pink",
+    "description": "Pink cropped cross-back tank, thin crossed back straps and small WON OF ONE centered chest wordmark",
+    "hanger": "a natural light wood hanger supporting both shoulder straps",
+    "index": 1,
+    "job_id": "4141d5f0-5095-47eb-8421-e59f5d74ba80",
+    "status": "pending",
+    "adjustments": {
+      "medias[0].role": {
+        "requested": "image",
+        "used": "image_references",
+        "reason": "Seedance 2.5 backend expects schema-key media roles"
+      },
+      "medias[1].role": {
+        "requested": "image",
+        "used": "image_references",
+        "reason": "Seedance 2.5 backend expects schema-key media roles"
+      }
+    },
+    "params": {
+      "model": "seedance_2_5",
+      "mode": "omni_reference",
+      "duration": 8,
+      "aspect_ratio": "3:4",
+      "resolution": "1080p",
+      "generate_audio": false,
+      "count": 1,
+      "prompt": "Single photoreal e-commerce hanging garment rotation for an interactive clothing rail. Product reference image 1 is the exact garment: Pink cropped cross-back tank, thin crossed back straps and small WON OF ONE centered chest wordmark. Preserve its colour, silhouette, seams and exact logo shape, size and placement. Reference image 2 is ONLY the hanger/framing style; do not copy its T-shirt. Hang this one garment naturally on a natural light wood hanger supporting both shoulder straps, with a slim dark silver curved hook at the top. Empty garment, no mannequin or person, naturally draped fabric. Pure uniform white #FFFFFF background, no ground, no contact shadow, no rack, no captions, no extra objects. Fixed straight-on orthographic-style camera, no pan or zoom. Entire hanger and garment visible at all times in portrait 3:4, hook top at 6% of image height, garment hem at 92%, centered horizontally. Rotate hanger and garment together uniformly around a fixed vertical axis: exact front at 0 seconds, side at 2 seconds, back at 4 seconds, other side at 6 seconds, exact front at 8 seconds. Physically coherent cloth, no flapping or deformation, no changing print, no new back logo. Back is plain with only the garment's existing construction. Hook stays centered throughout. Silent.",
+      "medias": [
+        {
+          "role": "image",
+          "value": "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/wo1-store-products-w03-pink.webp?v=1796001112"
+        },
+        {
+          "role": "image",
+          "value": "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/wo1-store-hanger-rotations-m01-navy-blue-front.webp?v=1796001112"
+        }
+      ]
+    },
+    "quotedCredits": 128
+  },
+  {
+    "sku": "m05-beige",
+    "description": "Beige quarter-zip sweatshirt, stand collar, small WO1 left chest, long sleeves and rib cuffs",
+    "hanger": "a natural light wood triangular clothes hanger",
+    "index": 2,
+    "job_id": "2ffbad2b-1144-4a3f-9ea4-9f958866e405",
+    "status": "pending",
+    "adjustments": {
+      "medias[0].role": {
+        "requested": "image",
+        "used": "image_references",
+        "reason": "Seedance 2.5 backend expects schema-key media roles"
+      },
+      "medias[1].role": {
+        "requested": "image",
+        "used": "image_references",
+        "reason": "Seedance 2.5 backend expects schema-key media roles"
+      }
+    },
+    "params": {
+      "model": "seedance_2_5",
+      "mode": "omni_reference",
+      "duration": 8,
+      "aspect_ratio": "3:4",
+      "resolution": "1080p",
+      "generate_audio": false,
+      "count": 1,
+      "prompt": "Single photoreal e-commerce hanging garment rotation for an interactive clothing rail. Product reference image 1 is the exact garment: Beige quarter-zip sweatshirt, stand collar, small WO1 left chest, long sleeves and rib cuffs. Preserve its colour, silhouette, seams and exact logo shape, size and placement. Reference image 2 is ONLY the hanger/framing style; do not copy its T-shirt. Hang this one garment naturally on a natural light wood triangular clothes hanger, with a slim dark silver curved hook at the top. Empty garment, no mannequin or person, naturally draped fabric. Pure uniform white #FFFFFF background, no ground, no contact shadow, no rack, no captions, no extra objects. Fixed straight-on orthographic-style camera, no pan or zoom. Entire hanger and garment visible at all times in portrait 3:4, hook top at 6% of image height, garment hem at 92%, centered horizontally. Rotate hanger and garment together uniformly around a fixed vertical axis: exact front at 0 seconds, side at 2 seconds, back at 4 seconds, other side at 6 seconds, exact front at 8 seconds. Physically coherent cloth, no flapping or deformation, no changing print, no new back logo. Back is plain with only the garment's existing construction. Hook stays centered throughout. Silent.",
+      "medias": [
+        {
+          "role": "image",
+          "value": "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/wo1-store-products-m05-beige.webp?v=1796001112"
+        },
+        {
+          "role": "image",
+          "value": "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/wo1-store-hanger-rotations-m01-navy-blue-front.webp?v=1796001112"
+        }
+      ]
+    },
+    "quotedCredits": 128
+  },
+  {
+    "sku": "w06-brown",
+    "description": "Brown fitted full-zip jacket with stand collar, small WO1 left chest and long sleeves",
+    "hanger": "a natural light wood triangular clothes hanger",
+    "index": 3,
+    "job_id": "4ac7fe60-705d-4274-96e5-7828783a7165",
+    "status": "pending",
+    "adjustments": {
+      "medias[0].role": {
+        "requested": "image",
+        "used": "image_references",
+        "reason": "Seedance 2.5 backend expects schema-key media roles"
+      },
+      "medias[1].role": {
+        "requested": "image",
+        "used": "image_references",
+        "reason": "Seedance 2.5 backend expects schema-key media roles"
+      }
+    },
+    "params": {
+      "model": "seedance_2_5",
+      "mode": "omni_reference",
+      "duration": 8,
+      "aspect_ratio": "3:4",
+      "resolution": "1080p",
+      "generate_audio": false,
+      "count": 1,
+      "prompt": "Single photoreal e-commerce hanging garment rotation for an interactive clothing rail. Product reference image 1 is the exact garment: Brown fitted full-zip jacket with stand collar, small WO1 left chest and long sleeves. Preserve its colour, silhouette, seams and exact logo shape, size and placement. Reference image 2 is ONLY the hanger/framing style; do not copy its T-shirt. Hang this one garment naturally on a natural light wood triangular clothes hanger, with a slim dark silver curved hook at the top. Empty garment, no mannequin or person, naturally draped fabric. Pure uniform white #FFFFFF background, no ground, no contact shadow, no rack, no captions, no extra objects. Fixed straight-on orthographic-style camera, no pan or zoom. Entire hanger and garment visible at all times in portrait 3:4, hook top at 6% of image height, garment hem at 92%, centered horizontally. Rotate hanger and garment together uniformly around a fixed vertical axis: exact front at 0 seconds, side at 2 seconds, back at 4 seconds, other side at 6 seconds, exact front at 8 seconds. Physically coherent cloth, no flapping or deformation, no changing print, no new back logo. Back is plain with only the garment's existing construction. Hook stays centered throughout. Silent.",
+      "medias": [
+        {
+          "role": "image",
+          "value": "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/wo1-store-products-w06-brown.webp?v=1796001112"
+        },
+        {
+          "role": "image",
+          "value": "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/wo1-store-hanger-rotations-m01-navy-blue-front.webp?v=1796001112"
+        }
+      ]
+    },
+    "quotedCredits": 128
+  },
+  {
+    "sku": "w07-black",
+    "description": "Black high-waisted flared leggings with small white WO1 left hip and flared hems",
+    "hanger": "a natural light wood trouser clip hanger with two small silver clips gripping the waistband",
+    "index": 4,
+    "job_id": "5264bdfb-d6c0-42bc-aab7-15ce5360f8b9",
+    "status": "pending",
+    "adjustments": {
+      "medias[0].role": {
+        "requested": "image",
+        "used": "image_references",
+        "reason": "Seedance 2.5 backend expects schema-key media roles"
+      },
+      "medias[1].role": {
+        "requested": "image",
+        "used": "image_references",
+        "reason": "Seedance 2.5 backend expects schema-key media roles"
+      }
+    },
+    "params": {
+      "model": "seedance_2_5",
+      "mode": "omni_reference",
+      "duration": 8,
+      "aspect_ratio": "3:4",
+      "resolution": "1080p",
+      "generate_audio": false,
+      "count": 1,
+      "prompt": "Single photoreal e-commerce hanging garment rotation for an interactive clothing rail. Product reference image 1 is the exact garment: Black high-waisted flared leggings with small white WO1 left hip and flared hems. Preserve its colour, silhouette, seams and exact logo shape, size and placement. Reference image 2 is ONLY the hanger/framing style; do not copy its T-shirt. Hang this one garment naturally on a natural light wood trouser clip hanger with two small silver clips gripping the waistband, with a slim dark silver curved hook at the top. Empty garment, no mannequin or person, naturally draped fabric. Pure uniform white #FFFFFF background, no ground, no contact shadow, no rack, no captions, no extra objects. Fixed straight-on orthographic-style camera, no pan or zoom. Entire hanger and garment visible at all times in portrait 3:4, hook top at 6% of image height, garment hem at 92%, centered horizontally. Rotate hanger and garment together uniformly around a fixed vertical axis: exact front at 0 seconds, side at 2 seconds, back at 4 seconds, other side at 6 seconds, exact front at 8 seconds. Physically coherent cloth, no flapping or deformation, no changing print, no new back logo. Back is plain with only the garment's existing construction. Hook stays centered throughout. Silent.",
+      "medias": [
+        {
+          "role": "image",
+          "value": "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/wo1-store-products-w07-black.webp?v=1796001112"
+        },
+        {
+          "role": "image",
+          "value": "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/wo1-store-hanger-rotations-m01-navy-blue-front.webp?v=1796001112"
+        }
+      ]
+    },
+    "quotedCredits": 128
+  },
+  {
+    "sku": "u01-charcoal",
+    "description": "Charcoal boxy short sleeve tee, small white WO1 left chest",
+    "hanger": "a natural light wood triangular clothes hanger",
+    "index": 5,
+    "job_id": "e161b74b-8ee0-4815-a65f-74a9252125c1",
+    "status": "pending",
+    "adjustments": {
+      "medias[0].role": {
+        "requested": "image",
+        "used": "image_references",
+        "reason": "Seedance 2.5 backend expects schema-key media roles"
+      },
+      "medias[1].role": {
+        "requested": "image",
+        "used": "image_references",
+        "reason": "Seedance 2.5 backend expects schema-key media roles"
+      }
+    },
+    "params": {
+      "model": "seedance_2_5",
+      "mode": "omni_reference",
+      "duration": 8,
+      "aspect_ratio": "3:4",
+      "resolution": "1080p",
+      "generate_audio": false,
+      "count": 1,
+      "prompt": "Single photoreal e-commerce hanging garment rotation for an interactive clothing rail. Product reference image 1 is the exact garment: Charcoal boxy short sleeve tee, small white WO1 left chest. Preserve its colour, silhouette, seams and exact logo shape, size and placement. Reference image 2 is ONLY the hanger/framing style; do not copy its T-shirt. Hang this one garment naturally on a natural light wood triangular clothes hanger, with a slim dark silver curved hook at the top. Empty garment, no mannequin or person, naturally draped fabric. Pure uniform white #FFFFFF background, no ground, no contact shadow, no rack, no captions, no extra objects. Fixed straight-on orthographic-style camera, no pan or zoom. Entire hanger and garment visible at all times in portrait 3:4, hook top at 6% of image height, garment hem at 92%, centered horizontally. Rotate hanger and garment together uniformly around a fixed vertical axis: exact front at 0 seconds, side at 2 seconds, back at 4 seconds, other side at 6 seconds, exact front at 8 seconds. Physically coherent cloth, no flapping or deformation, no changing print, no new back logo. Back is plain with only the garment's existing construction. Hook stays centered throughout. Silent.",
+      "medias": [
+        {
+          "role": "image",
+          "value": "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/wo1-store-products-u01-charcoal.webp?v=1796001112"
+        },
+        {
+          "role": "image",
+          "value": "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/wo1-store-hanger-rotations-m01-navy-blue-front.webp?v=1796001112"
+        }
+      ]
+    },
+    "quotedCredits": 128
+  }
+]

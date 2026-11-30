@@ -1,0 +1,17 @@
+[
+  {
+    "sku": "W01-ROYAL-BLUE",
+    "front": "/storefront/womens/w01-royal-blue-front.webp",
+    "back": "/storefront/womens/w01-royal-blue-back.webp"
+  },
+  {
+    "sku": "W04-BLACK",
+    "front": "/storefront/womens/w04-black-front.webp",
+    "back": "/storefront/womens/w04-black-back.webp"
+  },
+  {
+    "sku": "W06-BLACK",
+    "front": "/storefront/womens/w06-black-front.webp",
+    "back": "/storefront/womens/w06-black-back.webp"
+  }
+]

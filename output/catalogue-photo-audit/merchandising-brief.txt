@@ -1,0 +1,239 @@
+INTERNAL HANDOFF  /  23 NOVEMBER 2026
+WON OF ONE
+WEBSITEMERCHANDISINGBRIEF
+Product architecture, colourways and storefront build instructions
+
+PREPARED FOR
+SCOPE
+SOURCE
+Kelvin · Website implementation
+Men / Women / Unisex
+Won Of One – Clothing
+
+PURPOSE
+This document translates the clothing selection into a structured ecommerce build brief. It specifies which products should exist, which colour options each product requires, and how the two branding variations should be handled. The Tapstitch references are intended for sourcing and visual identification—not for public-facing product copy. Every product listing below includes a clickable supplier link that opens its exact Tapstitch reference.
+COLLECTION AT A GLANCE
+COLLECTION
+DISTINCT PRODUCT LISTINGS
+COLOUR OPTIONS
+Men
+5
+15 confirmed + 2 under consideration
+Women
+8
+38 listed colour entries*
+Unisex
+2
+8 listed colour entries
+
+*The women’s athletic T-shirt contains an ambiguous “Black white” entry, which must be verified before publishing.
+DECISION RULE
+•  Create one product page per style or branding variant. Colours should be selectable variants within that listing, not separate products.
+•  Do not publish tentative choices as confirmed. Optional colours and ambiguous entries are marked for review.
+•  Keep supplier costs internal. The approved planned retail prices are shown in CAD; supplier source costs are for internal use only.
+
+WON OF ONE  /  WEBSITE PRODUCT SETUP
+01  /  Men
+Five distinct listings. The two athletic-short options have different branding treatments and must remain separate.
+ID / WEBSITE PRODUCT
+COLOURWAY SPECIFICATION
+SOURCE COST / RETAIL (CAD)
+M01  Athletic T-Shirt
+View exact Tapstitch product
+Black · White · Navy Blue · Light GrayOptional: Light Blue
+Source  $18.21
+RETAIL  $38
+M02  Athletic Shorts — WON OF ONE
+View exact Tapstitch product
+Black · Army Green · KhakiOptional: Gray
+Source  $18.17
+RETAIL  $39
+M03  Athletic Shorts — WO1
+View exact Tapstitch product
+Black · Light Gray · Blue
+Source  $14.17
+RETAIL  $35
+M04  Compression Shorts
+View exact Tapstitch product
+Black · White
+Source  $11.17
+RETAIL  $29
+M05  Quarter-Zip Drop Shoulder Sweatshirt
+View exact Tapstitch product
+Black · White · Beige
+Source  $29.57
+RETAIL  $65
+
+SUPPLIER REFERENCE INDEX
+PRODUCT
+TAPSTITCH PRODUCT ID
+M01
+1558069273950404608
+Open supplier link
+M02
+1504156016789622784
+Open supplier link
+M03
+1501596910438473728
+Open supplier link
+M04
+1486718768146178048
+Open supplier link
+M05
+1516856239341150208
+Open supplier link
+
+BUILD NOTES
+•  M02 and M03 are separate listings. They use different supplier styles, brand text and prices.
+•  Optional colours are not live requirements. Light Blue (M01) and Gray (M02) are pending confirmation.
+•  Naming is provisional. Customer-facing copy can be refined without changing the underlying product distinction.
+
+WON OF ONE  /  WEBSITE PRODUCT SETUP
+02  /  Women
+Eight listings. Both cross-back tank tops reference the same supplier blank but represent two different logo treatments.
+ID / WEBSITE PRODUCT
+COLOURWAY SPECIFICATION
+SOURCE COST / RETAIL (CAD)
+W01  Athletic T-Shirt
+View exact Tapstitch product
+Royal Blue · Coffee Brown · Wine Red · “Black white”*
+Source  $19.75
+RETAIL  $38
+W02  Cropped Athletic T-Shirt
+View exact Tapstitch product
+Navy Blue · Coffee Brown · Black · White
+Source  $15.57
+RETAIL  $34
+W03  Cross-Back Tank — WON OF ONE
+View exact Tapstitch product
+Black · White · Pink · Navy Blue · Dark Purple · Dark Brown
+Source  $23.34
+RETAIL  $44
+W04  Cross-Back Tank — WO1
+View exact Tapstitch product
+Black · White · Pink · Navy Blue · Dark Purple · Dark Brown
+Source  $23.34
+RETAIL  $44
+W05  Wide-Leg Sweatpants
+View exact Tapstitch product
+Black · Heather Gray · Pink · Brown
+Source  $32.17
+RETAIL  $69
+W06  Full-Zip Sports Jacket
+View exact Tapstitch product
+Black · Heather Gray · Pink · Brown
+Source  $38.03
+RETAIL  $79
+W07  Lycra Yoga Flared Leggings
+View exact Tapstitch product
+Black · Pink · Khaki · Light Purple · Caramel
+Source  $32.17
+RETAIL  $69
+W08  Lycra High-Waisted Leggings
+View exact Tapstitch product
+Black · Pink · Khaki · Light Purple · Caramel
+Source  $25.17
+RETAIL  $59
+
+*The original source says “Black white.” Confirm whether this means one two-tone colourway or separate Black and White variants.
+KEY MERCHANDISING REQUIREMENTS
+•  Separate the logo variants. W03 uses WON OF ONE; W04 uses WO1. Product imagery must make this distinction visible.
+•  Preserve matching colour names. W05 / W06 and W07 / W08 each share the same listed colour palette; do not assume colours are identical in appearance until photos are checked.
+
+WON OF ONE  /  WEBSITE PRODUCT SETUP
+03  /  Women — supplier index
+Use these references to identify the exact blanks and confirm product images, available colours, and specification details.
+PRODUCT
+TAPSTITCH PRODUCT ID
+W01  Athletic T-Shirt
+1507448671137075200
+Open supplier link
+W02  Cropped Athletic T-Shirt
+1514336238457520128
+Open supplier link
+W03  Cross-Back Tank — WON OF ONE
+1550069399044653056
+Open supplier link
+W04  Cross-Back Tank — WO1
+1550069399044653056
+Open supplier link
+W05  Wide-Leg Sweatpants
+1558114645942976512
+Open supplier link
+W06  Full-Zip Sports Jacket
+1557809646989983744
+Open supplier link
+W07  Lycra Yoga Flared Leggings
+1544063549687676928
+Open supplier link
+W08  Lycra High-Waisted Leggings
+1544404697425805312
+Open supplier link
+
+PRODUCT PAGE STRUCTURE — REQUIRED TEMPLATE
+ELEMENT
+INSTRUCTION
+Product title
+Use the approved customer-facing title; distinguish logo variants where relevant.
+Hero photography
+Show the correct garment, correct selected colour, and actual logo placement.
+Colour selector
+Display only confirmed colour variants; use consistent labels across the site.
+Size selector
+Populate after sizes and garment measurements have been approved.
+Price
+Use the planned CAD retail price listed beside each SKU in this brief. Supplier source costs are internal and must not appear on the public website.
+Description
+Add verified fit, fabric, care, and feature information when available.
+Availability
+Mark as coming soon / preorder / available only when operationally confirmed.
+
+INFORMATION STILL NEEDED FROM THE PRODUCT TEAM
+Final product imagery; size charts; fabric compositions; inventory status; launch availability; final logo files and placement references.
+
+WON OF ONE  /  WEBSITE PRODUCT SETUP
+04  /  Unisex + launch checklist
+Two boxy T-shirt listings. Both share the same colour names, but reference different Tapstitch blanks.
+ID / WEBSITE PRODUCT
+COLOURWAY SPECIFICATION
+SOURCE COST / RETAIL (CAD)
+U01  Essential Sorona Boxy T-Shirt
+View exact Tapstitch product
+Black · White · Dark Blue · Charcoal
+Source  $19.57
+RETAIL  $38
+U02  Unisex Sorona Boxy T-Shirt
+View exact Tapstitch product
+Black · White · Dark Blue · Charcoal
+Source  $18.57
+RETAIL  $37
+
+SUPPLIER REFERENCES
+PRODUCT
+TAPSTITCH REFERENCE
+U01
+RT0070 / 1562775075244171264
+Open supplier link
+U02
+UT0001; source URL contains no numeric ID
+Open supplier link
+
+WEBSITE EXECUTION SEQUENCE
+•  01  Build the catalogue. Set up 15 draft products across Men (5), Women (8), and Unisex (2).
+•  02  Configure variants. Enter the listed confirmed colour options; hold optional and ambiguous entries.
+•  03  Attach visual assets. Match each garment colour to its own photography and correct logo treatment.
+•  04  Complete commercial data. Enter the planned CAD retail prices from this brief; add sizes, descriptions, inventory and fulfilment settings.
+•  05  Perform quality assurance. Review product pages on desktop and mobile, then obtain launch approval.
+ITEMS REQUIRING A DECISION BEFORE LAUNCH
+PRIORITY
+DECISION / CLARIFICATION
+Confirm
+M01 Light Blue and M02 Gray: include or remove?
+Confirm
+W01 “Black white”: single two-tone variant or separate colours?
+Set up
+Use approved planned retail prices in CAD; verify storefront tax display and checkout settings.
+Confirm
+Size availability, images, logo placement and stock / launch status.
+
+SOURCE CONTROL  Based on “Won Of One - Clothing.docx.” Source costs and colour names are as provided; planned retail prices approved for website preparation on 23 November 2026. Confirm all final product information before publishing.

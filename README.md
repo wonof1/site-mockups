@@ -1,44 +1,33 @@
-# WON OF ONE standalone mockup
+# Won of One storefront
 
-A copy of the current design prototype, separated from the main store repository.
+Use Node.js 22 or newer. Run `npm ci` and `npm run dev`, then open [the storefront](http://127.0.0.1:3101/). Use `npm run build` followed by `npm start` for a production preview.
 
-## Run
-Requires Node.js 22 or newer.
+The active Next.js pages render `src/components/storefront/Storefront.tsx`. The [men’s](http://127.0.0.1:3101/men) and [women’s](http://127.0.0.1:3101/women) departments share the two unisex styles. The approved CAD prices and Shopify product snapshot are in `src/components/storefront/launch-styles.ts`. The homepage rail, department pages, and product routes all use the same launch assortment.
 
-```sh
-npm install
-npm run dev
-```
+## Tapstitch image cross-reference
 
-Open http://127.0.0.1:3101/#home. Port 3101 avoids the original preview on 3100.
+Use the SKU and retail name from the merchandising brief for product pages. The Drive folders use production names. Front and back PNGs with the same colour name form a pair.
 
-## Included
-React/Next.js source, animations, cursor, 14 clothing-drop styles and a separate Limited Edition gallery with 12 player tees, colour selectors, sample bag and checkout screens, local images and fonts. The catalogue and all supplied colour variants live in src/components/storefront-mockup/drop-data.json. Hoodies are intentionally excluded. Edit src/components/storefront-mockup/.
+| Tapstitch folder | Product in the retail brief | Image mapping |
+| --- | --- | --- |
+| Mens / Tops / Athletic | M01 · Men’s Athletic T-Shirt | Black, White and Light Gray match directly. Blue is the dark Navy Blue tee. Light Blue is an optional colour in the brief. |
+| Mens / Bottoms / Athletic / 1 | M02 · Men’s Athletic Shorts — WON OF ONE | Black, Army Green and Khaki carry the full wordmark on the front hem. Gray is optional. M03 has a separate WO1 logo treatment. |
+| Mens / Tops / Casual | U01 · Boxy T-Shirt — WO1 | The user confirmed the WO1 chest-logo sample is U01 and the large-wordmark sample is U02. Drive labels the colours Black, Navy Blue, Dark Gray, Dull Red, Dark Green, Gray Blue and Brown. The brief lists both U01 (RT0070) and U02 (UT0001), each with Black, White, Dark Blue and Charcoal. |
 
-## Not included
-Commerce backend, Supabase, Stripe, admin, database, credentials or deployment infrastructure. No environment variables are required. Products are hardcoded; the bag resets on reload. Checkout and contact forms are demonstrations only. Apparel images are concepts, not final retail photography.
+## Shopify checkout
 
-The original repository and branch remain unchanged by this export.
+The preview works without credentials. To enable checkout for launch, configure the server environment variable `SHOPIFY_STOREFRONT_ACCESS_TOKEN` with a Storefront API public access token for the Won of One store. Publish the products to the appropriate sales channels, including the Online Store for cart permalinks. Keep product handles and colour option values in sync with the snapshot.
 
-## Checks
-npm run typecheck
-npm run build
+Product pages offer sizes returned by Shopify for the selected colour when the variant is available and its Canadian price matches the displayed price. Buy now opens Shopify Checkout with one unit of that size and colour. Draft styles display Coming soon.
 
-Motion reference attribution is in MOTION-LICENSE.txt; font licensing is in public/fonts/.
-
-## Clothing drop preview
-
-- Main catalogue: http://127.0.0.1:3101/#shop
-- Player tees: http://127.0.0.1:3101/#limited
-- Source: user-supplied September 2026 PDFs. Surrounding document copy is not used.
-- Product artwork was extracted from the PDFs; pale garments and overlapping socks received background cleanup. Front/back pairs remain together to preserve the supplied design.
-- No retail prices, inventory, release dates, or edition quantities are asserted.
-
-If reusing dependencies via a symlink from the original repository, use `npm run dev -- --webpack`. A normal `npm install` does not need this override.
-
+Run `npm run typecheck` and `npm run build` to check changes. Motion attribution is in MOTION-LICENSE.txt and font licensing is in public/fonts/.
 
 ## Instagram section
 
 The storefront displays six curated posts from @wo1_padel, saved on October 1, 2026. Post links and local thumbnail paths live in src/components/storefront/instagram.json; images live in public/storefront/instagram. These are real posts, not a live API feed. Automatic refresh requires an authorized Instagram integration. No access tokens or third-party widget scripts are included.
 
+Photo labels combine the supplier snapshot in `launch-styles.ts` with per-image shoot metadata in `shoot-media.ts`. Galleries identify actual back views explicitly and label placeholders or colour previews per image. Layered shorts photos explain which garment is being sold. Sources and remaining photography gaps are recorded in `docs/shoot-media-sources.md`. The branding notes that tell the WON OF ONE and WO1 styles apart (M02/M03, W03/W04) live in `catalog.ts`.
+
 Product-image transitions run in the browser and respect reduced-motion settings. Modified clicks retain normal link behavior, and scrolling or keyboard input cancels an active transition.
+
+Catalogue media coverage: `node scripts/check-catalogue-media.mjs`. The storefront no longer serves captioned placeholders or text-only colour cards. Product-only AI renders remain labelled as digital previews. Boxy shoot photos are attached directly to their confirmed listings.

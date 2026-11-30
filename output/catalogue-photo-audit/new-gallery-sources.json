@@ -1,0 +1,38 @@
+[
+  {
+    "id": "6725",
+    "source": "/Users/kepler/Desktop/wo1 photoshoot/wo1-athletic-shorts-black-wo1-front-waist-to-knee-detail-dsf6725-edited.jpg",
+    "asset": "public/storefront/shoot/m03-black-front.webp",
+    "treatment": "Original edited JPEG; orientation, resize and WebP encoding only"
+  },
+  {
+    "id": "6732",
+    "source": "/Users/kepler/Desktop/wo1 photoshoot/wo1-athletic-tee-black-back-full-body-dsf6732-edited.jpg",
+    "asset": "public/storefront/shoot/m03-black-back-outfit.webp",
+    "treatment": "Original edited JPEG; orientation, resize and WebP encoding only"
+  },
+  {
+    "id": "6825",
+    "source": "/Users/kepler/Desktop/wo1 photoshoot/wo1-layered-shorts-black-front-waist-to-knee-detail-dsf6825-edited.jpg",
+    "asset": "public/storefront/shoot/m02-m04-black-layered-front.webp",
+    "treatment": "Original edited JPEG; orientation, resize and WebP encoding only"
+  },
+  {
+    "id": "6821",
+    "source": "/Users/kepler/Desktop/wo1 photoshoot/wo1-layered-shorts-black-front-waist-to-knee-detail-dsf6821-edited.jpg",
+    "asset": "public/storefront/shoot/m02-m04-black-layered-outfit.webp",
+    "treatment": "Original edited JPEG; orientation, resize and WebP encoding only"
+  },
+  {
+    "id": "6773",
+    "source": "/Users/kepler/Desktop/wo1 photoshoot/wo1-athletic-tee-black-racket-action-three-quarter-body-dsf6773-edited.jpg",
+    "asset": "public/storefront/shoot/m01-black-action.webp",
+    "treatment": "Original edited JPEG; orientation, resize and WebP encoding only"
+  },
+  {
+    "id": "6806",
+    "source": "/Users/kepler/Desktop/wo1 photoshoot/wo1-athletic-tee-navy-front-full-body-dsf6806-edited.jpg",
+    "asset": "public/storefront/shoot/m01-navy-blue-full-body.webp",
+    "treatment": "Original edited JPEG; orientation, resize and WebP encoding only"
+  }
+]

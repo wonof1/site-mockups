@@ -1,0 +1,112 @@
+[
+  {
+    "id": "logo-quarter-zip",
+    "i": 1,
+    "name": "Navy",
+    "prompt": "Use case: identity-preserve. Edit image 1, a full-body studio photograph, for a fixed-model clothing carousel. Image 2 is the exact replacement garment reference. Replace ONLY the man's quarter-zip with the Navy Logo Quarter-zip from image 2. Match its colour, material, zipper, seams, cuffs and printed branding precisely. Small WO1 logo on left chest, no chest stripe. Keep everything else in image 1 IDENTICAL: same man's exact face, hair, expression, gaze, neck, hands, body proportions, stance and foot positions; same stone trousers, white shoes, grey seamless background and shadows. Do not shift, resize, crop, reframe or reposition the man. This is an edit of the same photograph, not a new photoshoot. Photorealistic fabric. Preserve original 4:5 portrait composition and subject registration so images align when crossfaded. No additional text or objects.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/models/logo-quarter-zip/forest/front-identity-v3.webp",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/logo-quarter-zip-1.webp"
+    ]
+  },
+  {
+    "id": "logo-quarter-zip",
+    "i": 2,
+    "name": "Black",
+    "prompt": "Use case: identity-preserve. Edit image 1, a full-body studio photograph, for a fixed-model clothing carousel. Image 2 is the exact replacement garment reference. Replace ONLY the man's quarter-zip with the Black Logo Quarter-zip from image 2. Match its colour, material, zipper, seams, cuffs and printed branding precisely. Small WO1 logo on left chest, no chest stripe. Keep everything else in image 1 IDENTICAL: same man's exact face, hair, expression, gaze, neck, hands, body proportions, stance and foot positions; same stone trousers, white shoes, grey seamless background and shadows. Do not shift, resize, crop, reframe or reposition the man. This is an edit of the same photograph, not a new photoshoot. Photorealistic fabric. Preserve original 4:5 portrait composition and subject registration so images align when crossfaded. No additional text or objects.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/models/logo-quarter-zip/forest/front-identity-v3.webp",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/logo-quarter-zip-2.webp"
+    ]
+  },
+  {
+    "id": "logo-quarter-zip",
+    "i": 3,
+    "name": "Grey",
+    "prompt": "Use case: identity-preserve. Edit image 1, a full-body studio photograph, for a fixed-model clothing carousel. Image 2 is the exact replacement garment reference. Replace ONLY the man's quarter-zip with the Grey Logo Quarter-zip from image 2. Match its colour, material, zipper, seams, cuffs and printed branding precisely. Small WO1 logo on left chest, no chest stripe. Keep everything else in image 1 IDENTICAL: same man's exact face, hair, expression, gaze, neck, hands, body proportions, stance and foot positions; same stone trousers, white shoes, grey seamless background and shadows. Do not shift, resize, crop, reframe or reposition the man. This is an edit of the same photograph, not a new photoshoot. Photorealistic fabric. Preserve original 4:5 portrait composition and subject registration so images align when crossfaded. No additional text or objects.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/models/logo-quarter-zip/forest/front-identity-v3.webp",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/logo-quarter-zip-3.webp"
+    ]
+  },
+  {
+    "id": "logo-quarter-zip",
+    "i": 4,
+    "name": "Beige",
+    "prompt": "Use case: identity-preserve. Edit image 1, a full-body studio photograph, for a fixed-model clothing carousel. Image 2 is the exact replacement garment reference. Replace ONLY the man's quarter-zip with the Beige Logo Quarter-zip from image 2. Match its colour, material, zipper, seams, cuffs and printed branding precisely. Small WO1 logo on left chest, no chest stripe. Keep everything else in image 1 IDENTICAL: same man's exact face, hair, expression, gaze, neck, hands, body proportions, stance and foot positions; same stone trousers, white shoes, grey seamless background and shadows. Do not shift, resize, crop, reframe or reposition the man. This is an edit of the same photograph, not a new photoshoot. Photorealistic fabric. Preserve original 4:5 portrait composition and subject registration so images align when crossfaded. No additional text or objects.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/models/logo-quarter-zip/forest/front-identity-v3.webp",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/logo-quarter-zip-4.webp"
+    ]
+  },
+  {
+    "id": "logo-quarter-zip",
+    "i": 5,
+    "name": "Burgundy",
+    "prompt": "Use case: identity-preserve. Edit image 1, a full-body studio photograph, for a fixed-model clothing carousel. Image 2 is the exact replacement garment reference. Replace ONLY the man's quarter-zip with the Burgundy Logo Quarter-zip from image 2. Match its colour, material, zipper, seams, cuffs and printed branding precisely. Small WO1 logo on left chest, no chest stripe. Keep everything else in image 1 IDENTICAL: same man's exact face, hair, expression, gaze, neck, hands, body proportions, stance and foot positions; same stone trousers, white shoes, grey seamless background and shadows. Do not shift, resize, crop, reframe or reposition the man. This is an edit of the same photograph, not a new photoshoot. Photorealistic fabric. Preserve original 4:5 portrait composition and subject registration so images align when crossfaded. No additional text or objects.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/models/logo-quarter-zip/forest/front-identity-v3.webp",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/logo-quarter-zip-5.webp"
+    ]
+  },
+  {
+    "id": "stripe-quarter-zip",
+    "i": 0,
+    "name": "Forest",
+    "prompt": "Use case: identity-preserve. Edit image 1, a full-body studio photograph, for a fixed-model clothing carousel. Image 2 is the exact replacement garment reference. Replace ONLY the man's quarter-zip with the Forest Stripe Quarter-zip from image 2. Match its colour, material, zipper, seams, cuffs and printed branding precisely. Single thin horizontal stripe across chest with small \"WON OF ONE\" beneath it. Remove the original left chest WO1 logo. Keep everything else in image 1 IDENTICAL: same man's exact face, hair, expression, gaze, neck, hands, body proportions, stance and foot positions; same stone trousers, white shoes, grey seamless background and shadows. Do not shift, resize, crop, reframe or reposition the man. This is an edit of the same photograph, not a new photoshoot. Photorealistic fabric. Preserve original 4:5 portrait composition and subject registration so images align when crossfaded. No additional text or objects.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/models/logo-quarter-zip/forest/front-identity-v3.webp",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/stripe-quarter-zip-0.webp"
+    ]
+  },
+  {
+    "id": "stripe-quarter-zip",
+    "i": 1,
+    "name": "Navy",
+    "prompt": "Use case: identity-preserve. Edit image 1, a full-body studio photograph, for a fixed-model clothing carousel. Image 2 is the exact replacement garment reference. Replace ONLY the man's quarter-zip with the Navy Stripe Quarter-zip from image 2. Match its colour, material, zipper, seams, cuffs and printed branding precisely. Single thin horizontal stripe across chest with small \"WON OF ONE\" beneath it. Remove the original left chest WO1 logo. Keep everything else in image 1 IDENTICAL: same man's exact face, hair, expression, gaze, neck, hands, body proportions, stance and foot positions; same stone trousers, white shoes, grey seamless background and shadows. Do not shift, resize, crop, reframe or reposition the man. This is an edit of the same photograph, not a new photoshoot. Photorealistic fabric. Preserve original 4:5 portrait composition and subject registration so images align when crossfaded. No additional text or objects.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/models/logo-quarter-zip/forest/front-identity-v3.webp",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/stripe-quarter-zip-1.webp"
+    ]
+  },
+  {
+    "id": "stripe-quarter-zip",
+    "i": 2,
+    "name": "Black",
+    "prompt": "Use case: identity-preserve. Edit image 1, a full-body studio photograph, for a fixed-model clothing carousel. Image 2 is the exact replacement garment reference. Replace ONLY the man's quarter-zip with the Black Stripe Quarter-zip from image 2. Match its colour, material, zipper, seams, cuffs and printed branding precisely. Single thin horizontal stripe across chest with small \"WON OF ONE\" beneath it. Remove the original left chest WO1 logo. Keep everything else in image 1 IDENTICAL: same man's exact face, hair, expression, gaze, neck, hands, body proportions, stance and foot positions; same stone trousers, white shoes, grey seamless background and shadows. Do not shift, resize, crop, reframe or reposition the man. This is an edit of the same photograph, not a new photoshoot. Photorealistic fabric. Preserve original 4:5 portrait composition and subject registration so images align when crossfaded. No additional text or objects.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/models/logo-quarter-zip/forest/front-identity-v3.webp",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/stripe-quarter-zip-2.webp"
+    ]
+  },
+  {
+    "id": "stripe-quarter-zip",
+    "i": 3,
+    "name": "Grey",
+    "prompt": "Use case: identity-preserve. Edit image 1, a full-body studio photograph, for a fixed-model clothing carousel. Image 2 is the exact replacement garment reference. Replace ONLY the man's quarter-zip with the Grey Stripe Quarter-zip from image 2. Match its colour, material, zipper, seams, cuffs and printed branding precisely. Single thin horizontal stripe across chest with small \"WON OF ONE\" beneath it. Remove the original left chest WO1 logo. Keep everything else in image 1 IDENTICAL: same man's exact face, hair, expression, gaze, neck, hands, body proportions, stance and foot positions; same stone trousers, white shoes, grey seamless background and shadows. Do not shift, resize, crop, reframe or reposition the man. This is an edit of the same photograph, not a new photoshoot. Photorealistic fabric. Preserve original 4:5 portrait composition and subject registration so images align when crossfaded. No additional text or objects.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/models/logo-quarter-zip/forest/front-identity-v3.webp",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/stripe-quarter-zip-3.webp"
+    ]
+  },
+  {
+    "id": "stripe-quarter-zip",
+    "i": 4,
+    "name": "Beige",
+    "prompt": "Use case: identity-preserve. Edit image 1, a full-body studio photograph, for a fixed-model clothing carousel. Image 2 is the exact replacement garment reference. Replace ONLY the man's quarter-zip with the Beige Stripe Quarter-zip from image 2. Match its colour, material, zipper, seams, cuffs and printed branding precisely. Single thin horizontal stripe across chest with small \"WON OF ONE\" beneath it. Remove the original left chest WO1 logo. Keep everything else in image 1 IDENTICAL: same man's exact face, hair, expression, gaze, neck, hands, body proportions, stance and foot positions; same stone trousers, white shoes, grey seamless background and shadows. Do not shift, resize, crop, reframe or reposition the man. This is an edit of the same photograph, not a new photoshoot. Photorealistic fabric. Preserve original 4:5 portrait composition and subject registration so images align when crossfaded. No additional text or objects.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/models/logo-quarter-zip/forest/front-identity-v3.webp",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/stripe-quarter-zip-4.webp"
+    ]
+  },
+  {
+    "id": "stripe-quarter-zip",
+    "i": 5,
+    "name": "Burgundy",
+    "prompt": "Use case: identity-preserve. Edit image 1, a full-body studio photograph, for a fixed-model clothing carousel. Image 2 is the exact replacement garment reference. Replace ONLY the man's quarter-zip with the Burgundy Stripe Quarter-zip from image 2. Match its colour, material, zipper, seams, cuffs and printed branding precisely. Single thin horizontal stripe across chest with small \"WON OF ONE\" beneath it. Remove the original left chest WO1 logo. Keep everything else in image 1 IDENTICAL: same man's exact face, hair, expression, gaze, neck, hands, body proportions, stance and foot positions; same stone trousers, white shoes, grey seamless background and shadows. Do not shift, resize, crop, reframe or reposition the man. This is an edit of the same photograph, not a new photoshoot. Photorealistic fabric. Preserve original 4:5 portrait composition and subject registration so images align when crossfaded. No additional text or objects.",
+    "refs": [
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/models/logo-quarter-zip/forest/front-identity-v3.webp",
+      "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/stripe-quarter-zip-5.webp"
+    ]
+  }
+]

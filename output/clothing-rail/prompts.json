@@ -1,0 +1,47 @@
+{
+  "generator": "Built-in image generation",
+  "prompts": [
+    {
+      "name": "wordmark-tee-3",
+      "input": "public/storefront/wordmark-tee-3.webp",
+      "output": "public/storefront/clothing-rail/wordmark-tee-3.webp",
+      "transparent_background": true,
+      "prompt": "Use case: background-extraction. Edit target: attached apparel product photo. Create a precise transparent PNG cutout for an interactive ecommerce clothes rail. Remove ALL white background and shadows outside the fabric to actual alpha transparency. Preserve original garment colour, WO1 chest logo, fabric texture, seams and artwork exactly. Preserve BOTH views, FRONT on left and BACK on right, each fully visible in its own equal-width half, no overlap between shirts. Keep same vertical height and collar position. Keep the exact back text from reference. No hanger, no person, no new text, no border, no background. Tight framing with small even transparent margins. Photographic quality."
+    },
+    {
+      "name": "court-tee-0",
+      "input": "public/storefront/court-tee-0.webp",
+      "output": "public/storefront/clothing-rail/court-tee-0.webp",
+      "transparent_background": true,
+      "prompt": "Use case: background-extraction. Edit target: attached apparel product photo. Create a precise transparent PNG cutout for an interactive ecommerce clothes rail. Remove ALL white background and shadows outside the fabric to actual alpha transparency. Preserve original garment colour, WO1 chest logo, fabric texture, seams and artwork exactly. Preserve BOTH views, FRONT on left and BACK on right, each fully visible in its own equal-width half, no overlap between shirts. Keep same vertical height and collar position. Keep the exact back text from reference. No hanger, no person, no new text, no border, no background. Tight framing with small even transparent margins. Photographic quality."
+    },
+    {
+      "name": "logo-sweatshirt-4",
+      "input": "public/storefront/logo-sweatshirt-4.webp",
+      "output": "public/storefront/clothing-rail/logo-sweatshirt-4.webp",
+      "transparent_background": true,
+      "prompt": "Use case: background-extraction. Edit target: attached apparel product photo. Create a precise transparent PNG cutout for an interactive ecommerce clothes rail. Remove ALL white background and shadows outside the fabric to actual alpha transparency. Preserve original garment colour, WO1 chest logo, fabric texture, seams and artwork exactly. Keep just the single front sweatshirt exactly as shown. No hanger, no person, no new text, no border, no background. Tight framing with small even transparent margins. Photographic quality."
+    },
+    {
+      "name": "wordmark-tee-5",
+      "input": "public/storefront/wordmark-tee-5.webp",
+      "output": "public/storefront/clothing-rail/wordmark-tee-5.webp",
+      "transparent_background": true,
+      "prompt": "Use case: background-extraction. Edit target: attached apparel product photo. Create a precise transparent PNG cutout for an interactive ecommerce clothes rail. Remove ALL white background and shadows outside the fabric to actual alpha transparency. Preserve original garment colour, WO1 chest logo, fabric texture, seams and artwork exactly. Preserve BOTH views, FRONT on left and BACK on right, each fully visible in its own equal-width half, no overlap between shirts. Keep same vertical height and collar position. Keep the exact back text from reference. No hanger, no person, no new text, no border, no background. Tight framing with small even transparent margins. Photographic quality."
+    },
+    {
+      "name": "logo-sweatshirt-5",
+      "input": "public/storefront/logo-sweatshirt-5.webp",
+      "output": "public/storefront/clothing-rail/logo-sweatshirt-5.webp",
+      "transparent_background": true,
+      "prompt": "Use case: background-extraction. Edit target: attached apparel product photo. Create a precise transparent PNG cutout for an interactive ecommerce clothes rail. Remove ALL white background and shadows outside the fabric to actual alpha transparency. Preserve original garment colour, WO1 chest logo, fabric texture, seams and artwork exactly. Keep just the single front sweatshirt exactly as shown. No hanger, no person, no new text, no border, no background. Tight framing with small even transparent margins. Photographic quality."
+    },
+    {
+      "name": "wordmark-tee-0",
+      "input": "public/storefront/wordmark-tee-0.webp",
+      "output": "public/storefront/clothing-rail/wordmark-tee-0.webp",
+      "transparent_background": true,
+      "prompt": "Use case: background-extraction. Edit target: attached apparel product photo. Create a precise transparent PNG cutout for an interactive ecommerce clothes rail. Remove ALL white background and shadows outside the fabric to actual alpha transparency. Preserve original garment colour, WO1 chest logo, fabric texture, seams and artwork exactly. Preserve BOTH views, FRONT on left and BACK on right, each fully visible in its own equal-width half, no overlap between shirts. Keep same vertical height and collar position. Keep the exact back text from reference. No hanger, no person, no new text, no border, no background. Tight framing with small even transparent margins. Photographic quality."
+    }
+  ]
+}

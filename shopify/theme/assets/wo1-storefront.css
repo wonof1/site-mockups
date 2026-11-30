@@ -521,9 +521,9 @@ html.reduced .shoot-rail-sway{animation:none}html.reduced .shoot-rail-turn{trans
 
 /* Fit guide: "Size guide" sits beside the sizes; the drawer holds a drawn size chart and a one-screen size finder. */
 .size-block{position:relative}
-.size-guide-link{position:absolute;top:0;right:0;padding:0;border:0;background:none;font-size:13px;line-height:21px;text-decoration:underline;text-underline-offset:4px}
-.launch-purchase>.size-guide-link{position:static;display:block;margin-top:14px}
-.fit-finder-link{display:block;margin:12px 0 0;padding:0;border:0;background:none;font-size:13px;color:var(--muted);text-align:left}
+.launch-purchase .size-guide-link{position:absolute;top:0;right:0;padding:0;border:0;background:none;font-size:13px;line-height:21px;text-decoration:underline;text-underline-offset:4px}
+.launch-purchase>.size-guide-link.size-guide-link{position:static;display:block;margin-top:14px}
+.launch-purchase .fit-finder-link{display:block;margin:12px 0 0;padding:0;border:0;background:none;font-size:13px;color:var(--muted);text-align:left}
 .fit-finder-link span{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
 .fit-finder-link:hover span{text-decoration-thickness:2px}
 .fit-drawer{border:0;padding:0;margin:0 0 0 auto;inset:0 0 0 auto;width:min(520px,100vw);max-width:100vw;height:100dvh;max-height:100dvh;background:#fff;color:var(--ink);overflow:hidden}

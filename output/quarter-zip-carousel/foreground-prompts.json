@@ -1,0 +1,80 @@
+[
+  {
+    "name": "base-model",
+    "ref": "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/quarter-zip-carousel/logo-quarter-zip-0.webp",
+    "transparent": false,
+    "prompt": "Use case: identity-preserve. Edit this exact photograph. Replace ONLY the green quarter-zip with a plain fitted black short-sleeve crewneck T-shirt, no branding. The same man must remain in precisely the same position and scale: identical face, hair, expression, head angle, gaze, hand positions, torso and stance. Keep beige trousers, white shoes, background, shadows, lighting and 4:5 framing pixel-aligned with the source. Show his forearms naturally where the sleeves have been removed, but do not move his arms. This is the base layer underneath a clothing try-on animation. Change nothing else."
+  },
+  {
+    "name": "cutout-logo-quarter-zip-0",
+    "ref": "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/logo-quarter-zip-0.webp",
+    "transparent": true,
+    "prompt": "Use case: background-extraction. Remove only the white background around this exact quarter-zip. Return a precise isolated garment cutout on genuinely transparent alpha, no white rectangle or checkerboard baked into the pixels. Preserve the garment itself exactly: colour, texture, silhouette, sleeves, zipper and all existing branding. Do not redesign, add or change lettering. Keep entire garment visible, centred, small even transparent margin on every side. No shadows outside the garment. This cutout will pass in front of a model in a website carousel."
+  },
+  {
+    "name": "cutout-logo-quarter-zip-1",
+    "ref": "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/logo-quarter-zip-1.webp",
+    "transparent": true,
+    "prompt": "Use case: background-extraction. Remove only the white background around this exact quarter-zip. Return a precise isolated garment cutout on genuinely transparent alpha, no white rectangle or checkerboard baked into the pixels. Preserve the garment itself exactly: colour, texture, silhouette, sleeves, zipper and all existing branding. Do not redesign, add or change lettering. Keep entire garment visible, centred, small even transparent margin on every side. No shadows outside the garment. This cutout will pass in front of a model in a website carousel."
+  },
+  {
+    "name": "cutout-logo-quarter-zip-2",
+    "ref": "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/logo-quarter-zip-2.webp",
+    "transparent": true,
+    "prompt": "Use case: background-extraction. Remove only the white background around this exact quarter-zip. Return a precise isolated garment cutout on genuinely transparent alpha, no white rectangle or checkerboard baked into the pixels. Preserve the garment itself exactly: colour, texture, silhouette, sleeves, zipper and all existing branding. Do not redesign, add or change lettering. Keep entire garment visible, centred, small even transparent margin on every side. No shadows outside the garment. This cutout will pass in front of a model in a website carousel."
+  },
+  {
+    "name": "cutout-logo-quarter-zip-3",
+    "ref": "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/logo-quarter-zip-3.webp",
+    "transparent": true,
+    "prompt": "Use case: background-extraction. Remove only the white background around this exact quarter-zip. Return a precise isolated garment cutout on genuinely transparent alpha, no white rectangle or checkerboard baked into the pixels. Preserve the garment itself exactly: colour, texture, silhouette, sleeves, zipper and all existing branding. Do not redesign, add or change lettering. Keep entire garment visible, centred, small even transparent margin on every side. No shadows outside the garment. This cutout will pass in front of a model in a website carousel."
+  },
+  {
+    "name": "cutout-logo-quarter-zip-4",
+    "ref": "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/logo-quarter-zip-4.webp",
+    "transparent": true,
+    "prompt": "Use case: background-extraction. Remove only the white background around this exact quarter-zip. Return a precise isolated garment cutout on genuinely transparent alpha, no white rectangle or checkerboard baked into the pixels. Preserve the garment itself exactly: colour, texture, silhouette, sleeves, zipper and all existing branding. Do not redesign, add or change lettering. Keep entire garment visible, centred, small even transparent margin on every side. No shadows outside the garment. This cutout will pass in front of a model in a website carousel."
+  },
+  {
+    "name": "cutout-logo-quarter-zip-5",
+    "ref": "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/logo-quarter-zip-5.webp",
+    "transparent": true,
+    "prompt": "Use case: background-extraction. Remove only the white background around this exact quarter-zip. Return a precise isolated garment cutout on genuinely transparent alpha, no white rectangle or checkerboard baked into the pixels. Preserve the garment itself exactly: colour, texture, silhouette, sleeves, zipper and all existing branding. Do not redesign, add or change lettering. Keep entire garment visible, centred, small even transparent margin on every side. No shadows outside the garment. This cutout will pass in front of a model in a website carousel."
+  },
+  {
+    "name": "cutout-stripe-quarter-zip-0",
+    "ref": "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/stripe-quarter-zip-0.webp",
+    "transparent": true,
+    "prompt": "Use case: background-extraction. Remove only the white background around this exact quarter-zip. Return a precise isolated garment cutout on genuinely transparent alpha, no white rectangle or checkerboard baked into the pixels. Preserve the garment itself exactly: colour, texture, silhouette, sleeves, zipper and all existing branding. Do not redesign, add or change lettering. Keep entire garment visible, centred, small even transparent margin on every side. No shadows outside the garment. This cutout will pass in front of a model in a website carousel."
+  },
+  {
+    "name": "cutout-stripe-quarter-zip-1",
+    "ref": "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/stripe-quarter-zip-1.webp",
+    "transparent": true,
+    "prompt": "Use case: background-extraction. Remove only the white background around this exact quarter-zip. Return a precise isolated garment cutout on genuinely transparent alpha, no white rectangle or checkerboard baked into the pixels. Preserve the garment itself exactly: colour, texture, silhouette, sleeves, zipper and all existing branding. Do not redesign, add or change lettering. Keep entire garment visible, centred, small even transparent margin on every side. No shadows outside the garment. This cutout will pass in front of a model in a website carousel."
+  },
+  {
+    "name": "cutout-stripe-quarter-zip-2",
+    "ref": "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/stripe-quarter-zip-2.webp",
+    "transparent": true,
+    "prompt": "Use case: background-extraction. Remove only the white background around this exact quarter-zip. Return a precise isolated garment cutout on genuinely transparent alpha, no white rectangle or checkerboard baked into the pixels. Preserve the garment itself exactly: colour, texture, silhouette, sleeves, zipper and all existing branding. Do not redesign, add or change lettering. Keep entire garment visible, centred, small even transparent margin on every side. No shadows outside the garment. This cutout will pass in front of a model in a website carousel."
+  },
+  {
+    "name": "cutout-stripe-quarter-zip-3",
+    "ref": "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/stripe-quarter-zip-3.webp",
+    "transparent": true,
+    "prompt": "Use case: background-extraction. Remove only the white background around this exact quarter-zip. Return a precise isolated garment cutout on genuinely transparent alpha, no white rectangle or checkerboard baked into the pixels. Preserve the garment itself exactly: colour, texture, silhouette, sleeves, zipper and all existing branding. Do not redesign, add or change lettering. Keep entire garment visible, centred, small even transparent margin on every side. No shadows outside the garment. This cutout will pass in front of a model in a website carousel."
+  },
+  {
+    "name": "cutout-stripe-quarter-zip-4",
+    "ref": "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/stripe-quarter-zip-4.webp",
+    "transparent": true,
+    "prompt": "Use case: background-extraction. Remove only the white background around this exact quarter-zip. Return a precise isolated garment cutout on genuinely transparent alpha, no white rectangle or checkerboard baked into the pixels. Preserve the garment itself exactly: colour, texture, silhouette, sleeves, zipper and all existing branding. Do not redesign, add or change lettering. Keep entire garment visible, centred, small even transparent margin on every side. No shadows outside the garment. This cutout will pass in front of a model in a website carousel."
+  },
+  {
+    "name": "cutout-stripe-quarter-zip-5",
+    "ref": "/Users/kepler/Documents/code/wonofone/site-mockups/public/storefront/stripe-quarter-zip-5.webp",
+    "transparent": true,
+    "prompt": "Use case: background-extraction. Remove only the white background around this exact quarter-zip. Return a precise isolated garment cutout on genuinely transparent alpha, no white rectangle or checkerboard baked into the pixels. Preserve the garment itself exactly: colour, texture, silhouette, sleeves, zipper and all existing branding. Do not redesign, add or change lettering. Keep entire garment visible, centred, small even transparent margin on every side. No shadows outside the garment. This cutout will pass in front of a model in a website carousel."
+  }
+]

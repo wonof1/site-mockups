@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
-import { ArrowLeft, ArrowRight } from "lucide-react";
 import { scrollBehavior } from "./motion";
 
 // Survives the round trip to a product page so Back lands on the same garment.
@@ -70,8 +69,8 @@ export function ClothingRail({ children, title, summary, count }: { children: Re
       </div>
       <div className="launch-rail-controls">
         <span className="rail-count" aria-hidden="true">{position.first === position.last ? position.first : `${position.first}–${position.last}`} / {count}</span>
-        <button className="round-control" aria-label="Previous products" aria-disabled={position.start} onClick={() => { if (!position.start) page(-1); }}><ArrowLeft aria-hidden="true" size={18} strokeWidth={1.5} /></button>
-        <button className="round-control" aria-label="Next products" aria-disabled={position.end} onClick={() => { if (!position.end) page(1); }}><ArrowRight aria-hidden="true" size={18} strokeWidth={1.5} /></button>
+        <button className="text-control" aria-label="Previous products" aria-disabled={position.start} onClick={() => { if (!position.start) page(-1); }}>Previous</button>
+        <button className="text-control" aria-label="Next products" aria-disabled={position.end} onClick={() => { if (!position.end) page(1); }}>Next</button>
       </div>
     </div>
     <div className="launch-rail-track" ref={track}>{children}</div>

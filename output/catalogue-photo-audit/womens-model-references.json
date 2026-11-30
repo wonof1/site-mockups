@@ -1,0 +1,20 @@
+[
+  {
+    "view": "front",
+    "source": "/Users/kepler/Desktop/wo1 photoshoot/womens/IMG_0010.JPG.jpeg",
+    "sha256": "bdaa65344cf5b1246a8a0114228fa2b1094ebc696616925f78a6f8b7836899e7",
+    "purpose": "User-selected women\u2019s catalogue model reference. Existing outfit is not approved WO1 merchandise."
+  },
+  {
+    "view": "side",
+    "source": "/Users/kepler/Desktop/wo1 photoshoot/womens/IMG_0009.JPG.jpeg",
+    "sha256": "4787d41d5725de7617a9619ab82827051ba20096b8ac606eff5ef3742c2a5fe4",
+    "purpose": "User-selected women\u2019s catalogue model reference. Existing outfit is not approved WO1 merchandise."
+  },
+  {
+    "view": "back",
+    "source": "/Users/kepler/Desktop/wo1 photoshoot/womens/IMG_0008.JPG.jpeg",
+    "sha256": "fa7be955412d5ca1577aa8ce39446c0ec5d6a0b5603827212213fca3994af96e",
+    "purpose": "User-selected women\u2019s catalogue model reference. Existing outfit is not approved WO1 merchandise."
+  }
+]

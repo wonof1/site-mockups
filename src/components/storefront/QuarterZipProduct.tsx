@@ -37,7 +37,7 @@ export function QuarterZipProduct({ id, name, department, variants, colourIndex,
   }
 
   return <div className="product-layout qz-product-layout">
-    <div className="product-title"><Link className="product-back" href={returnTo}>← {returnLabel}</Link><h1>{name}</h1></div>
+    <div className="product-title"><Link className="product-back" href={returnTo}>{returnLabel}</Link><h1>{name}</h1></div>
     <div className="qz-product-gallery" ref={gallery} id="quarterzip-gallery">
       {photos.map((photo, index) => <figure key={`${mode}:${photo.src}`} data-angle={photo.label}>
         <button type="button" className={`gallery qz-product-photo${zoomed === photo.src ? " is-zoomed" : ""}`} onClick={() => setZoomed(zoomed === photo.src ? null : photo.src)} aria-label={`${zoomed === photo.src ? "Reduce" : "Enlarge"} ${name}, ${current.name}, ${photo.label.toLowerCase()} view`} aria-pressed={zoomed === photo.src}>
@@ -55,9 +55,9 @@ export function QuarterZipProduct({ id, name, department, variants, colourIndex,
         <button type="button" aria-pressed={mode === "model"} onClick={() => changeMode("model")}>On model</button>
       </div>}
       {mode === "model" && <nav className="qz-angle-links" aria-label="Model angles">
-        {photos.length > 1 ? photos.map(photo => <button key={photo.label} onClick={() => showAngle(photo.label)}>{photo.label}</button>) : <button onClick={() => changeColour(fullViewIndex)}>Front, side &amp; back in {variants[fullViewIndex].name} ↗</button>}
+        {photos.length > 1 ? photos.map(photo => <button key={photo.label} onClick={() => showAngle(photo.label)}>{photo.label}</button>) : <button onClick={() => changeColour(fullViewIndex)}>Front, side &amp; back in {variants[fullViewIndex].name}</button>}
       </nav>}
-      <Link className="category-link" href={category}>All quarter-zips →</Link>
+      <Link className="category-link" href={category}>All quarter-zips</Link>
     </div>
   </div>;
 }

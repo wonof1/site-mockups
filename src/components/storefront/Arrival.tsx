@@ -88,6 +88,6 @@ export default function Arrival() {
   return <div className="arrival" aria-label="WON OF ONE introduction">
     <div className="arrival-backdrop" aria-hidden="true" />
     <img className="arrival-logo" src={assets.logo} alt="" aria-hidden="true" />
-    <button id="skip-arrival" className="arrival-skip" onClick={() => document.dispatchEvent(new Event("wo1:skip-arrival"))}>Skip intro ↗</button>
+    <button id="skip-arrival" className="arrival-skip" onClick={() => document.dispatchEvent(new Event("wo1:skip-arrival"))}>Skip intro</button>
   </div>;
 }

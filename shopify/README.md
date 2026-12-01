@@ -40,7 +40,7 @@ Canada uses Shopify's market-based shipping (Markets → Canada → Shipping), p
 
 Both options ship from Shop location and ODMPOD. The rates are weight bands, so every variant carries a weight set just under its Tapstitch 100 g price step (for example tee 0.165 kg, compression shorts 0.095 kg, quarter-zip 0.695 kg). New products need a weight before they price correctly. When creating bands through the API, each band must start 0.0001 kg after the previous one ends.
 
-The cart's free-shipping message (`sections/wo1-cart.liquid`) uses the same C$200 threshold; change both together.
+The cart page shows no free-shipping message; the threshold only appears as a free Standard rate at checkout.
 
 International checkout is **not enabled end to end**: those new shipping options have no stock origin attached. The supplier ships from China, while the current merchant and Tapstitch/ODMPOD locations report Canada. Automatic approval review blocked attaching the Canadian stock origin and blocked creating an unverified China fulfillment location. Resolve the supplier location/mapping before claiming international delivery is available. Shopify also warns that Tapstitch may not work with the newer Markets shipping configuration.
 

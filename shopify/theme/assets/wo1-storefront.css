@@ -629,3 +629,40 @@ html.reduced .shoot-rail-sway{animation:none}html.reduced .shoot-rail-turn{trans
 .holiday-banner-left{white-space:nowrap}
 @media(max-width:650px){.holiday-banner{font-size:11px;padding-inline:40px}}
 @media(max-width:480px){.holiday-banner-left{display:none}}
+
+/* Slide-out cart. Shares the phone menu's panel; the item list scrolls and checkout stays pinned. */
+.bag-drawer{overflow:hidden;width:min(440px,100vw)}
+.bag-drawer .drawer-top{flex:none}
+.bag-drawer .drawer-top h2{font-size:15px;letter-spacing:-.02em}.bag-drawer .drawer-top h2 span{color:#6b716d}
+.bag-drawer .drawer-top button{width:44px;justify-content:flex-end}
+.bag-loading{padding:28px 24px;color:#6b716d;font-size:13px}
+.bag-empty{padding:40px 24px;display:flex;flex-direction:column;gap:22px}.bag-empty p{font-size:15px}.bag-empty div{display:flex;gap:10px}.bag-empty .buy-link{flex:1}
+.bag-scroll{flex:1;overflow-y:auto;overscroll-behavior:contain;min-height:0}
+.bag-items{list-style:none;margin:0;padding:0 24px}
+.bag-item{display:grid;grid-template-columns:84px 1fr auto;gap:16px;padding:20px 0;border-bottom:1px solid var(--line);transition:opacity .2s}
+.bag-item[aria-busy=true]{opacity:.5}
+.bag-image{display:block;width:84px;height:104px;background:#f0f0ed}.bag-image img{object-fit:contain}
+.bag-info{display:flex;flex-direction:column;gap:4px;min-width:0}
+.bag-name{font-size:14px;line-height:1.35}
+.bag-variant{font-size:12px;color:#6b716d}
+.bag-actions{display:flex;align-items:center;gap:18px;margin-top:auto;padding-top:10px}
+.bag-quantity{display:flex;align-items:center;border:1px solid var(--line);height:34px}
+.bag-quantity button{width:34px;height:100%;font-size:16px;line-height:1}.bag-quantity button:disabled{cursor:default;opacity:.4}
+.bag-quantity span{min-width:22px;text-align:center;font-size:13px}
+.bag-remove{font-size:12px;color:#6b716d;padding:6px 0;text-decoration:underline;text-underline-offset:4px}.bag-remove:hover{color:var(--ink)}
+.bag-price{font-size:13px;text-align:right;white-space:nowrap;display:flex;flex-direction:column}.bag-price s{color:#8b908c;font-size:12px}
+.bag-error{margin:14px 24px 0;font-size:13px;color:#a23a2a}
+.bag-extras{padding:26px 24px 30px}
+.bag-extras h3{font-size:13px;margin-bottom:14px}
+.bag-extras>div{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bag-extra{display:flex;flex-direction:column;gap:4px;font-size:12px}.bag-extra:hover{text-decoration:none}
+.bag-extra-image{display:block;aspect-ratio:4/5;background:#f0f0ed;margin-bottom:6px;overflow:hidden}.bag-extra-image img{transition:transform .35s}.bag-extra:hover .bag-extra-image img{transform:scale(1.03)}
+.bag-extra-name{line-height:1.35}.bag-extra:hover .bag-extra-name{text-decoration:underline;text-underline-offset:4px}
+.bag-extra-price{color:#6b716d}
+.bag-footer{flex:none;border-top:1px solid var(--line);padding:18px 24px max(20px,env(safe-area-inset-bottom));background:#fafaf8;display:flex;flex-direction:column;gap:8px}
+.bag-row{display:flex;justify-content:space-between;font-size:13px}
+.bag-subtotal{font-size:15px}.bag-subtotal strong{font-weight:400}
+.bag-note{font-size:12px;color:#6b716d;margin-bottom:6px}
+.bag-checkout{display:block;padding:15px 1rem;font-size:14px}.bag-checkout:hover{text-decoration:none;opacity:.9}
+.bag-view{align-self:center;font-size:12px;padding:6px 0;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:650px){.bag-items,.bag-extras{padding-left:20px;padding-right:20px}.bag-footer{padding-left:20px;padding-right:20px}.bag-item{grid-template-columns:72px 1fr auto;gap:13px}.bag-image{width:72px;height:90px}}

@@ -2,7 +2,6 @@
 
 import { useEffect, useId, useRef, useState, type FormEvent } from "react";
 import { X } from "lucide-react";
-import { catalogue } from "./catalog";
 
 // Same Kit form and offer tag as the password page's "No code yet?" signup.
 const KIT_FORM = "https://app.kit.com/forms/9810222/subscriptions";
@@ -26,8 +25,7 @@ function cookieBannerOpen() {
   return !!banner && banner.getBoundingClientRect().height > 0 && getComputedStyle(banner).visibility !== "hidden";
 }
 
-const tee = catalogue.find(product => product.styleId === "m01");
-const photo = tee?.variants.find(colour => colour.name === "Black")?.photos[0]?.src;
+const photo = "/storefront/signup/wo1-signup-rack.webp";
 
 /** "10% off your first order" email signup, shown once per visit after a short delay. */
 export function SignupPopup() {
@@ -109,7 +107,7 @@ export function SignupPopup() {
     const rect = event.currentTarget.getBoundingClientRect();
     if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) close();
   }}>
-    {photo && <div className="signup-photo"><img src={photo} alt="" /></div>}
+    <div className="signup-photo"><img src={photo} alt="" /></div>
     <div className="signup-body">
       <button type="button" className="signup-close" aria-label="Close" onClick={close}><X size={18} strokeWidth={1.6} /></button>
       {status === "verify" ? <div className="signup-done" aria-live="polite">

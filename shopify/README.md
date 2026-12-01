@@ -33,7 +33,14 @@ Live checks covered adding a size M tee, updating its quantity from one to two, 
 
 ### Shipping status
 
-Standard shipping is configured at CAD $13 per order, free from CAD $150. Canada checkout was verified at $13. The US, Mexico and 27 EU countries have an active market with the same standard rate and free-shipping threshold, plus CAD $75 express. Canada's existing CAD $20 express rate remains.
+Canada uses Shopify's market-based shipping (Markets → Canada → Shipping), priced from Tapstitch's own Canada rates plus 15%:
+
+- **Standard** (Tapstitch Special Line): 1.15 × (C$5.44 + C$1.08 per 100 g of parcel weight), free from C$200, estimated 10–17 days.
+- **Express** (Tapstitch International Express): 1.15 × (C$47.08 up to 0.5 kg, C$55.61 up to 1 kg, then +C$10.32 per extra 0.5 kg), estimated 6–12 days.
+
+Both options ship from Shop location and ODMPOD. The rates are weight bands, so every variant carries a weight set just under its Tapstitch 100 g price step (for example tee 0.165 kg, compression shorts 0.095 kg, quarter-zip 0.695 kg). New products need a weight before they price correctly. When creating bands through the API, each band must start 0.0001 kg after the previous one ends.
+
+The cart page shows no free-shipping message; the threshold only appears as a free Standard rate at checkout.
 
 International checkout is **not enabled end to end**: those new shipping options have no stock origin attached. The supplier ships from China, while the current merchant and Tapstitch/ODMPOD locations report Canada. Automatic approval review blocked attaching the Canadian stock origin and blocked creating an unverified China fulfillment location. Resolve the supplier location/mapping before claiming international delivery is available. Shopify also warns that Tapstitch may not work with the newer Markets shipping configuration.
 

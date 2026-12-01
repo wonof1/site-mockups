@@ -2,6 +2,7 @@
 
 import { useRef, useState, type FormEvent } from "react";
 import type { BuyOption } from "./shopify";
+import { openBag } from "./BagDrawer";
 import { SizeGuide, hasSizeGuide, type FitView } from "./SizeGuide";
 
 export function PurchaseOptions({ options, styleId, productName }: { options: BuyOption[]; styleId: string; productName: string }) {
@@ -27,6 +28,7 @@ export function PurchaseOptions({ options, styleId, productName }: { options: Bu
       if (!response.ok) throw new Error(result.description || "This size couldn't be added. Please try again.");
       setStatus("added");
       window.dispatchEvent(new Event("wo1:cart-updated"));
+      openBag();
     } catch (error) {
       setError(error instanceof Error ? error.message : "Couldn't add this item. Please try again.");
       setStatus("error");
@@ -48,7 +50,7 @@ export function PurchaseOptions({ options, styleId, productName }: { options: Bu
       <input type="hidden" name="id" value={selected.variantId} /><input type="hidden" name="quantity" value="1" />
       <button className="buy-link" type="submit" disabled={status === "adding"}>{status === "adding" ? "Adding…" : "Add to cart"}</button>
     </form> : selected ? <a className="buy-link" href={selected.href}>Buy now</a> : <button className="buy-link" type="button" disabled>Select a size</button>}
-    <div aria-live="polite">{status === "added" && <p>Added to cart. <a className="cart-view" href="/cart">View cart</a></p>}{status === "error" && <p role="alert">{error}</p>}</div>
+    <div aria-live="polite">{status === "added" && <p className="fit-sr-only">Added to cart.</p>}{status === "error" && <p role="alert">{error}</p>}</div>
   </div>}
   {guide && <SizeGuide styleId={styleId} productName={productName} availableSizes={options.map(option => option.size)} selectedSize={selected?.size}
     view={guideView} onView={setGuideView} onClose={() => setGuideView(null)} onSelect={size => {

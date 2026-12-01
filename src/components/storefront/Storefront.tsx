@@ -10,6 +10,7 @@ import { InstagramFeed } from "./InstagramFeed";
 import { backImage, catalogue, departments, departmentCategories, departmentProducts, formatPrice, isDepartment, type Department, type Product, type Variant } from "./catalog";
 import { PurchaseOptions } from "./PurchaseOptions";
 import { CartLink } from "./CartLink";
+import { BagDrawer } from "./BagDrawer";
 import type { BuyOption } from "./shopify";
 import { ClothingRail } from "./ClothingRail";
 import { HangerRail } from "./HangerRail";
@@ -245,6 +246,7 @@ export default function Storefront({ buyOptions = [] }: { buyOptions?: BuyOption
       <MobileMenu open={open === "all"} close={closeMenu} groups={departments.map(d => ({ label: title(d), href: `/${d}`, links: departmentCategories(d).map(c => ({ label: c, href: categoryUrl(d, c) })) }))} />
     </div>
     <main id="main" ref={main} tabIndex={-1} onClickCapture={transitionToProduct}>{content}</main>
+    <BagDrawer />
     {page === "home" && <InstagramFeed />}
     <footer className="live-footer"><span>WO1 · WON OF ONE</span><nav aria-label="Legal"><a href="https://wonof1.com/privacy/">Privacy</a><a href="https://wonof1.com/terms/">Terms</a></nav><span>© {new Date().getFullYear()}</span></footer>
   </>;

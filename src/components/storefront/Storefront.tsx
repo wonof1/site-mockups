@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { transitionHome, useProductTransitions } from "./useProductTransitions";
 import { HolidayBanner } from "./HolidayBanner";
+import { SignupPopup } from "./SignupPopup";
 import { MobileMenu } from "./MobileMenu";
 import { InstagramFeed } from "./InstagramFeed";
 import { backImage, catalogue, departments, departmentCategories, departmentProducts, formatPrice, isDepartment, type Department, type Product, type Variant } from "./catalog";
@@ -245,6 +246,7 @@ export default function Storefront({ buyOptions = [] }: { buyOptions?: BuyOption
       <MobileMenu open={open === "all"} close={closeMenu} groups={departments.map(d => ({ label: title(d), href: `/${d}`, links: departmentCategories(d).map(c => ({ label: c, href: categoryUrl(d, c) })) }))} />
     </div>
     <main id="main" ref={main} tabIndex={-1} onClickCapture={transitionToProduct}>{content}</main>
+    <SignupPopup />
     {page === "home" && <InstagramFeed />}
     <footer className="live-footer"><span>WO1 · WON OF ONE</span><nav aria-label="Legal"><a href="https://wonof1.com/privacy/">Privacy</a><a href="https://wonof1.com/terms/">Terms</a></nav><span>© {new Date().getFullYear()}</span></footer>
   </>;

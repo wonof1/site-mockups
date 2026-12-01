@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
+import { useCallback, useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
 import Link from "next/link";
 import { X } from "lucide-react";
 import { catalogue, formatPrice, type Product } from "./catalog";
@@ -10,7 +10,13 @@ type Line = {
   quantity: number; final_line_price: number; original_line_price: number;
   options_with_values?: { name: string; value: string }[];
 };
-type Cart = { item_count: number; total_price: number; total_discount: number; currency: string; items: Line[] };
+type Cart = {
+  item_count: number; total_price: number; total_discount: number; currency: string; items: Line[];
+  discount_codes?: { code: string; applicable: boolean }[];
+};
+
+// Canada's standard rate is free from CAD 200 (Settings → Markets → Canada → Shipping). Keep these in step.
+const FREE_SHIPPING_CAD = 20_000;
 
 /** Opens the slide-out cart from anywhere on the storefront. */
 export const openBag = () => window.dispatchEvent(new Event("wo1:bag-open"));
@@ -71,6 +77,8 @@ export function BagDrawer() {
   const [cart, setCart] = useState<Cart | null>(null);
   const [busy, setBusy] = useState<string | null>(null);
   const [error, setError] = useState("");
+  const [code, setCode] = useState("");
+  const [codeError, setCodeError] = useState("");
 
   const load = useCallback(async () => {
     try {
@@ -99,17 +107,45 @@ export function BagDrawer() {
     return () => { document.body.style.overflow = overflow; el.close(); };
   }, [open]);
 
+  async function post(path: string, body: object) {
+    const response = await fetch(path, {
+      method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(body),
+    });
+    const result = await response.json();
+    if (!response.ok) throw new Error(result.description || "That didn't update. Please try again.");
+    return result as Cart;
+  }
+
+  const codes = cart?.discount_codes ?? [];
+  async function setCodes(next: string[], tried?: string) {
+    if (busy) return;
+    setBusy("discount"); setError(""); setCodeError("");
+    try {
+      let result = await post("/cart/update.js", { discount: next.join(",") });
+      const entry = !tried ? undefined : result.discount_codes?.find(code => code.code.toLowerCase() === tried.toLowerCase());
+      if (tried && !entry?.applicable) {
+        // Shopify keeps codes that don't apply; take it back off so it isn't carried into checkout.
+        result = await post("/cart/update.js", { discount: next.filter(code => code.toLowerCase() !== tried.toLowerCase()).join(",") });
+        setCodeError(`“${tried}” can't be used on this order.`);
+      } else if (tried) setCode("");
+      setCart(result);
+    } catch (reason) {
+      setCodeError(reason instanceof Error ? reason.message : "That code didn't go through. Please try again.");
+    } finally { setBusy(null); }
+  }
+  function applyCode(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    const value = code.trim();
+    if (!value) return;
+    if (codes.some(existing => existing.code.toLowerCase() === value.toLowerCase())) { setCode(""); return; }
+    void setCodes([...codes.filter(existing => existing.applicable).map(existing => existing.code), value], value);
+  }
+
   async function change(line: Line, quantity: number) {
     if (busy) return;
     setBusy(line.key); setError("");
     try {
-      const response = await fetch("/cart/change.js", {
-        method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({ id: line.key, quantity }),
-      });
-      const result = await response.json();
-      if (!response.ok) throw new Error(result.description || "That didn't update. Please try again.");
-      setCart(result);
+      setCart(await post("/cart/change.js", { id: line.key, quantity }));
       window.dispatchEvent(new Event("wo1:cart-updated"));
     } catch (reason) {
       setError(reason instanceof Error ? reason.message : "That didn't update. Please try again.");
@@ -120,6 +156,8 @@ export function BagDrawer() {
   const items = cart?.items ?? [];
   const extras = suggestions(cart);
   const count = cart?.item_count ?? 0;
+  const remaining = cart ? FREE_SHIPPING_CAD - cart.total_price : 0;
+  const showShipping = cart?.currency === "CAD" && items.length > 0;
   return <dialog ref={dialog} className="mobile-drawer bag-drawer" aria-labelledby="bag-title" onCancel={event => { event.preventDefault(); close(); }} onClick={event => {
     if (event.target !== event.currentTarget) return;
     const rect = event.currentTarget.getBoundingClientRect();
@@ -130,6 +168,10 @@ export function BagDrawer() {
       <p>Your cart is empty.</p>
       <div><Link className="buy-link" href="/men" onClick={close}>Shop men</Link><Link className="buy-link" href="/women" onClick={close}>Shop women</Link></div>
     </div> : <>
+      {showShipping && <div className="bag-shipping">
+        <p aria-live="polite">{remaining > 0 ? <>You&rsquo;re <strong>{money(remaining, cart.currency)}</strong> away from free shipping</> : <>You&rsquo;ve got <strong>free shipping</strong></>}</p>
+        <div className="bag-shipping-track" aria-hidden="true"><span style={{ transform: `scaleX(${Math.min(1, Math.max(0, cart.total_price / FREE_SHIPPING_CAD))})` }} /></div>
+      </div>}
       <div className="bag-scroll">
         <ul className="bag-items">
           {items.map(line => {
@@ -166,6 +208,18 @@ export function BagDrawer() {
         </section>}
       </div>
       <div className="bag-footer">
+        <form className="bag-code" onSubmit={applyCode}>
+          <label className="fit-sr-only" htmlFor="bag-code">Discount code</label>
+          <input id="bag-code" value={code} onChange={event => { setCode(event.target.value); setCodeError(""); }} placeholder="Discount code" autoComplete="off" autoCapitalize="characters" spellCheck={false} aria-describedby={codeError ? "bag-code-error" : undefined} />
+          <button type="submit" disabled={!code.trim() || !!busy}>{busy === "discount" ? "…" : "Apply"}</button>
+        </form>
+        {codeError && <p id="bag-code-error" className="bag-code-error" role="alert">{codeError}</p>}
+        {codes.length > 0 && <ul className="bag-codes" aria-label="Discount codes">
+          {codes.map(entry => <li key={entry.code} data-applies={entry.applicable}>
+            <span>{entry.code.toUpperCase()}{!entry.applicable && <small> · not applied to these items</small>}</span>
+            <button type="button" aria-label={`Remove code ${entry.code}`} disabled={!!busy} onClick={() => setCodes(codes.filter(other => other.code !== entry.code).map(other => other.code))}><X size={13} strokeWidth={1.6} /></button>
+          </li>)}
+        </ul>}
         {cart.total_discount > 0 && <p className="bag-row"><span>Discounts</span><span>−{money(cart.total_discount, cart.currency)}</span></p>}
         <p className="bag-row bag-subtotal"><span>Subtotal</span><strong>{money(cart.total_price, cart.currency)}</strong></p>
         <p className="bag-note">Shipping and taxes calculated at checkout.</p>

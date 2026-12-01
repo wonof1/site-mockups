@@ -36,6 +36,7 @@ export function HangerRail() {
   const [back, setBack] = useState(false);
   const [moving, setMoving] = useState(true);
   const viewport = useRef<HTMLDivElement>(null);
+  const productLink = useRef<HTMLAnchorElement>(null);
   const buttons = useRef<(HTMLButtonElement | null)[]>([]);
   const { product, variant, variantIndex, department, back: backPhoto } = railSelection[active];
   const activeClip = hangerClips[variant.sku];
@@ -81,8 +82,11 @@ export function HangerRail() {
           const clip = hangerClips[colour.sku];
           const productViews = [front, ...(reverse ? [reverse] : [])];
           return <button key={colour.sku} ref={element => { buttons.current[index] = element; }}
-            className="shoot-rail-item" data-video={Boolean(clip)} aria-label={`${item.name}, ${colour.name}`} aria-pressed={chosen}
-            tabIndex={chosen ? 0 : -1} onClick={() => select(index)}
+            className="shoot-rail-item" data-video={Boolean(clip)} aria-label={chosen ? `Open ${item.name}, ${colour.name}` : `${item.name}, ${colour.name}`} aria-pressed={chosen}
+            tabIndex={chosen ? 0 : -1}
+            // The picked hanger opens its product; any other hanger is picked first (touch has no hover).
+            // Going through the product link keeps its animated transition and saved colour.
+            onClick={() => { if (chosen) productLink.current?.click(); else select(index); }}
             onPointerMove={event => {
               const last = pointer.current;
               if (event.pointerType !== "mouse" || chosen || (last && last.x === event.clientX && last.y === event.clientY)) return;
@@ -110,7 +114,7 @@ export function HangerRail() {
         <p aria-live="polite">{product.name}<span>{variant.name} · {product.category}{hasBack ? ` · ${back ? "Back" : "Front"}` : ""}</span></p>
         <div className="rail-actions">
           {hasBack && <button onClick={() => setBack(value => !value)} aria-pressed={back}>{back ? "Show front" : "Show back"}</button>}
-          <Link href={`/product/${department}/${product.id}`} onClick={() => setPreferences(state => ({ ...state, [product.id]: variantIndex }))}>View product</Link>
+          <Link ref={productLink} data-rail-product href={`/product/${department}/${product.id}`} onClick={() => setPreferences(state => ({ ...state, [product.id]: variantIndex }))}>View product</Link>
         </div>
       </div>
       <button className="rail-text-control" aria-label="Next hanger" onClick={() => select(active + 1)}>Next</button>

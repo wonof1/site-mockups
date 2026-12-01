@@ -14,6 +14,8 @@ const reduceMotion = prefersReducedMotion;
 // Some supplier PNGs carry a 1px grey keyline; the page CSS trims it, so the ghost must too.
 const EDGE = 0.6;
 const FULL_CLIP = `inset(${EDGE}% ${EDGE}% ${EDGE}% ${EDGE}%)`;
+// Product photos on the product page; ".gallery" is the older single-image layout.
+const GALLERY = ".product-gallery img, .gallery img";
 
 function isCategoryChange(from: string, to: string) {
   const a = from.split("/").filter(Boolean), b = to.split("/").filter(Boolean);
@@ -22,14 +24,16 @@ function isCategoryChange(from: string, to: string) {
 
 function imageRect(img: HTMLImageElement) {
   const rect = img.getBoundingClientRect();
-  const scale = Math.min(rect.width / img.naturalWidth, rect.height / img.naturalHeight);
+  // Model photos fill their tile (cover) while flat product shots sit inside it (contain).
+  const fit = getComputedStyle(img).objectFit === "cover" ? Math.max : Math.min;
+  const scale = fit(rect.width / img.naturalWidth, rect.height / img.naturalHeight);
   const width = img.naturalWidth * scale, height = img.naturalHeight * scale;
   return { x: rect.x + (rect.width - width) / 2, y: rect.y + (rect.height - height) / 2, width, height };
 }
 
 // A scrolling gallery can have several images; leave from the visible angle.
 function visibleGalleryImage() {
-  const images = Array.from(document.querySelectorAll<HTMLImageElement>(".gallery img"));
+  const images = Array.from(document.querySelectorAll<HTMLImageElement>(GALLERY));
   let selected = images[0] || null;
   let largest = 0;
   for (const image of images) {
@@ -42,7 +46,14 @@ function visibleGalleryImage() {
 }
 
 function cardImage(anchor: HTMLAnchorElement) {
-  if (anchor.hasAttribute("data-rail-product")) return anchor.closest(".clothing-rail")?.querySelector<HTMLImageElement>('[data-rail-visible="true"] img') || null;
+  if (anchor.hasAttribute("data-rail-product")) {
+    // Leave from the hanger the shopper picked: its still frame, or its photo when it has no video.
+    const rail = anchor.closest(".clothing-rail");
+    const chosen = rail?.querySelector('.shoot-rail-item[aria-pressed="true"]');
+    return chosen?.querySelector<HTMLImageElement>(".garment-rotation-poster")
+      || chosen?.querySelector<HTMLImageElement>(".shoot-rail-face:not(.shoot-rail-back) img")
+      || rail?.querySelector<HTMLImageElement>('[data-rail-visible="true"] img') || null;
+  }
   if (anchor.hasAttribute("data-quarterzip-product")) {
     return anchor.closest(".qz-showcase")?.querySelector<HTMLImageElement>(".qz-worn") || null;
   }
@@ -54,7 +65,7 @@ function cardImage(anchor: HTMLAnchorElement) {
 }
 
 function imageClip(img: HTMLImageElement, rect: ReturnType<typeof imageRect>) {
-  const frame = img.closest(".picture, .gallery, .rail-face")?.getBoundingClientRect();
+  const frame = img.closest(".picture, .gallery, .rail-face, .product-photo")?.getBoundingClientRect();
   if (!frame) return FULL_CLIP;
   const top = Math.max(EDGE, Math.max(0, frame.top - rect.y) / rect.height * 100);
   let right = Math.max(EDGE, Math.max(0, rect.x + rect.width - frame.right) / rect.width * 100);
@@ -117,7 +128,7 @@ function beginQuarterZip(img: HTMLImageElement, href: string) {
     if (arrived || finished) return;
     arrived = true;
     window.scrollTo({ top: 0, behavior: "instant" });
-    target = document.querySelector<HTMLImageElement>(".gallery img");
+    target = document.querySelector<HTMLImageElement>(GALLERY);
     if (!target) { cleanup(); return; }
     visibility = target.style.visibility; target.style.visibility = "hidden";
     await target.decode().catch(() => {});
@@ -258,7 +269,7 @@ function begin(img: HTMLImageElement, href: string, productPath: string, reverse
       if (!reverse) window.scrollTo({ top: 0, behavior: "instant" });
       else if (origin?.pathname === href) window.scrollTo({ top: origin.scroll, behavior: "instant" });
       const returnCard = reverse ? Array.from(document.querySelectorAll<HTMLAnchorElement>('main a[href]')).find(a => a.getAttribute("href") === productPath && (a.querySelector("img") || a.hasAttribute("data-rail-product"))) : null;
-      target = reverse ? returnCard ? cardImage(returnCard) : null : document.querySelector<HTMLImageElement>(".gallery img");
+      target = reverse ? returnCard ? cardImage(returnCard) : null : document.querySelector<HTMLImageElement>(GALLERY);
       if (target) {
         // Visibility also suppresses the gallery's CSS entrance animation.
         hiddenTarget = target;

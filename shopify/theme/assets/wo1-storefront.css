@@ -617,3 +617,15 @@ html.reduced .shoot-rail-sway{animation:none}html.reduced .shoot-rail-turn{trans
 @keyframes fit-enter{from{transform:translateX(100%)}to{transform:none}}
 @media(max-width:650px){.fit-head{padding:18px 20px 14px}.fit-bar{padding:0 20px}.fit-scroll{padding:20px 20px 28px}.fit-foot{padding-inline:20px}}
 @media(prefers-reduced-motion:reduce){.fit-drawer[open]{animation:none}}
+
+/* Holiday shipping cutoff: a slim bar above the header, hidden after the cutoff or when dismissed. */
+.holiday-banner{position:relative;display:flex;align-items:center;justify-content:center;min-height:36px;padding:8px 44px;background:var(--ink);color:#fff;font-size:12px;letter-spacing:.02em;text-align:center}
+.holiday-banner p{margin:0;line-height:1.4}
+.holiday-banner strong{font-weight:700}
+.holiday-banner-left{opacity:.72}
+.holiday-banner button{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:32px;height:32px;padding:0;border-radius:50%;color:inherit;font-size:18px;line-height:1;opacity:.72}
+.holiday-banner button:hover{opacity:1;background:rgb(255 255 255/.1)}
+.holiday-banner button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.holiday-banner-left{white-space:nowrap}
+@media(max-width:650px){.holiday-banner{font-size:11px;padding-inline:40px}}
+@media(max-width:480px){.holiday-banner-left{display:none}}

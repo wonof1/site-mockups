@@ -374,6 +374,9 @@ export function useProductTransitions(pathname: string, router: Router) {
     pending?.cancel();
     if (!anchor) return;
     const href = anchor.getAttribute("href")!;
+    // Shopify's own pages (legal pages, policies, cart, account) aren't storefront routes; on the
+    // Shopify build the router would map them to the home page, so let the browser load them.
+    if (/^\/(?:pages|policies|cart|account|collections|search)(?:\/|$|\?|#)/.test(anchor.dataset.storeRoute ?? href)) return;
     const destination = new URL(anchor.href).pathname;
     if (destination === pathname || anchor.target === "_blank" || anchor.hasAttribute("download")) return;
     if (destination.startsWith("/product/") && !pathname.startsWith("/product/")) {

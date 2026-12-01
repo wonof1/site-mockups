@@ -12176,7 +12176,9 @@ Error generating stack: ` + l.message + `
         return;
       }
       if (Se?.cancel(), !l || !l.hasAttribute("data-store-route")) return;
-      let o = l.getAttribute("data-store-route") || l.getAttribute("href"), u = new URL(o, location.origin).pathname;
+      let o = l.getAttribute("data-store-route") || l.getAttribute("href");
+      if (/^\/(?:pages|policies|cart|account|collections|search)(?:\/|$|\?|#)/.test(l.dataset.storeRoute ?? o)) return;
+      let u = new URL(o, location.origin).pathname;
       if (u === e || l.target === "_blank" || l.hasAttribute("download")) return;
       u.startsWith("/product/") && !e.startsWith("/product/") && Js.set(u, { pathname: e, scroll: window.scrollY });
       let s = e.startsWith("/product/") && !u.startsWith("/product/");

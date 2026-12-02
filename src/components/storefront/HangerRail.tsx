@@ -8,12 +8,8 @@ import { prefersReducedMotion, scrollBehavior } from "./motion";
 import { GarmentRotation } from "./GarmentRotation";
 import { hangerClips } from "./hanger-clips";
 
-// The rack repeats so it can be dragged endlessly. The middle copy is the real one for keyboards and screen
-// readers; the others are decorative stock either side of it. Six copies cover screens up to 3.5 copies wide.
-const COPIES = 6;
-const PRIMARY = 2;
-const lineup = railSelection.filter(item => hangerClips[item.variant.sku]);
-const hangers = Array.from({ length: COPIES }, (_, copy) => lineup.map((item, index) => ({ ...item, copy, index, key: copy * lineup.length + index }))).flat();
+// Each garment hangs once. When the rack is wider than the screen it can be dragged or swiped along.
+const hangers = railSelection.filter(item => hangerClips[item.variant.sku]).map((item, key) => ({ ...item, key }));
 
 // Garments either side of the turned one slide along the bar to make room for its full width,
 // bunching up slightly with distance like clothes pushed apart on a real rack.
@@ -30,7 +26,6 @@ export function HangerRail() {
   const viewport = useRef<HTMLDivElement>(null);
   const productLink = useRef<HTMLAnchorElement>(null);
   const buttons = useRef<(HTMLButtonElement | null)[]>([]);
-  const copyWidth = useRef(0);
   // Last mouse position over the rail. Scrolling slides a different garment under a still mouse, so hover only
   // turns a garment when the mouse itself has moved.
   const pointer = useRef<{ x: number; y: number } | null>(null);
@@ -39,42 +34,16 @@ export function HangerRail() {
   const justDragged = useRef(false);
   const shown = active == null ? null : hangers[active];
 
-  // Start on the real copy, and keep its length measured as the rail resizes.
+  // Start with the middle of the rack in view when it is wider than the screen.
   useLayoutEffect(() => {
     const container = viewport.current;
-    if (!container) return;
-    const measure = () => {
-      const first = buttons.current[0], next = buttons.current[lineup.length];
-      if (!first || !next) return;
-      const previous = copyWidth.current;
-      copyWidth.current = next.offsetLeft - first.offsetLeft;
-      if (!previous) container.scrollLeft = copyWidth.current * PRIMARY;
-      else container.scrollLeft = container.scrollLeft / previous * copyWidth.current;
-    };
-    measure();
-    const observer = new ResizeObserver(measure);
-    observer.observe(container);
-    return () => observer.disconnect();
+    if (container) container.scrollLeft = (container.scrollWidth - container.clientWidth) / 2;
   }, []);
 
   useEffect(() => {
     setTouch(matchMedia("(hover: none)").matches);
     return () => cancelAnimationFrame(glide.current);
   }, []);
-
-  // Wrap by one copy whenever the shopper nears either end, so the rack never runs out.
-  function wrap() {
-    const container = viewport.current, width = copyWidth.current;
-    if (!container || !width) return;
-    let shift = 0;
-    if (container.scrollLeft < width * (PRIMARY - .5)) shift = width;
-    else if (container.scrollLeft > width * (PRIMARY + .5)) shift = -width;
-    if (!shift) return;
-    container.scrollLeft += shift;
-    if (drag.current) drag.current.scroll += shift;
-    // Keep the same garment turned when the rack jumps to the matching copy.
-    setActive(current => current == null ? null : (current + Math.sign(shift) * lineup.length + hangers.length) % hangers.length);
-  }
 
   function centre(key: number, behavior: ScrollBehavior = scrollBehavior()) {
     const button = buttons.current[key], container = viewport.current;
@@ -94,10 +63,9 @@ export function HangerRail() {
   }
 
   function choose(key: number, focus = false) {
-    const target = hangers[key].copy === PRIMARY ? key : PRIMARY * lineup.length + hangers[key].index;
-    setActive(target);
-    centre(target);
-    if (focus) buttons.current[target]?.focus({ preventScroll: true });
+    setActive(key);
+    centre(key);
+    if (focus) buttons.current[key]?.focus({ preventScroll: true });
   }
 
   return <section id="on-the-rail" className="clothing-rail shoot-rail" aria-labelledby="hanger-rail-title" data-opening={opening != null} data-turned={active != null}>
@@ -106,7 +74,6 @@ export function HangerRail() {
       <nav aria-label="Shop collections"><Link href="/men">Men</Link><Link href="/women">Women</Link></nav>
     </div>
     <div className="rail-viewport" ref={viewport}
-      onScroll={wrap}
       onPointerDown={event => {
         if (event.pointerType === "touch" || event.button !== 0) return;
         cancelAnimationFrame(glide.current);
@@ -153,13 +120,12 @@ export function HangerRail() {
       <div className="shoot-rail-track">
         <div className="clothes-bar" aria-hidden="true" />
         {hangers.map(hanger => {
-          const { product: item, variant: colour, key, copy } = hanger;
+          const { product: item, variant: colour, key } = hanger;
           const chosen = active === key;
-          const primary = copy === PRIMARY;
           return <button key={key} ref={element => { buttons.current[key] = element; }}
-            className="shoot-rail-item" data-video="true" aria-pressed={chosen} aria-hidden={primary ? undefined : true}
+            className="shoot-rail-item" data-video="true" aria-pressed={chosen}
             aria-label={`${item.name}, ${colour.name}`}
-            tabIndex={primary && (active == null ? hanger.index === 0 : hangers[active].index === hanger.index) ? 0 : -1}
+            tabIndex={(active ?? 0) === key ? 0 : -1}
             onClick={() => {
               if (justDragged.current || opening != null) return;
               // Touch has no hover: the first tap turns a garment, the second opens it.
@@ -171,12 +137,12 @@ export function HangerRail() {
               if (event.pointerType !== "mouse" || chosen || drag.current?.moved || opening != null || (last && last.x === event.clientX && last.y === event.clientY)) return;
               setActive(key);
             }}
-            onFocus={event => { if (opening == null && !chosen && primary && event.currentTarget.matches(":focus-visible")) choose(key); }}
+            onFocus={event => { if (opening == null && !chosen && event.currentTarget.matches(":focus-visible")) choose(key); }}
             onKeyDown={event => {
               if (!["ArrowLeft", "ArrowRight", "Home", "End"].includes(event.key)) return;
               event.preventDefault();
-              const index = event.key === "Home" ? 0 : event.key === "End" ? lineup.length - 1 : (hanger.index + (event.key === "ArrowRight" ? 1 : -1) + lineup.length) % lineup.length;
-              choose(PRIMARY * lineup.length + index, true);
+              const count = hangers.length;
+              choose(event.key === "Home" ? 0 : event.key === "End" ? count - 1 : (key + (event.key === "ArrowRight" ? 1 : -1) + count) % count, true);
             }}
             style={{ "--rail-part": active == null ? 0 : railPart(key - active) } as CSSProperties}>
             <GarmentRotation clip={hangerClips[colour.sku]} view={chosen ? "front" : "side"} moving />

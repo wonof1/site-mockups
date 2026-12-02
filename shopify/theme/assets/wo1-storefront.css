@@ -399,12 +399,12 @@ html.reduced .rail-sway{animation:none}
 
 /* Current collection photography, hung on the shoot's wooden hanger shape. */
 /* A long rack of garments hung almost edge-on. Sizes follow the garment height so the slots stay in proportion. */
-.shoot-rail{--rail-h:clamp(340px,33vw,520px);--slot:calc(var(--rail-h) * .19);--part:calc(var(--rail-h) * .2)}
+.shoot-rail{--rail-h:clamp(360px,36vw,560px);--slot:calc(var(--rail-h) * .27);--part:calc(var(--rail-h) * .16)}
 .shoot-rail .rail-viewport{cursor:grab;user-select:none;-webkit-user-select:none}
 .shoot-rail .rail-viewport[data-dragging=true]{cursor:grabbing}
-.shoot-rail-track{position:relative;display:flex;width:max-content;height:calc(var(--rail-h) + 30px);padding-top:26px;isolation:isolate}
-.shoot-rail .clothes-bar{top:26px;left:0;right:0;height:5px;border-radius:0}
-.shoot-rail .clothes-bar:before,.shoot-rail .clothes-bar:after{display:none}
+.shoot-rail-track{position:relative;display:flex;justify-content:center;width:max-content;min-width:100%;height:calc(var(--rail-h) + 30px);padding:26px calc(var(--part) + var(--slot)) 0;isolation:isolate}
+.shoot-rail .clothes-bar{top:26px;left:calc(var(--part) + var(--slot) * .4);right:calc(var(--part) + var(--slot) * .4);height:5px}
+.shoot-rail .clothes-bar:before,.shoot-rail .clothes-bar:after{top:-3px;width:6px;height:11px;border-radius:2px}
 .shoot-rail-item{position:relative;flex:0 0 var(--slot);width:var(--slot);height:var(--rail-h);padding:0;touch-action:pan-x pan-y;outline-offset:-5px;transform:translateX(calc(var(--rail-part,0) * var(--part)));transition:transform .65s cubic-bezier(.22,.8,.2,1),filter .5s var(--ease),opacity .5s var(--ease)}
 .shoot-rail-item:before{content:"";position:absolute;inset:0;transition:inset .3s}
 .shoot-rail-item[aria-pressed=true]{z-index:2}

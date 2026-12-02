@@ -40,7 +40,8 @@ export function GarmentRotation({ clip, view, moving }: {
     const element = video.current;
     if (!element || !ready || failed || !nearby || reduced || !moving) return;
     const from = element.currentTime;
-    const target = Math.min(clip.times[view], Math.max(0, element.duration - .04));
+    // Duration is NaN until metadata arrives; the inspected time is always inside the clip.
+    const target = Number.isFinite(element.duration) ? Math.min(clip.times[view], Math.max(0, element.duration - .04)) : clip.times[view];
     let frame = 0;
     let start: number | null = null;
     const duration = Math.max(350, Math.min(1100, Math.abs(target - from) * 400));

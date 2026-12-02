@@ -1,8 +1,8 @@
 <div class="strip"></div>
 <header class="header wo1-cart-header">
-  <nav aria-label="{{ 'wo1_cart.shop' | t }}"><a href="/pages/men">{{ 'wo1_cart.men' | t }}</a><a href="/pages/women">{{ 'wo1_cart.women' | t }}</a></nav>
+  <nav aria-label="{{ 'wo1_cart.shop' | t }}"><a href="/pages/men">{{ 'wo1_cart.men' | t }}</a><a href="/pages/women">{{ 'wo1_cart.women' | t }}</a><a href="/pages/unisex">{{ 'wo1_cart.unisex' | t }}</a></nav>
   <a class="brand" href="{{ routes.root_url }}" aria-label="WON OF ONE"><img src="https://cdn.shopify.com/s/files/1/1050/9038/4194/files/wo1-store-logo.png?v=1796001112" width="200" height="100" alt="WON OF ONE"></a>
-  <nav><a href="/pages/unisex">{{ 'wo1_cart.unisex' | t }}</a><a href="{{ routes.cart_url }}" aria-current="page">{{ 'wo1_cart.cart' | t }} ({{ cart.item_count }})</a></nav>
+  <nav><a href="{{ routes.cart_url }}" aria-current="page">{{ 'wo1_cart.cart' | t }} ({{ cart.item_count }})</a></nav>
 </header>
 <main id="main" class="wo1-cart-page">
   <div class="wo1-cart-heading"><h1>{{ 'wo1_cart.your_cart' | t }}</h1><a href="/pages/men">{{ 'wo1_cart.continue' | t }}</a></div>

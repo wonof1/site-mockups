@@ -561,8 +561,8 @@
   },
   {
     "path": "/storefront/hanger-rotations/rail/m01-navy-blue-side.webp",
-    "filename": "wo1-rail-m01-navy-blue-side.webp",
-    "bytes": 9046
+    "filename": "wo1-rail-v2-m01-navy-blue-side.webp",
+    "bytes": 5358
   },
   {
     "path": "/storefront/hanger-rotations/rail/m01-navy-blue.mp4",
@@ -581,8 +581,8 @@
   },
   {
     "path": "/storefront/hanger-rotations/rail/m01-white-side.webp",
-    "filename": "wo1-rail-m01-white-side.webp",
-    "bytes": 7858
+    "filename": "wo1-rail-v2-m01-white-side.webp",
+    "bytes": 3990
   },
   {
     "path": "/storefront/hanger-rotations/rail/m01-white.mp4",
@@ -596,13 +596,13 @@
   },
   {
     "path": "/storefront/hanger-rotations/rail/m05-beige-side.webp",
-    "filename": "wo1-rail-m05-beige-side.webp",
-    "bytes": 8438
+    "filename": "wo1-rail-v2-m05-beige-side.webp",
+    "bytes": 4280
   },
   {
     "path": "/storefront/hanger-rotations/rail/m05-beige.mp4",
-    "filename": "wo1-rail-m05-beige.mp4",
-    "bytes": 304667
+    "filename": "wo1-rail-v2-m05-beige.mp4",
+    "bytes": 427845
   },
   {
     "path": "/storefront/hanger-rotations/rail/u01-charcoal-front.webp",
@@ -611,13 +611,13 @@
   },
   {
     "path": "/storefront/hanger-rotations/rail/u01-charcoal-side.webp",
-    "filename": "wo1-rail-u01-charcoal-side.webp",
-    "bytes": 6262
+    "filename": "wo1-rail-v2-u01-charcoal-side.webp",
+    "bytes": 4124
   },
   {
     "path": "/storefront/hanger-rotations/rail/u01-charcoal.mp4",
-    "filename": "wo1-rail-u01-charcoal.mp4",
-    "bytes": 245098
+    "filename": "wo1-rail-v2-u01-charcoal.mp4",
+    "bytes": 344445
   },
   {
     "path": "/storefront/hanger-rotations/rail/w03-pink-front.webp",
@@ -626,13 +626,13 @@
   },
   {
     "path": "/storefront/hanger-rotations/rail/w03-pink-side.webp",
-    "filename": "wo1-rail-w03-pink-side.webp",
-    "bytes": 9566
+    "filename": "wo1-rail-v2-w03-pink-side.webp",
+    "bytes": 5620
   },
   {
     "path": "/storefront/hanger-rotations/rail/w03-pink.mp4",
-    "filename": "wo1-rail-w03-pink.mp4",
-    "bytes": 269559
+    "filename": "wo1-rail-v2-w03-pink.mp4",
+    "bytes": 388043
   },
   {
     "path": "/storefront/hanger-rotations/rail/w05-heather-gray-front.webp",
@@ -641,13 +641,13 @@
   },
   {
     "path": "/storefront/hanger-rotations/rail/w05-heather-gray-side.webp",
-    "filename": "wo1-rail-w05-heather-gray-side.webp",
-    "bytes": 8906
+    "filename": "wo1-rail-v2-w05-heather-gray-side.webp",
+    "bytes": 5118
   },
   {
     "path": "/storefront/hanger-rotations/rail/w05-heather-gray.mp4",
-    "filename": "wo1-rail-w05-heather-gray.mp4",
-    "bytes": 216347
+    "filename": "wo1-rail-v2-w05-heather-gray.mp4",
+    "bytes": 296891
   },
   {
     "path": "/storefront/hanger-rotations/rail/w06-brown-front.webp",
@@ -656,13 +656,13 @@
   },
   {
     "path": "/storefront/hanger-rotations/rail/w06-brown-side.webp",
-    "filename": "wo1-rail-w06-brown-side.webp",
-    "bytes": 10288
+    "filename": "wo1-rail-v2-w06-brown-side.webp",
+    "bytes": 6038
   },
   {
     "path": "/storefront/hanger-rotations/rail/w06-brown.mp4",
-    "filename": "wo1-rail-w06-brown.mp4",
-    "bytes": 329354
+    "filename": "wo1-rail-v2-w06-brown.mp4",
+    "bytes": 478448
   },
   {
     "path": "/storefront/hanger-rotations/rail/w07-black-front.webp",
@@ -671,13 +671,13 @@
   },
   {
     "path": "/storefront/hanger-rotations/rail/w07-black-side.webp",
-    "filename": "wo1-rail-w07-black-side.webp",
-    "bytes": 6498
+    "filename": "wo1-rail-v2-w07-black-side.webp",
+    "bytes": 4322
   },
   {
     "path": "/storefront/hanger-rotations/rail/w07-black.mp4",
-    "filename": "wo1-rail-w07-black.mp4",
-    "bytes": 234067
+    "filename": "wo1-rail-v2-w07-black.mp4",
+    "bytes": 349841
   },
   {
     "path": "/storefront/signup/wo1-signup-rack.webp",

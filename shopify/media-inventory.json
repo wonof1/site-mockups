@@ -678,5 +678,10 @@
     "path": "/storefront/hanger-rotations/rail/w07-black.mp4",
     "filename": "wo1-rail-w07-black.mp4",
     "bytes": 234067
+  },
+  {
+    "path": "/storefront/signup/wo1-signup-rack.webp",
+    "filename": "wo1-store-signup-rack-v2.webp",
+    "bytes": 73248
   }
 ]

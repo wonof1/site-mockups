@@ -298,9 +298,10 @@ html.reduced .rail-sway{animation:none}
 @media(max-width:650px){.instagram-heading{flex-wrap:wrap}.instagram-actions{margin-left:auto}.launch-rail-controls{flex-wrap:wrap;justify-content:flex-end}}
 
 /* One photo frame everywhere: white supplier backgrounds dissolve, keylines are trimmed. */
-.product-card .picture{position:relative;display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr);place-items:center;height:auto;aspect-ratio:4/5;padding:8%;margin-bottom:16px;background:var(--photo-bg);overflow:hidden}
+.product-card .picture{position:relative;display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr);place-items:center;height:auto;aspect-ratio:3/4;padding:8%;margin-bottom:16px;background:var(--photo-bg);overflow:hidden}
 .product-card .picture img{grid-area:1/1;width:auto;height:auto;max-width:100%;max-height:100%;mix-blend-mode:multiply;clip-path:inset(.6%);transition:transform .7s cubic-bezier(.16,1,.3,1),opacity .45s var(--ease)}
 .product-card .picture .card-back{opacity:0}
+.product-card .picture img[data-photo]{grid-area:auto;position:absolute;inset:0;width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;object-position:50% 30%;mix-blend-mode:normal;clip-path:none}
 @media(hover:hover) and (pointer:fine){.product-card .picture.has-back:hover .card-back{opacity:1}.product-card .picture.has-back:hover img:not(.card-back){opacity:0}}
 .photo-flag{position:absolute;left:10px;top:10px;z-index:1;padding:4px 8px;background:rgba(255,255,255,.94);border:1px solid var(--line);font-size:10px;line-height:1.3;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);pointer-events:none}
 .product-card{display:flex;flex-direction:column;align-items:flex-start}
@@ -397,23 +398,24 @@ html.reduced .rail-sway{animation:none}
 /* The fit guide uses flat garment measurements, scoped to each supplier style. */
 
 /* Current collection photography, hung on the shoot's wooden hanger shape. */
-.shoot-rail-track{position:relative;display:flex;justify-content:center;gap:0;width:max-content;min-width:100%;height:clamp(330px,30vw,430px);margin:0 auto;padding:23px 7% 0;isolation:isolate}
-.shoot-rail-item{position:relative;flex:0 0 clamp(126px,10.5vw,180px);width:clamp(126px,10.5vw,180px);height:100%;padding:0;perspective:1200px;touch-action:pan-x pan-y;outline-offset:-5px}
-.shoot-rail .clothes-bar{height:4px;border-radius:2px;background:linear-gradient(#b5b3aa,#deddd5 45%,#99978e);box-shadow:0 2px 3px #343a2612}
-.shoot-rail .clothes-bar:before,.shoot-rail .clothes-bar:after{top:-1px;width:4px;height:6px;border-radius:1px}
+/* A long rack of garments hung almost edge-on. Sizes follow the garment height so the slots stay in proportion. */
+.shoot-rail{--rail-h:clamp(360px,36vw,560px);--slot:calc(var(--rail-h) * .27);--part:calc(var(--rail-h) * .16)}
+.shoot-rail .rail-viewport{cursor:grab;user-select:none;-webkit-user-select:none}
+.shoot-rail .rail-viewport[data-dragging=true]{cursor:grabbing}
+.shoot-rail-track{position:relative;display:flex;justify-content:center;width:max-content;min-width:100%;height:calc(var(--rail-h) + 30px);padding:26px calc(var(--part) + var(--slot)) 0;isolation:isolate}
+.shoot-rail .clothes-bar{top:26px;left:calc(var(--part) + var(--slot) * .4);right:calc(var(--part) + var(--slot) * .4);height:5px}
+.shoot-rail .clothes-bar:before,.shoot-rail .clothes-bar:after{top:-3px;width:6px;height:11px;border-radius:2px}
+.shoot-rail-item{position:relative;flex:0 0 var(--slot);width:var(--slot);height:var(--rail-h);padding:0;touch-action:pan-x pan-y;outline-offset:-5px;transform:translateX(calc(var(--rail-part,0) * var(--part)));transition:transform .65s cubic-bezier(.22,.8,.2,1),filter .5s var(--ease),opacity .5s var(--ease)}
+.shoot-rail-item:before{content:"";position:absolute;inset:0;transition:inset .3s}
 .shoot-rail-item[aria-pressed=true]{z-index:2}
-.shoot-rail-item{transform:translateX(var(--rail-part,0%));transition:transform .65s cubic-bezier(.22,.8,.2,1)}
-.shoot-rail-sway,.shoot-rail-turn{display:block;position:absolute;inset:0;transform-style:preserve-3d;transform-origin:50% 0;pointer-events:none}
-.shoot-rail-sway{animation:rail-sway 5s ease-in-out infinite;animation-delay:var(--sway-delay);animation-play-state:paused}
-.shoot-rail[data-moving=true] .shoot-rail-sway{animation-play-state:running}
-.shoot-rail-turn{transform:rotateY(var(--hanger-angle));transition:transform .7s cubic-bezier(.22,.8,.2,1)}
-.shoot-hanger{position:absolute;top:0;left:0;width:100%;height:auto;color:#55574f}
-.shoot-rail-face{position:absolute;top:0;left:-15%;width:130%;aspect-ratio:1;backface-visibility:hidden;transform:translateZ(1px);filter:drop-shadow(3px 5px 3px #20221b14)}
-.shoot-rail-face img{display:block;width:100%;height:100%;object-fit:contain;user-select:none;-webkit-user-drag:none}
-.shoot-rail-item[data-video=false]{mix-blend-mode:multiply}
-.shoot-rail-item[data-video=false] .shoot-rail-face{top:24px;filter:none}
-.shoot-rail-back{transform:rotateY(180deg) translateZ(1px)}
-.shoot-rail .rail-actions{gap:20px}.shoot-rail .rail-actions a{gap:5px}
+.shoot-rail-item[aria-pressed=true]:before{left:calc(var(--part) * -1);right:calc(var(--part) * -1)}
+.shoot-rail .garment-rotation{width:calc(var(--rail-h) * .75 * var(--garment-scale,1))}
+.shoot-rail[data-opening=true] .shoot-rail-item[aria-pressed=false]{filter:blur(6px);opacity:.3}
+.shoot-rail .rail-viewport[data-dragging=true] .shoot-rail-item{pointer-events:none}
+.shoot-rail .rail-caption{flex-direction:column;gap:10px;min-height:96px;text-align:center}
+.shoot-rail .rail-caption p{font-size:17px}.shoot-rail .rail-caption p span{display:block;color:#6b7167;font-size:12px;margin-top:6px}
+.shoot-rail .rail-caption .rail-hint{font-size:12px;color:#6b7167}
+.shoot-rail .rail-open{font-size:12px;text-decoration:underline;text-underline-offset:5px}
 .gallery-thumbs{flex-wrap:wrap}
 .boxy-collection.has-preceding-styles{margin-top:80px;padding-top:40px;border-top:1px solid var(--line)}
 .boxy-collection-heading{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:28px}
@@ -422,9 +424,9 @@ html.reduced .rail-sway{animation:none}
 .boxy-collection-heading>p,.boxy-shoot-heading{font-size:13px;color:var(--muted)}
 .boxy-products{margin-top:40px}
 @media(max-width:700px){.boxy-collection.has-preceding-styles{margin-top:48px}.boxy-collection-heading{align-items:start;flex-direction:column;gap:12px}.collection-heading{flex-wrap:wrap;gap:10px 20px}}
-@media(max-width:650px){.shoot-rail-track{height:380px;padding-inline:calc((100vw - 200px)/2)}.shoot-rail-item{flex-basis:200px;width:200px;height:350px}.shoot-rail .rail-heading{align-items:flex-start}.shoot-rail .rail-heading nav{padding-top:5px}.shoot-rail .rail-summary{max-width:230px}.shoot-rail .rail-description{min-width:0;max-width:220px}.shoot-rail .rail-caption{gap:16px;padding-inline:16px}}
-@media(prefers-reduced-motion:reduce){.shoot-rail-sway{animation:none}.shoot-rail-turn{transition:none}}
-html.reduced .shoot-rail-sway{animation:none}html.reduced .shoot-rail-turn{transition:none}html.reduced .shoot-rail-item{transition:none}
+@media(max-width:650px){.shoot-rail{--rail-h:360px}.shoot-rail .rail-heading{align-items:flex-start}.shoot-rail .rail-heading nav{padding-top:5px}.shoot-rail .rail-summary{max-width:230px}.shoot-rail .rail-caption{padding-inline:16px}}
+@media(prefers-reduced-motion:reduce){.shoot-rail-item{transition:none}}
+html.reduced .shoot-rail-item{transition:none}
 
 /* Generated garment rotations: real video frames rather than rotating a flat plane. */
 .garment-rotation{display:block;position:absolute;left:50%;top:0;width:calc(155% * var(--garment-scale,1));aspect-ratio:3/4;transform:translate(-50%,-1.666667%);pointer-events:none;mix-blend-mode:multiply}

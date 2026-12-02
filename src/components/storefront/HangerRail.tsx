@@ -1,124 +1,160 @@
 "use client";
 
 import Link from "next/link";
-import { useLayoutEffect, useRef, useState, type CSSProperties } from "react";
+import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from "react";
 import { railSelection } from "./rail-selection";
 import { useStorePreferences } from "./StorePreferences";
-import { scrollBehavior } from "./motion";
+import { prefersReducedMotion, scrollBehavior } from "./motion";
 import { GarmentRotation } from "./GarmentRotation";
 import { hangerClips } from "./hanger-clips";
 
-// Shape and timber finish follow the wooden hangers in the DSF6488 shoot.
-function Hanger({ bottoms = false }: { bottoms?: boolean }) {
-  return <svg className="shoot-hanger" viewBox="0 0 280 74" fill="none" aria-hidden="true">
-    <path d="M140 28V17c0-5 10-5 10-11 0-7-13-7-13 0" stroke="currentColor" strokeWidth="1.8" />
-    {bottoms ? <>
-      <path d="M140 26v17" stroke="currentColor" strokeWidth="1.8" />
-      <rect x="64" y="40" width="152" height="8" rx="3" fill="#ab8c66" stroke="#806748" />
-      <path d="M76 44v18M204 44v18" stroke="#62655e" strokeWidth="9" strokeLinecap="round" />
-    </> : <>
-      <path d="m140 25-68 30c-5 3-3 7 2 7h132c5 0 7-4 2-7L140 25Z" fill="#ab8c66" stroke="#806748" strokeWidth="1.4" />
-      <path d="m86 54 54-24 54 24" stroke="#d4bb99" strokeWidth="2" />
-    </>}
-  </svg>;
-}
+// Each garment hangs once. When the rack is wider than the screen it can be dragged or swiped along.
+const hangers = railSelection.filter(item => hangerClips[item.variant.sku]).map((item, key) => ({ ...item, key }));
 
-// Hangers either side of the selected one slide along the bar to make room, like pushing clothes apart on a rack.
-// Values are a percentage of the hanger's own width; the push fades out with distance.
-const partByDistance = [0, 22, 13, 7, 3];
+// Garments either side of the turned one slide along the bar to make room for its full width,
+// bunching up slightly with distance like clothes pushed apart on a real rack.
 function railPart(offset: number) {
-  return Math.sign(offset) * (partByDistance[Math.abs(offset)] ?? 0);
+  if (!offset) return 0;
+  return Math.sign(offset) * Math.max(.45, 1 - (Math.abs(offset) - 1) * .1);
 }
 
 export function HangerRail() {
-  const [preferences, setPreferences] = useStorePreferences();
-  const active = Math.min(Math.max(preferences.homeHangerRail ?? 0, 0), railSelection.length - 1);
-  const [back, setBack] = useState(false);
-  const [moving, setMoving] = useState(true);
+  const [, setPreferences] = useStorePreferences();
+  const [active, setActive] = useState<number | null>(null);
+  const [opening, setOpening] = useState<number | null>(null);
+  const [touch, setTouch] = useState(false);
   const viewport = useRef<HTMLDivElement>(null);
   const productLink = useRef<HTMLAnchorElement>(null);
   const buttons = useRef<(HTMLButtonElement | null)[]>([]);
-  const { product, variant, variantIndex, department, back: backPhoto } = railSelection[active];
-  const activeClip = hangerClips[variant.sku];
-  const hasBack = activeClip ? activeClip.backAvailable !== false : Boolean(backPhoto);
-  const initialSelection = useRef(active);
-  // Last pointer position over the rail. Scrolling can slide a different hanger under a still mouse and fire
-  // pointer events at the same coordinates, so hover only selects when the mouse itself has moved.
+  // Last mouse position over the rail. Scrolling slides a different garment under a still mouse, so hover only
+  // turns a garment when the mouse itself has moved.
   const pointer = useRef<{ x: number; y: number } | null>(null);
+  const drag = useRef<{ id: number; x: number; scroll: number; moved: boolean; lastX: number; lastT: number; velocity: number } | null>(null);
+  const glide = useRef(0);
+  const justDragged = useRef(false);
+  const shown = active == null ? null : hangers[active];
 
+  // Start with the middle of the rack in view when it is wider than the screen.
   useLayoutEffect(() => {
-    const button = buttons.current[initialSelection.current];
     const container = viewport.current;
-    if (!button || !container) return;
-    const bounds = button.getBoundingClientRect();
-    const frame = container.getBoundingClientRect();
-    container.scrollLeft += bounds.left - frame.left - (frame.width - bounds.width) / 2;
+    if (container) container.scrollLeft = (container.scrollWidth - container.clientWidth) / 2;
   }, []);
 
-  function select(index: number, focus = false, centre = true) {
-    const next = (index + railSelection.length) % railSelection.length;
-    setPreferences(state => ({ ...state, homeHangerRail: next }));
-    setBack(false);
-    const button = buttons.current[next];
-    const container = viewport.current;
-    if (button && container) {
-      const bounds = button.getBoundingClientRect();
-      const frame = container.getBoundingClientRect();
-      if (centre) container.scrollTo({ left: container.scrollLeft + bounds.left - frame.left - (frame.width - bounds.width) / 2, behavior: scrollBehavior() });
-      if (focus) button.focus({ preventScroll: true });
-    }
+  useEffect(() => {
+    setTouch(matchMedia("(hover: none)").matches);
+    return () => cancelAnimationFrame(glide.current);
+  }, []);
+
+  function centre(key: number, behavior: ScrollBehavior = scrollBehavior()) {
+    const button = buttons.current[key], container = viewport.current;
+    if (!button || !container) return;
+    const bounds = button.getBoundingClientRect(), frame = container.getBoundingClientRect();
+    container.scrollTo({ left: container.scrollLeft + bounds.left - frame.left - (frame.width - bounds.width) / 2, behavior });
   }
 
-  return <section id="on-the-rail" className="clothing-rail shoot-rail" aria-labelledby="hanger-rail-title" data-moving={moving}>
+  function open(key: number) {
+    const hanger = hangers[key];
+    setActive(key);
+    setOpening(key);
+    centre(key);
+    setPreferences(state => ({ ...state, [hanger.product.id]: hanger.variantIndex }));
+    // Let the garment finish turning to face the shopper before the product page takes over.
+    window.setTimeout(() => productLink.current?.click(), prefersReducedMotion() ? 0 : 650);
+  }
+
+  function choose(key: number, focus = false) {
+    setActive(key);
+    centre(key);
+    if (focus) buttons.current[key]?.focus({ preventScroll: true });
+  }
+
+  return <section id="on-the-rail" className="clothing-rail shoot-rail" aria-labelledby="hanger-rail-title" data-opening={opening != null} data-turned={active != null}>
     <div className="rail-heading">
       <div><h2 id="hanger-rail-title">On the rail</h2><p className="rail-summary">Court essentials. Everyday layers.</p></div>
       <nav aria-label="Shop collections"><Link href="/men">Men</Link><Link href="/women">Women</Link></nav>
     </div>
-    <div className="rail-viewport" ref={viewport} onPointerMove={event => { pointer.current = { x: event.clientX, y: event.clientY }; }} onPointerLeave={() => { pointer.current = null; }}>
+    <div className="rail-viewport" ref={viewport}
+      onPointerDown={event => {
+        if (event.pointerType === "touch" || event.button !== 0) return;
+        cancelAnimationFrame(glide.current);
+        drag.current = { id: event.pointerId, x: event.clientX, scroll: event.currentTarget.scrollLeft, moved: false, lastX: event.clientX, lastT: event.timeStamp, velocity: 0 };
+      }}
+      onPointerMove={event => {
+        const moved = !pointer.current || pointer.current.x !== event.clientX || pointer.current.y !== event.clientY;
+        pointer.current = { x: event.clientX, y: event.clientY };
+        const state = drag.current;
+        if (!state || state.id !== event.pointerId || !moved) return;
+        const distance = event.clientX - state.x;
+        if (!state.moved && Math.abs(distance) < 6) return;
+        if (!state.moved) {
+          state.moved = true;
+          event.currentTarget.setPointerCapture(event.pointerId);
+          event.currentTarget.dataset.dragging = "true";
+          setActive(null);
+        }
+        const elapsed = Math.max(1, event.timeStamp - state.lastT);
+        state.velocity = state.velocity * .6 + (event.clientX - state.lastX) / elapsed * .4;
+        state.lastX = event.clientX; state.lastT = event.timeStamp;
+        event.currentTarget.scrollLeft = state.scroll - distance;
+      }}
+      onPointerUp={event => {
+        const state = drag.current, container = event.currentTarget;
+        drag.current = null;
+        container.dataset.dragging = "false";
+        if (!state?.moved) return;
+        justDragged.current = true;
+        window.setTimeout(() => { justDragged.current = false; }, 0);
+        if (prefersReducedMotion()) return;
+        // Let the rack coast to a stop after a flick.
+        let velocity = state.velocity * 16;
+        const coast = () => {
+          if (Math.abs(velocity) < .4) return;
+          container.scrollLeft -= velocity;
+          velocity *= .94;
+          glide.current = requestAnimationFrame(coast);
+        };
+        glide.current = requestAnimationFrame(coast);
+      }}
+      onPointerCancel={event => { drag.current = null; event.currentTarget.dataset.dragging = "false"; }}
+      onPointerLeave={() => { pointer.current = null; if (opening == null && !drag.current) setActive(null); }}>
       <div className="shoot-rail-track">
         <div className="clothes-bar" aria-hidden="true" />
-        {railSelection.map(({ product: item, variant: colour, front, back: reverse }, index) => {
-          const chosen = active === index;
-          const clip = hangerClips[colour.sku];
-          const productViews = [front, ...(reverse ? [reverse] : [])];
-          return <button key={colour.sku} ref={element => { buttons.current[index] = element; }}
-            className="shoot-rail-item" data-video={Boolean(clip)} aria-label={chosen ? `Open ${item.name}, ${colour.name}` : `${item.name}, ${colour.name}`} aria-pressed={chosen}
-            tabIndex={chosen ? 0 : -1}
-            // The picked hanger opens its product; any other hanger is picked first (touch has no hover).
-            // Going through the product link keeps its animated transition and saved colour.
-            onClick={() => { if (chosen) productLink.current?.click(); else select(index); }}
+        {hangers.map(hanger => {
+          const { product: item, variant: colour, key } = hanger;
+          const chosen = active === key;
+          return <button key={key} ref={element => { buttons.current[key] = element; }}
+            className="shoot-rail-item" data-video="true" aria-pressed={chosen}
+            aria-label={`${item.name}, ${colour.name}`}
+            tabIndex={(active ?? 0) === key ? 0 : -1}
+            onClick={() => {
+              if (justDragged.current || opening != null) return;
+              // Touch has no hover: the first tap turns a garment, the second opens it.
+              if (touch && !chosen) { setActive(key); return; }
+              open(key);
+            }}
             onPointerMove={event => {
               const last = pointer.current;
-              if (event.pointerType !== "mouse" || chosen || (last && last.x === event.clientX && last.y === event.clientY)) return;
-              select(index, false, false);
+              if (event.pointerType !== "mouse" || chosen || drag.current?.moved || opening != null || (last && last.x === event.clientX && last.y === event.clientY)) return;
+              setActive(key);
             }}
+            onFocus={event => { if (opening == null && !chosen && event.currentTarget.matches(":focus-visible")) choose(key); }}
             onKeyDown={event => {
               if (!["ArrowLeft", "ArrowRight", "Home", "End"].includes(event.key)) return;
               event.preventDefault();
-              select(event.key === "Home" ? 0 : event.key === "End" ? railSelection.length - 1 : index + (event.key === "ArrowRight" ? 1 : -1), true);
+              const count = hangers.length;
+              choose(event.key === "Home" ? 0 : event.key === "End" ? count - 1 : (key + (event.key === "ArrowRight" ? 1 : -1) + count) % count, true);
             }}
-            style={{ "--hanger-angle": `${chosen ? back ? 180 : 0 : 38}deg`, "--sway-delay": `${index * -.9}s`, "--rail-part": `${railPart(index - active)}%` } as CSSProperties}>
-            {clip ? <GarmentRotation clip={clip} view={chosen ? back ? "back" : "front" : "side"} moving={moving} /> : <span className="shoot-rail-sway"><span className="shoot-rail-turn">
-              <Hanger bottoms={item.category === "Sweatpants" || item.category === "Leggings"} />
-              {productViews.map((photo, side) => <span key={photo.src} className={`shoot-rail-face${side ? " shoot-rail-back" : ""}`}>
-                <img src={photo.src} alt="" loading="lazy" decoding="async" draggable={false} />
-              </span>)}
-            </span></span>}
+            style={{ "--rail-part": active == null ? 0 : railPart(key - active) } as CSSProperties}>
+            <GarmentRotation clip={hangerClips[colour.sku]} view={chosen ? "front" : "side"} moving />
           </button>;
         })}
       </div>
     </div>
-    <div className="rail-caption">
-      <button className="rail-text-control" aria-label="Previous hanger" onClick={() => select(active - 1)}>Previous</button>
-      <div className="rail-description">
-        <p aria-live="polite">{product.name}<span>{variant.name} · {product.category}{hasBack ? ` · ${back ? "Back" : "Front"}` : ""}</span></p>
-        <div className="rail-actions">
-          {hasBack && <button onClick={() => setBack(value => !value)} aria-pressed={back}>{back ? "Show front" : "Show back"}</button>}
-          <Link ref={productLink} data-rail-product href={`/product/${department}/${product.id}`} onClick={() => setPreferences(state => ({ ...state, [product.id]: variantIndex }))}>View product</Link>
-        </div>
-      </div>
-      <button className="rail-text-control" aria-label="Next hanger" onClick={() => select(active + 1)}>Next</button>
+    <div className="rail-caption" aria-live="polite">
+      {shown ? <p>{shown.product.name}<span>{shown.variant.name} · {touch ? "Tap again to explore" : "Click to explore"}</span></p>
+        : <p className="rail-hint">{touch ? "Swipe the rail · Tap to turn" : "Drag the rail · Hover to turn · Click to explore"}</p>}
+      {shown && <Link ref={productLink} data-rail-product className="rail-open" href={`/product/${shown.department}/${shown.product.id}`}
+        onClick={() => setPreferences(state => ({ ...state, [shown.product.id]: shown.variantIndex }))}>View product</Link>}
     </div>
-    <button className="rail-motion" aria-label={moving ? "Pause hanger movement" : "Resume hanger movement"} aria-pressed={!moving} onClick={() => setMoving(value => !value)}>{moving ? "Ⅱ" : "▷"}</button>
   </section>;
 }

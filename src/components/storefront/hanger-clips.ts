@@ -2,6 +2,7 @@ import type { RotationClip } from "./GarmentRotation";
 
 // Keep complete asset paths literal so the Shopify build can map them to its CDN.
 // Only inspected angles are exposed; new clips exclude unverified backs.
+// On the rail, "side" is the resting pose: turned almost edge-on, as on a real rack.
 export const hangerClips: Record<string, RotationClip> = {
   "W05-HEATHER-GRAY": {
     "src": "/storefront/hanger-rotations/rail/w05-heather-gray.mp4",
@@ -13,7 +14,7 @@ export const hangerClips: Record<string, RotationClip> = {
     "times": {
       "front": 0,
       "back": 0,
-      "side": 1
+      "side": 1.55
     },
     "backAvailable": false,
     "scale": 1
@@ -28,7 +29,7 @@ export const hangerClips: Record<string, RotationClip> = {
     "times": {
       "front": 0,
       "back": 0,
-      "side": 1.2
+      "side": 2.04
     },
     "backAvailable": false,
     "scale": 0.82
@@ -43,7 +44,7 @@ export const hangerClips: Record<string, RotationClip> = {
     "times": {
       "front": 0,
       "back": 0,
-      "side": 1.5
+      "side": 2.42
     },
     "backAvailable": false,
     "scale": 1
@@ -58,7 +59,7 @@ export const hangerClips: Record<string, RotationClip> = {
     "times": {
       "front": 0,
       "back": 0,
-      "side": 1.6
+      "side": 2.54
     },
     "backAvailable": false,
     "scale": 1
@@ -73,7 +74,7 @@ export const hangerClips: Record<string, RotationClip> = {
     "times": {
       "front": 0,
       "back": 0,
-      "side": 1.8
+      "side": 2.9
     },
     "backAvailable": false,
     "scale": 1
@@ -88,7 +89,7 @@ export const hangerClips: Record<string, RotationClip> = {
     "times": {
       "front": 0,
       "back": 0,
-      "side": 1.5
+      "side": 2.42
     },
     "backAvailable": false,
     "scale": 1
@@ -103,7 +104,7 @@ export const hangerClips: Record<string, RotationClip> = {
     "times": {
       "front": 0,
       "back": 4,
-      "side": 0.9
+      "side": 2.2
     }
   },
   "M01-LIGHT-GRAY": {
@@ -142,7 +143,7 @@ export const hangerClips: Record<string, RotationClip> = {
     "times": {
       "front": 0,
       "back": 4,
-      "side": 0.9
+      "side": 2.22
     }
   }
 };

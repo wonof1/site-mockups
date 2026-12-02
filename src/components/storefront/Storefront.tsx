@@ -27,6 +27,16 @@ function Photo({ src, alt, eager = false, className }: { src: string; alt: strin
   return <img src={src} alt={alt} className={className} loading={eager ? "eager" : "lazy"} decoding="async" />;
 }
 
+// Model photos fill the card edge to edge; square garment renders stay inset on the card colour.
+function markPhoto(img: HTMLImageElement | null) {
+  if (!img?.naturalWidth) return;
+  if (img.naturalWidth / img.naturalHeight < 0.9) img.dataset.photo = "";
+  else delete img.dataset.photo;
+}
+function CardPhoto({ src, alt, className }: { src: string; alt: string; className?: string }) {
+  return <img key={src} ref={markPhoto} onLoad={e => markPhoto(e.currentTarget)} src={src} alt={alt} className={className} loading="lazy" decoding="async" />;
+}
+
 function Breadcrumb({ children }: { children: ReactNode }) {
   return <nav className="breadcrumb" aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span>{children}</nav>;
 }
@@ -123,8 +133,8 @@ export default function Storefront({ buyOptions = [] }: { buyOptions?: BuyOption
     const back = backImage(colour);
     return <article key={base.id} className="product-card">
       <Link className={`picture${back ? " has-back" : ""}`} href={url(p, dept)}>
-        <Photo src={colour.image} alt={altText(p, colour, back ? "front" : undefined)} />
-        {back && <Photo className="card-back" src={back} alt="" />}
+        <CardPhoto src={colour.image} alt={altText(p, colour, back ? "front" : undefined)} />
+        {back && <CardPhoto className="card-back" src={back} alt="" />}
       </Link>
       <h2><Link href={url(p, dept)}>{p.name}</Link></h2>
       <p className="card-category">{p.categoryLabel}</p>
@@ -143,14 +153,14 @@ export default function Storefront({ buyOptions = [] }: { buyOptions?: BuyOption
       <HangerRail />
       <ClothingRail title="Shop Collection 001" count={styleCount - 1} summary={<>{styleCount} styles · {colourCount} colourways</>}>{catalogue.filter(p => p.styleId !== "w04").map(p => card(p, p.audience.toLowerCase()))}</ClothingRail>
       <section className="category-stories" aria-label="Shop by category">
-        {/* Each story uses the same selected product imagery as its catalogue listing. */}
-        {([["men-s-athletic-shorts-won-of-one", "Khaki"], ["women-s-cross-back-tank-won-of-one", "Black"]] as const).map(([id, colourName]) => {
+        {/* Garment-only shots so both tiles sit on the same background. */}
+        {([["men-s-athletic-t-shirt", "Black", "/storefront/shoot/m01-black-product-front.webp"], ["women-s-lycra-high-waisted-leggings", "Black", undefined]] as const).map(([id, colourName, image]) => {
           const p = catalogue.find(item => item.id === id);
           if (!p) return null;
           const href = categoryUrl(p.audience.toLowerCase(), p.category);
           const colour = p.variants.find(v => v.name === colourName) ?? p.variants[0];
           return <article className="category-story" key={p.id}>
-            <Link className="story-image" href={href} tabIndex={-1} aria-hidden="true"><Photo src={colour.image} alt="" /></Link>
+            <Link className="story-image" href={href} tabIndex={-1} aria-hidden="true"><Photo src={image ?? colour.image} alt="" /></Link>
             <div className="story-caption"><h2>{p.category}</h2><Link href={href}>Shop {p.audience.toLowerCase()}’s {p.category.toLowerCase()}</Link></div>
           </article>;
         })}
@@ -232,7 +242,7 @@ export default function Storefront({ buyOptions = [] }: { buyOptions?: BuyOption
     <a className="skip" href="#main">Skip to content</a>{page !== "home" && <div className="strip" />}
     <div ref={navigation} onClickCapture={transitionToProduct} className={`site-navigation${page === "home" ? " home-navigation" : ""}${scrolled ? " is-scrolled" : ""}`} onPointerLeave={() => { if (window.innerWidth > 650) setOpen(null); }}>
       <HolidayBanner />
-      <header className="header"><svg width="0" height="0" aria-hidden="true" style={{ position: "absolute" }}><defs><filter id="header-white-mark" colorInterpolationFilters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  -0.2126 -0.7152 -0.0722 0 1" /><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><button className="menu-button" aria-expanded={open === "all"} aria-haspopup="dialog" onClick={e => { trigger.current = e.currentTarget; setOpen(open ? null : "all"); }}>Menu</button><nav className="main-nav" aria-label="Shop">{departments.filter(d => d !== "unisex").map(d => <Link key={d} href={`/${d}`} aria-expanded={open === d} aria-controls="menu" onPointerEnter={e => { if (e.pointerType === "mouse") { trigger.current = e.currentTarget; setOpen(d); } }} onFocus={e => { if (!suppressFocus.current && window.innerWidth > 650) { trigger.current = e.currentTarget; setOpen(d); } }} onKeyDown={e => { if (e.key === "ArrowDown") { e.preventDefault(); trigger.current = e.currentTarget; setOpen(d); requestAnimationFrame(() => menu.current?.querySelector("a")?.focus()); } }} onClick={() => setOpen(null)}>{title(d)}</Link>)}</nav><Link className="brand" href="/#top" aria-label="WON OF ONE home" onPointerEnter={() => setOpen(null)} onClick={e => {
+      <header className="header"><svg width="0" height="0" aria-hidden="true" style={{ position: "absolute" }}><defs><filter id="header-white-mark" colorInterpolationFilters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  -0.2126 -0.7152 -0.0722 0 1" /><feComposite in2="SourceGraphic" operator="in" /></filter></defs></svg><button className="menu-button" aria-expanded={open === "all"} aria-haspopup="dialog" onClick={e => { trigger.current = e.currentTarget; setOpen(open ? null : "all"); }}>Menu</button><nav className="main-nav" aria-label="Shop">{departments.map(d => <Link key={d} href={`/${d}`} aria-expanded={open === d} aria-controls="menu" onPointerEnter={e => { if (e.pointerType === "mouse") { trigger.current = e.currentTarget; setOpen(d); } }} onFocus={e => { if (!suppressFocus.current && window.innerWidth > 650) { trigger.current = e.currentTarget; setOpen(d); } }} onKeyDown={e => { if (e.key === "ArrowDown") { e.preventDefault(); trigger.current = e.currentTarget; setOpen(d); requestAnimationFrame(() => menu.current?.querySelector("a")?.focus()); } }} onClick={() => setOpen(null)}>{title(d)}</Link>)}</nav><Link className="brand" href="/#top" aria-label="WON OF ONE home" onPointerEnter={() => setOpen(null)} onClick={e => {
         if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
         setOpen(null);
         if (page === "home") {
@@ -242,7 +252,7 @@ export default function Storefront({ buyOptions = [] }: { buyOptions?: BuyOption
           e.preventDefault();
           transitionHome(() => router.push("/#top", { scroll: false }));
         }
-      }}><Photo src={assets.logo} alt="WON OF ONE" eager /></Link><nav className="edition-nav" onPointerEnter={() => setOpen(null)}><Link href="/unisex">Unisex</Link><CartLink /></nav></header>
+      }}><Photo src={assets.logo} alt="WON OF ONE" eager /></Link><nav className="edition-nav" onPointerEnter={() => setOpen(null)}><CartLink /></nav></header>
       <div ref={menu} id="menu" className="menu" hidden={!open || open === "all"} onClick={() => setOpen(null)}>{(open === "all" ? departments : open ? [open] : []).map(d => <nav key={d} aria-label={`${title(d)} categories`}>{open === "all" && <strong><Link href={`/${d}`}>{title(d)}</Link></strong>}<Link href={`/${d}`}>Shop all {d}</Link>{departmentCategories(d).map(c => <Link key={c} href={categoryUrl(d, c)}>{c}</Link>)}</nav>)}</div>
       <MobileMenu open={open === "all"} close={closeMenu} groups={departments.map(d => ({ label: title(d), href: `/${d}`, links: departmentCategories(d).map(c => ({ label: c, href: categoryUrl(d, c) })) }))} />
     </div>

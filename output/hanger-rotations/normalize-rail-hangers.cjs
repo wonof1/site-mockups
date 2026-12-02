@@ -5,14 +5,14 @@ const sharp = require('sharp');
 // The natural metal hooks are retained. Only their empty vertical span is
 // shortened; wooden hangers, garment pixels and motion below the cut stay intact.
 const clips = [
-  ['m01-white', 45, 105, .9, 4],
-  ['w05-heather-gray', 13, 55, 1, null],
-  ['w03-pink', 13, 110, 1.2, null],
-  ['m05-beige', 13, 52, 1.5, null],
-  ['m01-navy-blue', 47, 103, .9, 4],
-  ['w06-brown', 13, 74, 1.6, null],
-  ['w07-black', 13, 64, 1.8, null],
-  ['u01-charcoal', 13, 68, 1.5, null],
+  ['m01-white', 45, 105, 2.2, 4],
+  ['w05-heather-gray', 13, 55, 1.55, null],
+  ['w03-pink', 13, 110, 2.04, null],
+  ['m05-beige', 13, 52, 2.42, null],
+  ['m01-navy-blue', 47, 103, 2.22, 4],
+  ['w06-brown', 13, 74, 2.54, null],
+  ['w07-black', 13, 64, 2.9, null],
+  ['u01-charcoal', 13, 68, 2.42, null],
 ];
 
 (async () => {

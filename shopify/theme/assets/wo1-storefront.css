@@ -631,12 +631,13 @@ html.reduced .shoot-rail-sway{animation:none}html.reduced .shoot-rail-turn{trans
 @media(max-width:480px){.holiday-banner-left{display:none}}
 
 /* Email signup popup: photo + form card on desktop, bottom sheet on phones. */
-.signup-popup{border:0;padding:0;width:min(760px,calc(100vw - 32px));max-width:none;border-radius:16px;overflow:hidden;background:#fff;color:var(--ink);box-shadow:0 30px 80px rgb(0 0 0/.25)}
-.signup-popup[open]{display:grid;grid-template-columns:1fr 1.1fr;animation:signup-in .45s var(--ease)}
+.signup-popup{border:0;padding:0;width:min(860px,calc(100vw - 32px));max-height:calc(100dvh - 48px);max-width:none;border-radius:16px;overflow:hidden;background:#fff;color:var(--ink);box-shadow:0 30px 80px rgb(0 0 0/.25)}
+.signup-popup[open]{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;animation:signup-in .45s var(--ease)}
 .signup-popup::backdrop{background:rgb(20 22 24/.45)}
-.signup-photo{background:#f4f4f2;min-height:420px}
-.signup-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}
-.signup-body{position:relative;display:flex;align-items:center;padding:44px 40px 36px}
+.signup-photo{position:relative;overflow:hidden;background:#f4f4f2;min-height:400px}
+/* Absolutely placed so the tall photo never sets the card height; the form column does. */
+.signup-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 16%}
+.signup-body{position:relative;display:flex;align-items:center;padding:48px 44px 40px}
 .signup-body form,.signup-done{width:100%}
 .signup-close{position:absolute;top:12px;right:12px;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#f3f3f1}
 .signup-close:hover{background:#e9e9e6}

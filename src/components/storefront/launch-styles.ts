@@ -135,8 +135,15 @@ export const launchStyles = [
     "type": "Tops",
     "priceMinor": 4400,
     "colours": [
-      { name: "Pink", hex: "#f5dfe2", sku: "W04-PINK", shopifyId: "68313353453890",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/w04-pink-placeholder.jpg?v=1795466060" }
+      { name: "Pink", hex: "#fbe7e9", sku: "W04-PINK", shopifyId: "68625348493634",
+        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/Pink_front.png?v=1796260087",
+        backImage: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/Pink_back.png?v=1796260087" },
+      { name: "Black", hex: "#181818", sku: "W04-BLACK", shopifyId: "68688445866306",
+        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/Black__front.png?v=1796260087",
+        backImage: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/Black_back.png?v=1796260087" },
+      { name: "Gray", hex: "#b6b5b0", sku: "W04-GRAY", shopifyId: "68688446030146",
+        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/Gray_front.png?v=1796260087",
+        backImage: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/Gray_back.png?v=1796260087" }
     ]
   },
   {

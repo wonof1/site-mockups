@@ -53,8 +53,8 @@ export const sizeGuides: Record<string, SizeGuide> = {
     Length: [65, 67, 69, 71, 73], Shoulder: [56.5, 58.5, 60.5, 62.5, 64.5], Chest: [61, 63, 65, 67, 69], "Sleeve length": [22.5, 23, 23.5, 24, 24.5],
   } },
 };
-// Same blank, different branding treatments in the brief.
-sizeGuides.w04 = sizeGuides.w03;
+// The Logo tank (w04) moved to XS–XL on Tapstitch; its old 4–12 chart no
+// longer matches, so it has no guide until we have the new measurements.
 
 export type Fit = "closer" | "same" | "roomier";
 export type Measurements = Partial<Record<Measurement, number>>;

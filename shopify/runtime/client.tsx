@@ -5,6 +5,7 @@ import { StorePreferences } from '../../src/components/storefront/StorePreferenc
 import { catalogue } from '../../src/components/storefront/catalog';
 import { RouterProvider, shopifyUrl, virtualPath } from './router';
 import type { BuyOption } from '../../src/components/storefront/shopify';
+import { setListedProducts } from '../../src/components/storefront/listing';
 
 const root = document.getElementById('wo1-storefront');
 function App() {
@@ -41,4 +42,8 @@ function App() {
   },[path]);
   return <RouterProvider path={path} router={router}><StorePreferences><Storefront buyOptions={purchase.path===path?purchase.options:[]} /></StorePreferences></RouterProvider>;
 }
+// The theme lists the handles Shopify shows on the online store. An empty list
+// means the theme couldn't read it, so every product stays visible.
+const listed=root?.dataset.listed?.split(',').filter(Boolean);
+if(listed?.length)setListedProducts(listed);
 if(root)hydrateRoot(root,<App/>);

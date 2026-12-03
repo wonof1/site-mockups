@@ -1,15 +1,16 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import { railSelection } from "./rail-selection";
 import { useStorePreferences } from "./StorePreferences";
 import { prefersReducedMotion, scrollBehavior } from "./motion";
 import { GarmentRotation } from "./GarmentRotation";
 import { hangerClips } from "./hanger-clips";
+import { useListed } from "./listing";
 
 // Each garment hangs once. When the rack is wider than the screen it can be dragged or swiped along.
-const hangers = railSelection.filter(item => hangerClips[item.variant.sku]).map((item, key) => ({ ...item, key }));
+const railHangers = railSelection.filter(item => hangerClips[item.variant.sku]);
 
 // Garments either side of the turned one slide along the bar to make room for its full width,
 // bunching up slightly with distance like clothes pushed apart on a real rack.
@@ -20,6 +21,8 @@ function railPart(offset: number) {
 
 export function HangerRail() {
   const [, setPreferences] = useStorePreferences();
+  const listed = useListed();
+  const hangers = useMemo(() => railHangers.filter(item => listed(item.product)).map((item, key) => ({ ...item, key })), [listed]);
   const [active, setActive] = useState<number | null>(null);
   const [opening, setOpening] = useState<number | null>(null);
   const [touch, setTouch] = useState(false);
@@ -122,7 +125,7 @@ export function HangerRail() {
         {hangers.map(hanger => {
           const { product: item, variant: colour, key } = hanger;
           const chosen = active === key;
-          return <button key={key} ref={element => { buttons.current[key] = element; }}
+          return <button key={item.id + colour.sku} data-product={item.id} ref={element => { buttons.current[key] = element; }}
             className="shoot-rail-item" data-video="true" aria-pressed={chosen}
             aria-label={`${item.name}, ${colour.name}`}
             tabIndex={(active ?? 0) === key ? 0 : -1}

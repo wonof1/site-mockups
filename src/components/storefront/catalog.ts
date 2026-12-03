@@ -62,12 +62,14 @@ export function validProductDepartment(product: Product, department: string) {
     (product.audience === "Unisex" || product.audience.toLowerCase() === department);
 }
 
-export function departmentProducts(department: Department) {
-  return catalogue.filter(p => validProductDepartment(p, department));
+const everyProduct = () => true;
+
+export function departmentProducts(department: Department, shown: (p: Product) => boolean = everyProduct) {
+  return catalogue.filter(p => validProductDepartment(p, department) && shown(p));
 }
 
-export function departmentCategories(department: Department) {
-  return [...new Set(departmentProducts(department).map(p => p.category))];
+export function departmentCategories(department: Department, shown: (p: Product) => boolean = everyProduct) {
+  return [...new Set(departmentProducts(department, shown).map(p => p.category))];
 }
 
 export const formatPrice = (minor: number) => new Intl.NumberFormat("en-CA", {

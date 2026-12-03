@@ -81,7 +81,13 @@ await writeFile(path.join(out,'sections/wo1-storefront.liquid'),`{% liquid
 ${pages.map(p=>`    when '${p.handle}'\n      assign route = '${p.route}'`).join('\n')}
   endcase
 %}
-<div id="wo1-storefront" data-path="{{ route | escape }}">
+{%- comment -%}Shopify's all-products collection leaves out unlisted, draft and archived products, so the storefront shows only what Shopify lists.{%- endcomment -%}
+{%- capture wo1_listed -%}{%- paginate collections.all.products by 250 -%}{%- for listed_product in collections.all.products -%}{{ listed_product.handle }},{%- endfor -%}{%- endpaginate -%}{%- endcapture -%}
+{%- assign wo1_listed_handles = wo1_listed | split: ',' -%}
+{%- if wo1_listed_handles.size > 0 -%}<style>
+{%- assign wo1_catalogue = ${JSON.stringify(catalogue.map(p=>p.id).join(','))} | split: ',' -%}{%- for handle in wo1_catalogue -%}{%- unless wo1_listed_handles contains handle -%}[data-product="{{ handle }}"]{display:none!important}{%- endunless -%}{%- endfor -%}
+</style>{%- endif -%}
+<div id="wo1-storefront" data-path="{{ route | escape }}" data-listed="{{ wo1_listed | escape }}">
 {%- case entry -%}
 ${pages.map(p=>`{%- when '${p.handle}' -%}{% render 'wo1-${p.handle}' %}`).join('\n')}
 {%- else -%}{% render 'wo1-home' %}

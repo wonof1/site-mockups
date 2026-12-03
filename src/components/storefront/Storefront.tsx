@@ -19,6 +19,7 @@ import { HeroIntro } from "./HeroIntro";
 import assets from "./assets.json";
 import { useStorePreferences } from "./StorePreferences";
 import { scrollBehavior } from "./motion";
+import { useListed } from "./listing";
 
 const title = (s: string) => ({ men: "Men", women: "Women", unisex: "Unisex" }[s] || s);
 const url = (p: Product, dept: string) => `/product/${dept}/${p.id}`;
@@ -46,8 +47,8 @@ function altText(p: Product, v: Variant, view?: string) {
 }
 // Each route remounts Storefront, so the previous path must outlive the component.
 let lastPath: string | null = null;
-const styleCount = catalogue.length;
-const colourCount = catalogue.reduce((sum, p) => sum + p.variants.length, 0);
+const wordmarkTank = catalogue.find(p => p.styleId === "w03")!;
+const logoTank = catalogue.find(p => p.styleId === "w04")!;
 
 export default function Storefront({ buyOptions = [] }: { buyOptions?: BuyOption[] }) {
   const pathname = usePathname();
@@ -61,6 +62,10 @@ export default function Storefront({ buyOptions = [] }: { buyOptions?: BuyOption
   const [open, setOpen] = useState<Department | "all" | null>(null);
   const closeMenu = useCallback(() => setOpen(null), []);
   const [scrolled, setScrolled] = useState(false);
+  const shown = useListed();
+  // The two cross-back tanks share one card with a logo toggle, but only while Shopify lists both.
+  const tankPair = shown(wordmarkTank) && shown(logoTank);
+  const cardStyles = (p: Product) => shown(p) && !(tankPair && p.styleId === "w04");
 
   useEffect(() => {
     const update = () => setScrolled(window.scrollY > 24);
@@ -127,11 +132,11 @@ export default function Storefront({ buyOptions = [] }: { buyOptions?: BuyOption
     return <div className="swatches" role="group" aria-label={`${p.name} colours`}>{p.variants.map((v, i) => <button key={v.name} className="swatch" aria-label={v.name} title={v.name} aria-pressed={selectedIndex(p) === i} style={{ "--colour": v.hex } as CSSProperties} onClick={() => choose(p, i)}><i /></button>)}</div>;
   }
   function card(base: Product, dept: string) {
-    const tank = base.styleId === "w03";
+    const tank = tankPair && base.styleId === "w03";
     const p = tank ? catalogue.find(item => item.styleId === logoStyle)! : base;
     const colour = variant(p);
     const back = backImage(colour);
-    return <article key={base.id} className="product-card">
+    return <article key={base.id} className="product-card" data-product={base.id}>
       <Link className={`picture${back ? " has-back" : ""}`} href={url(p, dept)}>
         <CardPhoto src={colour.image} alt={altText(p, colour, back ? "front" : undefined)} />
         {back && <CardPhoto className="card-back" src={back} alt="" />}
@@ -148,18 +153,20 @@ export default function Storefront({ buyOptions = [] }: { buyOptions?: BuyOption
     </article>;
   }
   function Home() {
+    const listed = catalogue.filter(shown);
+    const cards = catalogue.filter(cardStyles);
     return <>
       <section id="top" className="hero"><HeroIntro /><div className="hero-caption"><div className="hero-title"><p className="hero-eyebrow">Collection 001 · Padel apparel</p><h1>WON OF ONE</h1></div><nav className="hero-links" aria-label="Shop apparel"><Link href="/men">Shop men</Link><Link href="/women">Shop women</Link></nav></div></section>
       <HangerRail />
-      <ClothingRail title="Shop Collection 001" count={styleCount - 1} summary={<>{styleCount} styles · {colourCount} colourways</>}>{catalogue.filter(p => p.styleId !== "w04").map(p => card(p, p.audience.toLowerCase()))}</ClothingRail>
+      <ClothingRail title="Shop Collection 001" count={cards.length} summary={<>{listed.length} styles · {listed.reduce((sum, p) => sum + p.variants.length, 0)} colourways</>}>{cards.map(p => card(p, p.audience.toLowerCase()))}</ClothingRail>
       <section className="category-stories" aria-label="Shop by category">
         {/* Garment-only shots so both tiles sit on the same background. */}
         {([["men-s-athletic-t-shirt", "Black", "/storefront/shoot/m01-black-product-front.webp"], ["women-s-lycra-high-waisted-leggings", "Black", undefined]] as const).map(([id, colourName, image]) => {
           const p = catalogue.find(item => item.id === id);
-          if (!p) return null;
+          if (!p || !shown(p)) return null;
           const href = categoryUrl(p.audience.toLowerCase(), p.category);
           const colour = p.variants.find(v => v.name === colourName) ?? p.variants[0];
-          return <article className="category-story" key={p.id}>
+          return <article className="category-story" key={p.id} data-product={p.id}>
             <Link className="story-image" href={href} tabIndex={-1} aria-hidden="true"><Photo src={image ?? colour.image} alt="" /></Link>
             <div className="story-caption"><h2>{p.category}</h2><Link href={href}>Shop {p.audience.toLowerCase()}’s {p.category.toLowerCase()}</Link></div>
           </article>;
@@ -168,8 +175,8 @@ export default function Storefront({ buyOptions = [] }: { buyOptions?: BuyOption
     </>;
   }
   function Collection({ dept, category }: { dept: Department; category?: string }) {
-    const categories = departmentCategories(dept);
-    const items = departmentProducts(dept).filter(p => !category || p.category === category);
+    const categories = departmentCategories(dept, shown);
+    const items = departmentProducts(dept, shown).filter(p => !category || p.category === category);
     const ownStyles = items.filter(p => p.audience !== "Unisex");
     const boxyStyles = items.filter(p => p.audience === "Unisex");
     return <section className="collection">
@@ -177,7 +184,7 @@ export default function Storefront({ buyOptions = [] }: { buyOptions?: BuyOption
       <div className="collection-heading"><h1>{category || title(dept)}</h1><p>{ownStyles.length && boxyStyles.length ? `${ownStyles.length} styles · ${boxyStyles.length} unisex` : `${items.length} ${items.length === 1 ? "style" : "styles"}`}</p></div>
       <nav className="categories" aria-label={`${title(dept)} categories`}><Link href={`/${dept}`} aria-current={!category ? "page" : undefined}>All {dept}</Link>{categories.map(c => <Link key={c} href={categoryUrl(dept, c)} aria-current={c === category ? "page" : undefined}>{c}</Link>)}</nav>
       <label className="mobile-filter"><select aria-label={`${title(dept)} category`} value={categoryUrl(dept, category)} onChange={e => { router.push(e.target.value, { scroll: false }); }}><option value={`/${dept}`}>All {dept}</option>{categories.map(c => <option key={c} value={categoryUrl(dept, c)}>{c}</option>)}</select></label>
-      {ownStyles.length > 0 && <div className="products">{ownStyles.filter(p => p.styleId !== "w04").map(p => card(p, dept))}</div>}
+      {ownStyles.length > 0 && <div className="products">{ownStyles.filter(cardStyles).map(p => card(p, dept))}</div>}
       {boxyStyles.length > 0 && <section className={`boxy-collection${ownStyles.length ? " has-preceding-styles" : ""}`} aria-labelledby="boxy-collection-title">
         <div className="boxy-collection-heading"><div><p className="hero-eyebrow">Unisex</p><h2 id="boxy-collection-title">Boxy tees</h2></div><p>Two styles. Made for everyone.</p></div>
         <div className="products boxy-products">{boxyStyles.map(p => card(p, dept))}</div>
@@ -189,8 +196,8 @@ export default function Storefront({ buyOptions = [] }: { buyOptions?: BuyOption
     const category = categoryUrl(dept, p.category);
     const colour = variant(p);
     const views = colour.photos;
-    const related = (isDepartment(dept) ? departmentProducts(dept) : catalogue)
-      .filter(item => item.styleId !== p.styleId && item.styleId !== "w04" && !(p.styleId === "w04" && item.styleId === "w03"))
+    const related = (isDepartment(dept) ? departmentProducts(dept, shown) : catalogue)
+      .filter(item => cardStyles(item) && item.styleId !== p.styleId && !(p.styleId === "w04" && item.styleId === "w03"))
       .slice(0, 4);
     return <section className="product-page">
       <Breadcrumb><Link href={back}>{title(dept)}</Link><span aria-hidden="true">/</span><Link href={category}>{p.category}</Link></Breadcrumb>
@@ -253,8 +260,8 @@ export default function Storefront({ buyOptions = [] }: { buyOptions?: BuyOption
           transitionHome(() => router.push("/#top", { scroll: false }));
         }
       }}><Photo src={assets.logo} alt="WON OF ONE" eager /></Link><nav className="edition-nav" onPointerEnter={() => setOpen(null)}><CartLink /></nav></header>
-      <div ref={menu} id="menu" className="menu" hidden={!open || open === "all"} onClick={() => setOpen(null)}>{(open === "all" ? departments : open ? [open] : []).map(d => <nav key={d} aria-label={`${title(d)} categories`}>{open === "all" && <strong><Link href={`/${d}`}>{title(d)}</Link></strong>}<Link href={`/${d}`}>Shop all {d}</Link>{departmentCategories(d).map(c => <Link key={c} href={categoryUrl(d, c)}>{c}</Link>)}</nav>)}</div>
-      <MobileMenu open={open === "all"} close={closeMenu} groups={departments.map(d => ({ label: title(d), href: `/${d}`, links: departmentCategories(d).map(c => ({ label: c, href: categoryUrl(d, c) })) }))} />
+      <div ref={menu} id="menu" className="menu" hidden={!open || open === "all"} onClick={() => setOpen(null)}>{(open === "all" ? departments : open ? [open] : []).map(d => <nav key={d} aria-label={`${title(d)} categories`}>{open === "all" && <strong><Link href={`/${d}`}>{title(d)}</Link></strong>}<Link href={`/${d}`}>Shop all {d}</Link>{departmentCategories(d, shown).map(c => <Link key={c} href={categoryUrl(d, c)}>{c}</Link>)}</nav>)}</div>
+      <MobileMenu open={open === "all"} close={closeMenu} groups={departments.map(d => ({ label: title(d), href: `/${d}`, links: departmentCategories(d, shown).map(c => ({ label: c, href: categoryUrl(d, c) })) }))} />
     </div>
     <main id="main" ref={main} tabIndex={-1} onClickCapture={transitionToProduct}>{content}</main>
     <SignupPopup />

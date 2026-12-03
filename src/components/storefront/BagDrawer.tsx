@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState, type FormEvent, type ReactNod
 import Link from "next/link";
 import { X } from "lucide-react";
 import { catalogue, formatPrice, type Product } from "./catalog";
+import { useListed } from "./listing";
 
 type Line = {
   key: string; handle: string; product_title: string; variant_title: string | null; image: string | null; url: string;
@@ -40,7 +41,7 @@ const flatImage = (product: Product) => {
   return colour.photos.find(photo => photo.label.startsWith("Product"))?.src ?? colour.image;
 };
 
-function suggestions(cart: Cart | null) {
+function suggestions(cart: Cart | null, shown: (product: Product) => boolean) {
   const anchor = cart?.items.map(item => productFor(item.handle)).find(Boolean);
   if (!cart || !anchor) return [];
   const owned = new Set(cart.items.map(item => item.handle));
@@ -48,7 +49,7 @@ function suggestions(cart: Cart | null) {
   const order = pairs[anchor.kind] ?? [];
   const rank = (product: Product) => { const index = order.indexOf(product.kind); return index < 0 ? 99 : index; };
   return catalogue
-    .filter(product => !owned.has(product.id) && !ownedCategories.has(product.kind) && rank(product) < 99)
+    .filter(product => shown(product) && !owned.has(product.id) && !ownedCategories.has(product.kind) && rank(product) < 99)
     .filter(product => product.audience === anchor.audience || product.audience === "Unisex" || anchor.audience === "Unisex")
     .sort((a, b) => rank(a) - rank(b))
     .filter((product, index, list) => list.findIndex(other => other.kind === product.kind) === index)
@@ -75,6 +76,7 @@ export function BagDrawer() {
   const dialog = useRef<HTMLDialogElement>(null);
   const [open, setOpen] = useState(false);
   const [cart, setCart] = useState<Cart | null>(null);
+  const shown = useListed();
   const [busy, setBusy] = useState<string | null>(null);
   const [error, setError] = useState("");
   const [code, setCode] = useState("");
@@ -154,7 +156,7 @@ export function BagDrawer() {
 
   if (!open) return null;
   const items = cart?.items ?? [];
-  const extras = suggestions(cart);
+  const extras = suggestions(cart, shown);
   const count = cart?.item_count ?? 0;
   const remaining = cart ? FREE_SHIPPING_CAD - cart.total_price : 0;
   const showShipping = cart?.currency === "CAD" && items.length > 0;

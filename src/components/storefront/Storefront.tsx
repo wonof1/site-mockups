@@ -20,6 +20,7 @@ import assets from "./assets.json";
 import { useStorePreferences } from "./StorePreferences";
 import { scrollBehavior } from "./motion";
 import { useListed } from "./listing";
+import { useShopifyGalleries, withShopifyPhotos } from "./gallery";
 
 const title = (s: string) => ({ men: "Men", women: "Women", unisex: "Unisex" }[s] || s);
 const url = (p: Product, dept: string) => `/product/${dept}/${p.id}`;
@@ -63,6 +64,7 @@ export default function Storefront({ buyOptions = [] }: { buyOptions?: BuyOption
   const closeMenu = useCallback(() => setOpen(null), []);
   const [scrolled, setScrolled] = useState(false);
   const shown = useListed();
+  const galleries = useShopifyGalleries();
   // The two cross-back tanks share one card with a logo toggle, but only while Shopify lists both.
   const tankPair = shown(wordmarkTank) && shown(logoTank);
   const cardStyles = (p: Product) => shown(p) && !(tankPair && p.styleId === "w04");
@@ -81,7 +83,7 @@ export default function Storefront({ buyOptions = [] }: { buyOptions?: BuyOption
   // Trying a colour on the detail page must not overwrite the originating card.
   const selectedIndex = (p: Product) => page === "product" && p.id === parts[2] && productColour?.path === pathname
     ? productColour.index : selected[p.id] ?? 0;
-  const variant = (p: Product) => p.variants[selectedIndex(p)];
+  const variant = (p: Product) => withShopifyPhotos(galleries, p, p.variants[selectedIndex(p)]);
   const choose = (p: Product, index: number) => {
     if (page === "product") setProductColour({ path: pathname, index });
     else setSelected(s => ({ ...s, [p.id]: index }));

@@ -6,6 +6,7 @@ import { catalogue } from '../../src/components/storefront/catalog';
 import { RouterProvider, shopifyUrl, virtualPath } from './router';
 import type { BuyOption } from '../../src/components/storefront/shopify';
 import { setListedProducts } from '../../src/components/storefront/listing';
+import { setShopifyGalleries } from '../../src/components/storefront/gallery';
 
 const root = document.getElementById('wo1-storefront');
 function App() {
@@ -46,4 +47,10 @@ function App() {
 // means the theme couldn't read it, so every product stays visible.
 const listed=root?.dataset.listed?.split(',').filter(Boolean);
 if(listed?.length)setListedProducts(listed);
+// Products tagged wo1-gallery bring their own photos from Shopify.
+try{
+  const galleries=JSON.parse(document.getElementById('wo1-gallery')?.textContent||'{}');
+  delete galleries[''];
+  if(Object.keys(galleries).length)setShopifyGalleries(galleries);
+}catch{}
 if(root)hydrateRoot(root,<App/>);

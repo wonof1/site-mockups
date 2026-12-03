@@ -82,7 +82,14 @@ ${pages.map(p=>`    when '${p.handle}'\n      assign route = '${p.route}'`).join
   endcase
 %}
 {%- comment -%}Shopify's all-products collection leaves out unlisted, draft and archived products, so the storefront shows only what Shopify lists.{%- endcomment -%}
-{%- capture wo1_listed -%}{%- paginate collections.all.products by 250 -%}{%- for listed_product in collections.all.products -%}{{ listed_product.handle }},{%- endfor -%}{%- endpaginate -%}{%- endcapture -%}
+{%- comment -%}Products tagged wo1-gallery also pass their photos, so each colour shows every image whose file name or alt text names it.{%- endcomment -%}
+{%- assign wo1_listed = '' -%}{%- assign wo1_gallery = '' -%}
+{%- paginate collections.all.products by 250 -%}{%- for listed_product in collections.all.products -%}
+{%- assign wo1_listed = wo1_listed | append: listed_product.handle | append: ',' -%}
+{%- if listed_product.tags contains 'wo1-gallery' -%}{%- capture wo1_entry -%}{{ listed_product.handle | json }}:[{%- for image in listed_product.images -%}{"src":{{ image | image_url: width: 1600 | json }},"alt":{{ image.alt | json }},"width":{{ image.width | default: 0 }},"height":{{ image.height | default: 0 }}}{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%}],{%- endcapture -%}{%- assign wo1_gallery = wo1_gallery | append: wo1_entry -%}{%- endif -%}
+{%- endfor -%}{%- endpaginate -%}
+{%- if product != blank and product.tags contains 'wo1-gallery' -%}{%- capture wo1_entry -%}{{ product.handle | json }}:[{%- for image in product.images -%}{"src":{{ image | image_url: width: 1600 | json }},"alt":{{ image.alt | json }},"width":{{ image.width | default: 0 }},"height":{{ image.height | default: 0 }}}{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%}],{%- endcapture -%}{%- assign wo1_gallery = wo1_gallery | append: wo1_entry -%}{%- endif -%}
+<script type="application/json" id="wo1-gallery">{{ '{' | append: wo1_gallery | append: '"":[]}' }}</script>
 {%- assign wo1_listed_handles = wo1_listed | split: ',' -%}
 {%- if wo1_listed_handles.size > 0 -%}<style>
 {%- assign wo1_catalogue = ${JSON.stringify(catalogue.map(p=>p.id).join(','))} | split: ',' -%}{%- for handle in wo1_catalogue -%}{%- unless wo1_listed_handles contains handle -%}[data-product="{{ handle }}"]{display:none!important}{%- endunless -%}{%- endfor -%}

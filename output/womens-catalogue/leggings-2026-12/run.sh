@@ -1,0 +1,11 @@
+#!/bin/zsh
+# usage: run.sh <name> <garment-front.png> <garment-back.png> <colour words> <hex> <style words>
+S=/private/tmp/claude-501/-Users-kepler-Documents-code-wonofone/c95b4adb-6c2c-455b-bcb8-4452b421b4d3/scratchpad/legs/gen
+name=$1; gf=$2; gb=$3; colour=$4; hex=$5; style=$6
+prompt="Use your built-in image generation tool to create exactly ONE image, then save (copy) the generated PNG to $S/out/$name-model.png and reply with only that path. Do not write code to draw it.
+
+Image spec: identity-preserve apparel catalogue diptych, landscape 2048x1536, two equally sized portrait panels: FRONT view on the LEFT, BACK view on the RIGHT, no divider, no captions or text. Both panels show the SAME real woman from image 1 (front) and image 2 (back): preserve her actual face, features, skin tone, long brown hair, body proportions and build; no slimming, no beauty filter. Full body head to plain white socks, same scale in both panels, eye-level camera, standing neutrally with relaxed arms, like the catalogue framing of image 3 (match image 3's studio, lighting, background colour and pose exactly).
+She wears the leggings shown in image 4 (front) and image 5 (back): $style, colour $colour (approx $hex), matching the exact fabric shade of images 4 and 5. Match the garment exactly: the FRONT is completely plain with no logo; the BACK has the small rounded WO1 logo printed centred on the back of the waistband, exactly as in image 5 (white ink on dark colours, dark ink on light colours). No other logos or text. The leggings must look worn: real body shape, natural fabric tension and soft folds at knees and ankles, matte performance fabric, fully opaque.
+Top: a plain white fitted cropped camisole that ends at the waist so the full waistband is visible front and back; in the back view her hair falls down her back but does not cover the waistband. Back view is genuinely rear-facing. Natural hands and anatomy. Photorealistic ecommerce photography, not CGI. About 6% empty margin above and below each figure."
+codex exec --skip-git-repo-check -s workspace-write -C $S -i $S/ref-front.jpg -i $S/ref-back.jpg -i $S/w06-black-front.webp -i $gf -i $gb -- "$prompt" > $S/logs/$name.log 2>&1
+ls -la $S/out/$name-model.png

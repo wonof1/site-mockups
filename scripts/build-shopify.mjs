@@ -1,5 +1,6 @@
 import {build} from 'esbuild';
-import {readFile,writeFile,mkdir,cp} from 'node:fs/promises';
+import {readFile,writeFile,mkdir,cp,readdir,rename,rm} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
 import {createRequire} from 'node:module';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -47,6 +48,17 @@ for(const p of pages){
 await writeFile(path.join(root,'shopify/pages.json'),JSON.stringify(pages.filter(p=>p.handle!=='home'),null,2)+'\n');
 const css=rewrite(await readFile(path.join(root,'src/app/globals.css'),'utf8'));
 await writeFile(path.join(out,'assets/wo1-storefront.css'),css);
+// Shopify's CDN can keep serving an old copy of an asset after it is
+// replaced, so each build gets a filename from its own contents.
+const assets={};
+for(const name of await readdir(path.join(out,'assets')))if(/^wo1-storefront(-[0-9a-f]{8})?\.(js|css)$/.test(name)){
+  const ext=name.split('.').pop(),file=path.join(out,'assets',name);
+  if(name.startsWith('wo1-storefront.')){
+    const hashed=`wo1-storefront-${createHash('md5').update(await readFile(file)).digest('hex').slice(0,8)}.${ext}`;
+    await rename(file,path.join(out,'assets',hashed));assets[ext]=hashed;
+  }
+}
+for(const name of await readdir(path.join(out,'assets')))if(/^wo1-storefront-[0-9a-f]{8}\.(js|css)$/.test(name)&&!Object.values(assets).includes(name))await rm(path.join(out,'assets',name));
 await writeFile(path.join(out,'layout/wo1.liquid'),`<!doctype html>
 <html lang="{{ request.locale.iso_code }}">
 <head>
@@ -56,9 +68,9 @@ await writeFile(path.join(out,'layout/wo1.liquid'),`<!doctype html>
 <link rel="canonical" href="{{ canonical_url }}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap" rel="stylesheet">
-{{ 'wo1-storefront.css' | asset_url | stylesheet_tag }}
+{{ '${assets.css}' | asset_url | stylesheet_tag }}
 {{ content_for_header }}
-</head><body>{{ content_for_layout }}<script src="{{ 'wo1-storefront.js' | asset_url }}" defer></script></body></html>\n`);
+</head><body>{{ content_for_layout }}<script src="{{ '${assets.js}' | asset_url }}" defer></script></body></html>\n`);
 await writeFile(path.join(out,'sections/wo1-storefront.liquid'),`{% liquid
   assign entry = page.handle | default: 'home'
   if product != blank
@@ -69,7 +81,13 @@ await writeFile(path.join(out,'sections/wo1-storefront.liquid'),`{% liquid
 ${pages.map(p=>`    when '${p.handle}'\n      assign route = '${p.route}'`).join('\n')}
   endcase
 %}
-<div id="wo1-storefront" data-path="{{ route | escape }}">
+{%- comment -%}Shopify's all-products collection leaves out unlisted, draft and archived products, so the storefront shows only what Shopify lists.{%- endcomment -%}
+{%- capture wo1_listed -%}{%- paginate collections.all.products by 250 -%}{%- for listed_product in collections.all.products -%}{{ listed_product.handle }},{%- endfor -%}{%- endpaginate -%}{%- endcapture -%}
+{%- assign wo1_listed_handles = wo1_listed | split: ',' -%}
+{%- if wo1_listed_handles.size > 0 -%}<style>
+{%- assign wo1_catalogue = ${JSON.stringify(catalogue.map(p=>p.id).join(','))} | split: ',' -%}{%- for handle in wo1_catalogue -%}{%- unless wo1_listed_handles contains handle -%}[data-product="{{ handle }}"]{display:none!important}{%- endunless -%}{%- endfor -%}
+</style>{%- endif -%}
+<div id="wo1-storefront" data-path="{{ route | escape }}" data-listed="{{ wo1_listed | escape }}">
 {%- case entry -%}
 ${pages.map(p=>`{%- when '${p.handle}' -%}{% render 'wo1-${p.handle}' %}`).join('\n')}
 {%- else -%}{% render 'wo1-home' %}

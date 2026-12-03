@@ -2,8 +2,7 @@ import { catalogue } from "./catalog";
 
 // A curated cross-section of the collection, with at most two performance tees.
 const railSkus = [
-  "M01-WHITE", "W05-HEATHER-GRAY", "W03-PINK", "M05-BEIGE",
-  "M01-NAVY-BLUE", "W06-BROWN", "W07-BLACK", "U01-CHARCOAL",
+  "M01-WHITE", "M05-LIGHT-GRAY", "M01-NAVY-BLUE", "W06-BROWN",
 ];
 
 export const railSelection = railSkus.map(sku => {

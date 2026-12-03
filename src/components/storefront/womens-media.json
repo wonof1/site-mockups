@@ -5,13 +5,53 @@
     "back": "/storefront/womens/w01-royal-blue-back.webp"
   },
   {
-    "sku": "W04-BLACK",
-    "front": "/storefront/womens/w04-black-front.webp",
-    "back": "/storefront/womens/w04-black-back.webp"
-  },
-  {
     "sku": "W06-BLACK",
     "front": "/storefront/womens/w06-black-front.webp",
     "back": "/storefront/womens/w06-black-back.webp"
+  },
+  {
+    "sku": "W07-BLACK",
+    "front": "/storefront/womens/w07-black-front.webp",
+    "back": "/storefront/womens/w07-black-back.webp"
+  },
+  {
+    "sku": "W07-PINK",
+    "front": "/storefront/womens/w07-pink-front.webp",
+    "back": "/storefront/womens/w07-pink-back.webp"
+  },
+  {
+    "sku": "W07-KHAKI",
+    "front": "/storefront/womens/w07-khaki-front.webp",
+    "back": "/storefront/womens/w07-khaki-back.webp"
+  },
+  {
+    "sku": "W07-LIGHT-PURPLE",
+    "front": "/storefront/womens/w07-light-purple-front.webp",
+    "back": "/storefront/womens/w07-light-purple-back.webp"
+  },
+  {
+    "sku": "W07-CARAMEL",
+    "front": "/storefront/womens/w07-caramel-front.webp",
+    "back": "/storefront/womens/w07-caramel-back.webp"
+  },
+  {
+    "sku": "W07-DARK-GRAY",
+    "front": "/storefront/womens/w07-dark-gray-front.webp",
+    "back": "/storefront/womens/w07-dark-gray-back.webp"
+  },
+  {
+    "sku": "W08-BLACK",
+    "front": "/storefront/womens/w08-black-front.webp",
+    "back": "/storefront/womens/w08-black-back.webp"
+  },
+  {
+    "sku": "W08-GRAY-APRICOT",
+    "front": "/storefront/womens/w08-gray-apricot-front.webp",
+    "back": "/storefront/womens/w08-gray-apricot-back.webp"
+  },
+  {
+    "sku": "W08-PINK",
+    "front": "/storefront/womens/w08-pink-front.webp",
+    "back": "/storefront/womens/w08-pink-back.webp"
   }
 ]

@@ -81,10 +81,10 @@ export const launchStyles = [
     "colours": [
       { name: "Black", hex: "#161618", sku: "M05-BLACK", shopifyId: "68313351029058",
         image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/m05-black-placeholder.jpg?v=1795466042" },
-      { name: "White", hex: "#F4F3EF", sku: "M05-WHITE", shopifyId: "68313710297410",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/m05-white-colour-preview.png?v=1795474765" },
-      { name: "Beige", hex: "#D9CCB5", sku: "M05-BEIGE", shopifyId: "68313710330178",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/m05-beige-colour-preview.png?v=1795474776" }
+      { name: "Flower Gray", hex: "#CDCDCB", sku: "M05-FLOWER-GRAY", shopifyId: "68313710297410",
+        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/wo1-store-products-m05-flower-gray.webp?v=1796250784" },
+      { name: "Light Gray", hex: "#E4DDCD", sku: "M05-LIGHT-GRAY", shopifyId: "68313710330178",
+        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/wo1-store-products-m05-light-gray.webp?v=1796250784" }
     ]
   },
   {
@@ -111,14 +111,8 @@ export const launchStyles = [
     "type": "Tops",
     "priceMinor": 3400,
     "colours": [
-      { name: "Navy Blue", hex: "#1c2238", sku: "W02-NAVY-BLUE", shopifyId: "68313352634690",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/w02-navy-blue-placeholder.jpg?v=1795466053" },
-      { name: "Coffee Brown", hex: "#4a3b34", sku: "W02-COFFEE-BROWN", shopifyId: "68313352667458",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/w02-coffee-brown-placeholder.jpg?v=1795466053" },
       { name: "Black", hex: "#212121", sku: "W02-BLACK", shopifyId: "68313352700226",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/w02-black-placeholder.jpg?v=1795466052" },
-      { name: "White", hex: "#f3f4ef", sku: "W02-WHITE", shopifyId: "68313352732994",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/w02-white-placeholder.jpg?v=1795466052" }
+        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/w02-black-placeholder.jpg?v=1795466052" }
     ]
   },
   {
@@ -130,17 +124,7 @@ export const launchStyles = [
     "priceMinor": 4400,
     "colours": [
       { name: "Black", hex: "#0c0c0c", sku: "W03-BLACK", shopifyId: "68313353126210",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/w03-black-placeholder.jpg?v=1795466056" },
-      { name: "White", hex: "#F4F3EF", sku: "W03-WHITE", shopifyId: "68313710362946",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/w03-white-colour-preview.png?v=1795474781" },
-      { name: "Pink", hex: "#f5dfe2", sku: "W03-PINK", shopifyId: "68313353158978",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/w03-pink-placeholder.jpg?v=1795466056" },
-      { name: "Navy Blue", hex: "#1d2f3d", sku: "W03-NAVY-BLUE", shopifyId: "68313353191746",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/w03-navy-blue-placeholder.jpg?v=1795466056" },
-      { name: "Dark Purple", hex: "#7f7689", sku: "W03-DARK-PURPLE", shopifyId: "68313353224514",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/w03-dark-purple-placeholder.jpg?v=1795466056" },
-      { name: "Dark Brown", hex: "#3f3a34", sku: "W03-DARK-BROWN", shopifyId: "68313353257282",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/w03-dark-brown-placeholder.jpg?v=1795466056" }
+        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/w03-black-placeholder.jpg?v=1795466056" }
     ]
   },
   {
@@ -151,18 +135,8 @@ export const launchStyles = [
     "type": "Tops",
     "priceMinor": 4400,
     "colours": [
-      { name: "Black", hex: "#0c0c0c", sku: "W04-BLACK", shopifyId: "68313353421122",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/w04-black-placeholder.jpg?v=1795466060" },
-      { name: "White", hex: "#F4F3EF", sku: "W04-WHITE", shopifyId: "68313710395714",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/w04-white-colour-preview.png?v=1795474787" },
       { name: "Pink", hex: "#f5dfe2", sku: "W04-PINK", shopifyId: "68313353453890",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/w04-pink-placeholder.jpg?v=1795466060" },
-      { name: "Navy Blue", hex: "#1d2f3d", sku: "W04-NAVY-BLUE", shopifyId: "68313353486658",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/w04-navy-blue-placeholder.jpg?v=1795466060" },
-      { name: "Dark Purple", hex: "#7f7689", sku: "W04-DARK-PURPLE", shopifyId: "68313353519426",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/w04-dark-purple-placeholder.jpg?v=1795466060" },
-      { name: "Dark Brown", hex: "#3f3a34", sku: "W04-DARK-BROWN", shopifyId: "68313353552194",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/w04-dark-brown-placeholder.jpg?v=1795466060" }
+        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/w04-pink-placeholder.jpg?v=1795466060" }
     ]
   },
   {
@@ -173,10 +147,6 @@ export const launchStyles = [
     "type": "Bottoms",
     "priceMinor": 6900,
     "colours": [
-      { name: "Black", hex: "#111417", sku: "W05-BLACK", shopifyId: "68313353781570",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/w05-black-placeholder.jpg?v=1795466065" },
-      { name: "Heather Gray", hex: "#dfddd6", sku: "W05-HEATHER-GRAY", shopifyId: "68313353814338",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/w05-heather-gray-placeholder.jpg?v=1795466065" },
       { name: "Pink", hex: "#f8d5ce", sku: "W05-PINK", shopifyId: "68313353847106",
         image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/w05-pink-placeholder.jpg?v=1795466065" },
       { name: "Brown", hex: "#3c3024", sku: "W05-BROWN", shopifyId: "68313353879874",
@@ -210,15 +180,17 @@ export const launchStyles = [
     "priceMinor": 6900,
     "colours": [
       { name: "Black", hex: "#1d1e20", sku: "W07-BLACK", shopifyId: "68313354338626",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/w07-black-placeholder.jpg?v=1795466074" },
+        image: "/storefront/products/w07-black-front.webp", backImage: "/storefront/products/w07-black-back.webp" },
       { name: "Pink", hex: "#fbdbdc", sku: "W07-PINK", shopifyId: "68313354371394",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/w07-pink-placeholder.jpg?v=1795466074" },
+        image: "/storefront/products/w07-pink-front.webp", backImage: "/storefront/products/w07-pink-back.webp" },
       { name: "Khaki", hex: "#aea294", sku: "W07-KHAKI", shopifyId: "68313354404162",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/w07-khaki-placeholder.jpg?v=1795466074" },
+        image: "/storefront/products/w07-khaki-front.webp", backImage: "/storefront/products/w07-khaki-back.webp" },
       { name: "Light Purple", hex: "#d4c7e5", sku: "W07-LIGHT-PURPLE", shopifyId: "68313354436930",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/w07-light-purple-placeholder.jpg?v=1795466074" },
+        image: "/storefront/products/w07-light-purple-front.webp", backImage: "/storefront/products/w07-light-purple-back.webp" },
       { name: "Caramel", hex: "#9a5f3d", sku: "W07-CARAMEL", shopifyId: "68313354469698",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/w07-caramel-placeholder.jpg?v=1795466074" }
+        image: "/storefront/products/w07-caramel-front.webp", backImage: "/storefront/products/w07-caramel-back.webp" },
+      { name: "Dark Gray", hex: "#566069", sku: "W07-DARK-GRAY", shopifyId: "68686459863362",
+        image: "/storefront/products/w07-dark-gray-front.webp", backImage: "/storefront/products/w07-dark-gray-back.webp" }
     ]
   },
   {
@@ -230,15 +202,11 @@ export const launchStyles = [
     "priceMinor": 5900,
     "colours": [
       { name: "Black", hex: "#18181a", sku: "W08-BLACK", shopifyId: "68313354666306",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/w08-black-placeholder.jpg?v=1795466078" },
+        image: "/storefront/products/w08-black-front.webp", backImage: "/storefront/products/w08-black-back.webp" },
+      { name: "Gray Apricot", hex: "#ece9da", sku: "W08-GRAY-APRICOT", shopifyId: "68686458945858",
+        image: "/storefront/products/w08-gray-apricot-front.webp", backImage: "/storefront/products/w08-gray-apricot-back.webp" },
       { name: "Pink", hex: "#f5d7d9", sku: "W08-PINK", shopifyId: "68313354699074",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/w08-pink-placeholder.jpg?v=1795466078" },
-      { name: "Khaki", hex: "#e4ceb6", sku: "W08-KHAKI", shopifyId: "68313354731842",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/w08-khaki-placeholder.jpg?v=1795466078" },
-      { name: "Light Purple", hex: "#CEBEDB", sku: "W08-LIGHT-PURPLE", shopifyId: "68313710428482",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/w08-light-purple-colour-preview.png?v=1795474792" },
-      { name: "Caramel", hex: "#ba744c", sku: "W08-CARAMEL", shopifyId: "68313354764610",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/w08-caramel-placeholder.jpg?v=1795466078" }
+        image: "/storefront/products/w08-pink-front.webp", backImage: "/storefront/products/w08-pink-back.webp" }
     ]
   },
   {
@@ -250,13 +218,7 @@ export const launchStyles = [
     "priceMinor": 3800,
     "colours": [
       { name: "Black", hex: "#222222", sku: "U01-BLACK", shopifyId: "68313355223362",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/u01-black-placeholder.jpg?v=1795466083" },
-      { name: "White", hex: "#f6f6f8", sku: "U01-WHITE", shopifyId: "68313355256130",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/u01-white-placeholder.jpg?v=1795466083" },
-      { name: "Dark Blue", hex: "#1a202e", sku: "U01-DARK-BLUE", shopifyId: "68313355288898",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/u01-dark-blue-placeholder.jpg?v=1795466083" },
-      { name: "Charcoal", hex: "#4f5052", sku: "U01-CHARCOAL", shopifyId: "68313355321666",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/u01-charcoal-placeholder.jpg?v=1795466083" }
+        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/u01-black-placeholder.jpg?v=1795466083" }
     ]
   },
   {
@@ -268,13 +230,7 @@ export const launchStyles = [
     "priceMinor": 3700,
     "colours": [
       { name: "Black", hex: "#1b1c1e", sku: "U02-BLACK", shopifyId: "68313355485506",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/u02-black-placeholder.jpg?v=1795466086" },
-      { name: "White", hex: "#f3f3f3", sku: "U02-WHITE", shopifyId: "68313355518274",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/u02-white-placeholder.jpg?v=1795466086" },
-      { name: "Dark Blue", hex: "#273447", sku: "U02-DARK-BLUE", shopifyId: "68313710461250",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/u02-dark-blue-colour-preview.png?v=1795474798" },
-      { name: "Charcoal", hex: "#515256", sku: "U02-CHARCOAL", shopifyId: "68313710494018",
-        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/u02-charcoal-colour-preview.png?v=1795474804" }
+        image: "https://cdn.shopify.com/s/files/1/1050/9038/4194/files/u02-black-placeholder.jpg?v=1795466086" }
     ]
   }
 ] as const;

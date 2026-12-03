@@ -269,7 +269,7 @@ html.reduced .rail-sway{animation:none}
 .launch-rail-track .picture { height: auto; aspect-ratio: 4 / 5; }
 
 /* Collection 001 polish: one photo frame, labelled placeholders, legible hero, shared motion. */
-:root{--photo-bg:#f3f2ef;--muted:#5d646b;--ease:cubic-bezier(.22,.8,.2,1)}
+:root{--photo-bg:#e9e8ec;--muted:#5d646b;--ease:cubic-bezier(.22,.8,.2,1)}
 
 /* Hero: scrims keep header links and the caption legible over the photograph. */
 .hero:before{content:"";position:absolute;inset:auto 0 0;height:55%;background:linear-gradient(to top,rgba(6,16,11,.66),rgba(6,16,11,.3) 45%,rgba(6,16,11,0));pointer-events:none;z-index:1}

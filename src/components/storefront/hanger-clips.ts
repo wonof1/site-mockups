@@ -34,7 +34,7 @@ export const hangerClips: Record<string, RotationClip> = {
     "backAvailable": false,
     "scale": 0.82
   },
-  "M05-BEIGE": {
+  "M05-LIGHT-GRAY": {
     "src": "/storefront/hanger-rotations/rail/m05-beige.mp4",
     "posters": {
       "front": "/storefront/hanger-rotations/rail/m05-beige-front.webp",

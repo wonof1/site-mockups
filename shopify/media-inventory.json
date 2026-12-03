@@ -155,9 +155,9 @@
     "bytes": 130496
   },
   {
-    "path": "/storefront/products/m05-beige.webp",
-    "filename": "wo1-store-products-m05-beige.webp",
-    "bytes": 103210
+    "path": "/storefront/products/m05-light-gray.webp",
+    "filename": "wo1-store-products-m05-light-gray.webp",
+    "bytes": 34984
   },
   {
     "path": "/storefront/products/m05-black.webp",
@@ -165,9 +165,9 @@
     "bytes": 49278
   },
   {
-    "path": "/storefront/products/m05-white.webp",
-    "filename": "wo1-store-products-m05-white.webp",
-    "bytes": 61126
+    "path": "/storefront/products/m05-flower-gray.webp",
+    "filename": "wo1-store-products-m05-flower-gray.webp",
+    "bytes": 152922
   },
   {
     "path": "/storefront/products/u01-charcoal.webp",
@@ -335,54 +335,94 @@
     "bytes": 47688
   },
   {
-    "path": "/storefront/products/w07-black.webp",
-    "filename": "wo1-store-products-w07-black.webp",
-    "bytes": 24250
+    "path": "/storefront/products/w07-black-back.webp",
+    "filename": "wo1-store-products-w07-black-back-3d.webp",
+    "bytes": 16064
   },
   {
-    "path": "/storefront/products/w07-caramel.webp",
-    "filename": "wo1-store-products-w07-caramel.webp",
-    "bytes": 42350
+    "path": "/storefront/products/w07-black-front.webp",
+    "filename": "wo1-store-products-w07-black-front-3d.webp",
+    "bytes": 15468
   },
   {
-    "path": "/storefront/products/w07-khaki.webp",
-    "filename": "wo1-store-products-w07-khaki.webp",
-    "bytes": 30522
+    "path": "/storefront/products/w07-caramel-back.webp",
+    "filename": "wo1-store-products-w07-caramel-back-3d.webp",
+    "bytes": 25254
   },
   {
-    "path": "/storefront/products/w07-light-purple.webp",
-    "filename": "wo1-store-products-w07-light-purple.webp",
-    "bytes": 27414
+    "path": "/storefront/products/w07-caramel-front.webp",
+    "filename": "wo1-store-products-w07-caramel-front-3d.webp",
+    "bytes": 24284
   },
   {
-    "path": "/storefront/products/w07-pink.webp",
-    "filename": "wo1-store-products-w07-pink.webp",
-    "bytes": 23288
+    "path": "/storefront/products/w07-dark-gray-back.webp",
+    "filename": "wo1-store-products-w07-dark-gray-back-3d.webp",
+    "bytes": 17448
   },
   {
-    "path": "/storefront/products/w08-black.webp",
-    "filename": "wo1-store-products-w08-black.webp",
-    "bytes": 21804
+    "path": "/storefront/products/w07-dark-gray-front.webp",
+    "filename": "wo1-store-products-w07-dark-gray-front-3d.webp",
+    "bytes": 17476
   },
   {
-    "path": "/storefront/products/w08-caramel.webp",
-    "filename": "wo1-store-products-w08-caramel.webp",
-    "bytes": 32586
+    "path": "/storefront/products/w07-khaki-back.webp",
+    "filename": "wo1-store-products-w07-khaki-back-3d.webp",
+    "bytes": 18178
   },
   {
-    "path": "/storefront/products/w08-khaki.webp",
-    "filename": "wo1-store-products-w08-khaki.webp",
-    "bytes": 31314
+    "path": "/storefront/products/w07-khaki-front.webp",
+    "filename": "wo1-store-products-w07-khaki-front-3d.webp",
+    "bytes": 18668
   },
   {
-    "path": "/storefront/products/w08-light-purple.webp",
-    "filename": "wo1-store-products-w08-light-purple.webp",
-    "bytes": 49270
+    "path": "/storefront/products/w07-light-purple-back.webp",
+    "filename": "wo1-store-products-w07-light-purple-back-3d.webp",
+    "bytes": 14702
   },
   {
-    "path": "/storefront/products/w08-pink.webp",
-    "filename": "wo1-store-products-w08-pink.webp",
-    "bytes": 23162
+    "path": "/storefront/products/w07-light-purple-front.webp",
+    "filename": "wo1-store-products-w07-light-purple-front-3d.webp",
+    "bytes": 15140
+  },
+  {
+    "path": "/storefront/products/w07-pink-back.webp",
+    "filename": "wo1-store-products-w07-pink-back-3d.webp",
+    "bytes": 15150
+  },
+  {
+    "path": "/storefront/products/w07-pink-front.webp",
+    "filename": "wo1-store-products-w07-pink-front-3d.webp",
+    "bytes": 15688
+  },
+  {
+    "path": "/storefront/products/w08-black-back.webp",
+    "filename": "wo1-store-products-w08-black-back-3d.webp",
+    "bytes": 14370
+  },
+  {
+    "path": "/storefront/products/w08-black-front.webp",
+    "filename": "wo1-store-products-w08-black-front-3d.webp",
+    "bytes": 13846
+  },
+  {
+    "path": "/storefront/products/w08-gray-apricot-back.webp",
+    "filename": "wo1-store-products-w08-gray-apricot-back-3d.webp",
+    "bytes": 12976
+  },
+  {
+    "path": "/storefront/products/w08-gray-apricot-front.webp",
+    "filename": "wo1-store-products-w08-gray-apricot-front-3d.webp",
+    "bytes": 13584
+  },
+  {
+    "path": "/storefront/products/w08-pink-back.webp",
+    "filename": "wo1-store-products-w08-pink-back-3d.webp",
+    "bytes": 13838
+  },
+  {
+    "path": "/storefront/products/w08-pink-front.webp",
+    "filename": "wo1-store-products-w08-pink-front-3d.webp",
+    "bytes": 14328
   },
   {
     "path": "/storefront/shoot/boxy-black-wo1-back.webp",
@@ -548,6 +588,96 @@
     "path": "/storefront/womens/w06-black-front.webp",
     "filename": "wo1-store-womens-w06-black-front.webp",
     "bytes": 22108
+  },
+  {
+    "path": "/storefront/womens/w07-black-back.webp",
+    "filename": "wo1-store-womens-w07-black-back.webp",
+    "bytes": 20896
+  },
+  {
+    "path": "/storefront/womens/w07-black-front.webp",
+    "filename": "wo1-store-womens-w07-black-front.webp",
+    "bytes": 20166
+  },
+  {
+    "path": "/storefront/womens/w07-caramel-back.webp",
+    "filename": "wo1-store-womens-w07-caramel-back.webp",
+    "bytes": 23522
+  },
+  {
+    "path": "/storefront/womens/w07-caramel-front.webp",
+    "filename": "wo1-store-womens-w07-caramel-front.webp",
+    "bytes": 22480
+  },
+  {
+    "path": "/storefront/womens/w07-dark-gray-back.webp",
+    "filename": "wo1-store-womens-w07-dark-gray-back.webp",
+    "bytes": 22744
+  },
+  {
+    "path": "/storefront/womens/w07-dark-gray-front.webp",
+    "filename": "wo1-store-womens-w07-dark-gray-front.webp",
+    "bytes": 21320
+  },
+  {
+    "path": "/storefront/womens/w07-khaki-back.webp",
+    "filename": "wo1-store-womens-w07-khaki-back.webp",
+    "bytes": 19616
+  },
+  {
+    "path": "/storefront/womens/w07-khaki-front.webp",
+    "filename": "wo1-store-womens-w07-khaki-front.webp",
+    "bytes": 19150
+  },
+  {
+    "path": "/storefront/womens/w07-light-purple-back.webp",
+    "filename": "wo1-store-womens-w07-light-purple-back.webp",
+    "bytes": 18218
+  },
+  {
+    "path": "/storefront/womens/w07-light-purple-front.webp",
+    "filename": "wo1-store-womens-w07-light-purple-front.webp",
+    "bytes": 17458
+  },
+  {
+    "path": "/storefront/womens/w07-pink-back.webp",
+    "filename": "wo1-store-womens-w07-pink-back.webp",
+    "bytes": 20044
+  },
+  {
+    "path": "/storefront/womens/w07-pink-front.webp",
+    "filename": "wo1-store-womens-w07-pink-front.webp",
+    "bytes": 19828
+  },
+  {
+    "path": "/storefront/womens/w08-black-back.webp",
+    "filename": "wo1-store-womens-w08-black-back.webp",
+    "bytes": 20224
+  },
+  {
+    "path": "/storefront/womens/w08-black-front.webp",
+    "filename": "wo1-store-womens-w08-black-front.webp",
+    "bytes": 18934
+  },
+  {
+    "path": "/storefront/womens/w08-gray-apricot-back.webp",
+    "filename": "wo1-store-womens-w08-gray-apricot-back.webp",
+    "bytes": 19158
+  },
+  {
+    "path": "/storefront/womens/w08-gray-apricot-front.webp",
+    "filename": "wo1-store-womens-w08-gray-apricot-front.webp",
+    "bytes": 18430
+  },
+  {
+    "path": "/storefront/womens/w08-pink-back.webp",
+    "filename": "wo1-store-womens-w08-pink-back.webp",
+    "bytes": 22870
+  },
+  {
+    "path": "/storefront/womens/w08-pink-front.webp",
+    "filename": "wo1-store-womens-w08-pink-front.webp",
+    "bytes": 20562
   },
   {
     "path": "/storefront/hanger-rotations/rail/m01-navy-blue-back.webp",

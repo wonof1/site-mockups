@@ -44,14 +44,14 @@ function suggestions(cart: Cart | null) {
   const anchor = cart?.items.map(item => productFor(item.handle)).find(Boolean);
   if (!cart || !anchor) return [];
   const owned = new Set(cart.items.map(item => item.handle));
-  const ownedCategories = new Set(cart.items.map(item => productFor(item.handle)?.category));
-  const order = pairs[anchor.category] ?? [];
-  const rank = (product: Product) => { const index = order.indexOf(product.category); return index < 0 ? 99 : index; };
+  const ownedCategories = new Set(cart.items.map(item => productFor(item.handle)?.kind));
+  const order = pairs[anchor.kind] ?? [];
+  const rank = (product: Product) => { const index = order.indexOf(product.kind); return index < 0 ? 99 : index; };
   return catalogue
-    .filter(product => !owned.has(product.id) && !ownedCategories.has(product.category) && rank(product) < 99)
+    .filter(product => !owned.has(product.id) && !ownedCategories.has(product.kind) && rank(product) < 99)
     .filter(product => product.audience === anchor.audience || product.audience === "Unisex" || anchor.audience === "Unisex")
     .sort((a, b) => rank(a) - rank(b))
-    .filter((product, index, list) => list.findIndex(other => other.category === product.category) === index)
+    .filter((product, index, list) => list.findIndex(other => other.kind === product.kind) === index)
     .slice(0, 2);
 }
 

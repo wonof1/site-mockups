@@ -22,8 +22,8 @@ function load(file) {
 const { catalogue } = load(resolve(root, 'src/components/storefront/catalog.ts'));
 assert.equal(catalogue.length, 15, 'Keep the brief’s 15 underlying styles');
 const variants = catalogue.flatMap(p => p.variants);
-assert.equal(variants.length, 60);
-assert.equal(new Set(variants.map(v => v.sku)).size, 60);
+assert.equal(variants.length, 38);
+assert.equal(new Set(variants.map(v => v.sku)).size, 38);
 for (const variant of variants) {
   assert(variant.photos.length, `${variant.sku}: gallery missing`);
   for (const photo of variant.photos) {
@@ -40,4 +40,4 @@ for (const [sku, mark] of [['U01-BLACK', 'wo1'], ['U02-BLACK', 'wordmark']]) {
 }
 const shorts = variants.find(v => v.sku === 'M02-BLACK');
 assert(shorts.image.includes('m02-black-front-retouched'), 'Wordmark shorts should show the edited shoot photo without the compression layer');
-console.log('Passed: 15 styles, 60 unique colour variants; all gallery files present; no placeholders or layered shorts; confirmed boxy photos.');
+console.log('Passed: 15 styles, 38 unique colour variants; all gallery files present; no placeholders or layered shorts; confirmed boxy photos.');

@@ -174,7 +174,7 @@ export default function Storefront({ buyOptions = [] }: { buyOptions?: BuyOption
     const boxyStyles = items.filter(p => p.audience === "Unisex");
     return <section className="collection">
       <Breadcrumb>{category ? <><Link href={`/${dept}`}>{title(dept)}</Link><span aria-hidden="true">/</span><span aria-current="page">{category}</span></> : <span aria-current="page">{title(dept)}</span>}</Breadcrumb>
-      <div className="collection-heading"><h1>{category || title(dept)}</h1><p>{category === "Tanks" ? "1 style · 2 logo options" : ownStyles.length && boxyStyles.length ? `${ownStyles.length} styles · ${boxyStyles.length} unisex` : `${items.length} ${items.length === 1 ? "style" : "styles"}`}</p></div>
+      <div className="collection-heading"><h1>{category || title(dept)}</h1><p>{ownStyles.length && boxyStyles.length ? `${ownStyles.length} styles · ${boxyStyles.length} unisex` : `${items.length} ${items.length === 1 ? "style" : "styles"}`}</p></div>
       <nav className="categories" aria-label={`${title(dept)} categories`}><Link href={`/${dept}`} aria-current={!category ? "page" : undefined}>All {dept}</Link>{categories.map(c => <Link key={c} href={categoryUrl(dept, c)} aria-current={c === category ? "page" : undefined}>{c}</Link>)}</nav>
       <label className="mobile-filter"><select aria-label={`${title(dept)} category`} value={categoryUrl(dept, category)} onChange={e => { router.push(e.target.value, { scroll: false }); }}><option value={`/${dept}`}>All {dept}</option>{categories.map(c => <option key={c} value={categoryUrl(dept, c)}>{c}</option>)}</select></label>
       {ownStyles.length > 0 && <div className="products">{ownStyles.filter(p => p.styleId !== "w04").map(p => card(p, dept))}</div>}

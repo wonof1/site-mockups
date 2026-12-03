@@ -47,10 +47,10 @@ function App() {
 // means the theme couldn't read it, so every product stays visible.
 const listed=root?.dataset.listed?.split(',').filter(Boolean);
 if(listed?.length)setListedProducts(listed);
-// Products tagged wo1-gallery bring their own photos from Shopify.
+// Catalogue products bring their own photos from Shopify.
 try{
   const galleries=JSON.parse(document.getElementById('wo1-gallery')?.textContent||'{}');
-  delete galleries[''];
+  for(const handle of Object.keys(galleries))if(!Array.isArray(galleries[handle]?.images))delete galleries[handle];
   if(Object.keys(galleries).length)setShopifyGalleries(galleries);
 }catch{}
 if(root)hydrateRoot(root,<App/>);

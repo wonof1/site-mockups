@@ -1,11 +1,15 @@
 import { useSyncExternalStore } from "react";
 import type { ProductPhoto } from "./shoot-media";
 
-// Product photos straight from Shopify, for products tagged `wo1-gallery`.
+// Product photos straight from Shopify for every catalogue product. A colour
+// with no photos in Shopify keeps its built-in catalogue photos.
 // The Shopify theme fills this in; null means no Shopify photos (local dev,
 // the build's pre-render), so the built-in catalogue photos show.
 export type ShopifyImage = { src: string; alt: string; width: number; height: number };
-type Galleries = Readonly<Record<string, ShopifyImage[]>>;
+// `colours` is the product's colour list in Shopify, which can include colours
+// the site doesn't sell yet; their photos are left out rather than shared.
+export type ShopifyGallery = { colours: string[]; images: ShopifyImage[] };
+type Galleries = Readonly<Record<string, ShopifyGallery>>;
 
 let galleries: Galleries | null = null;
 const listeners = new Set<() => void>();
@@ -46,7 +50,9 @@ function colourOf(image: ShopifyImage, colours: string[]) {
 
 function toPhoto(image: ShopifyImage): ProductPhoto {
   const text = words(`${image.alt} ${fileName(image.src)}`);
-  const view = text.includes(" back ") ? "back" : text.includes(" front ") ? "front" : undefined;
+  // The last "front" or "back" wins, so "Cross-Back Tank, Pink, front" is a front.
+  const back = text.lastIndexOf(" back "), front = text.lastIndexOf(" front ");
+  const view = back < 0 && front < 0 ? undefined : back > front ? "back" : "front";
   // Square shots on a plain background sit inset like other garment renders;
   // taller photos are treated as on-model and fill the frame.
   const garment = image.width && image.height ? image.width / image.height >= 0.9 : true;
@@ -54,13 +60,15 @@ function toPhoto(image: ShopifyImage): ProductPhoto {
 }
 
 // This colour's photos in Shopify's media order, followed by any photos that
-// don't name a colour (shared shots, size charts).
-export function shopifyPhotos(images: ShopifyImage[] | undefined, colours: string[], colour: string) {
-  if (!images?.length) return [];
+// don't name a colour (shared shots, size charts). Photos naming another
+// colour, including one only Shopify has, are left out.
+export function shopifyPhotos(gallery: ShopifyGallery | undefined, colours: string[], colour: string) {
+  if (!gallery?.images.length) return [];
+  const known = [...new Set([...colours, ...gallery.colours])];
   const own: ShopifyImage[] = [], shared: ShopifyImage[] = [];
-  for (const image of images) {
-    const match = colourOf(image, colours);
-    if (match === colour) own.push(image);
+  for (const image of gallery.images) {
+    const match = colourOf(image, known);
+    if (match && words(match) === words(colour)) own.push(image);
     else if (!match) shared.push(image);
   }
   return own.length ? [...own, ...shared].map(toPhoto) : [];

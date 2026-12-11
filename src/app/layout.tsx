@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { StorePreferences } from "@/components/storefront/StorePreferences";
 import "./globals.css";
+import "./collection-grid.css";
 import Arrival from "@/components/storefront/Arrival";
 import { arrivalBootstrap } from "@/components/storefront/arrival-bootstrap";
 export const metadata: Metadata = {

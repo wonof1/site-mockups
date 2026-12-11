@@ -70,6 +70,7 @@ await writeFile(path.join(out,'layout/wo1.liquid'),`<!doctype html>
 <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap" rel="stylesheet">
 {{ '${assets.css}' | asset_url | stylesheet_tag }}
 {{ content_for_header }}
+<script src="{{ 'wo1-route-events.js' | asset_url }}" defer></script>
 </head><body>{{ content_for_layout }}<script src="{{ '${assets.js}' | asset_url }}" defer></script></body></html>\n`);
 await writeFile(path.join(out,'sections/wo1-storefront.liquid'),`{% liquid
   assign entry = page.handle | default: 'home'

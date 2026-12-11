@@ -52,3 +52,11 @@ Supplier product pages and the shipping calculator show fabric GSM and first/add
 - `node scripts/check-catalogue-media.mjs`
 - `npm run build:shopify`
 - Shopify Liquid validation against the full theme, merging its actual locales and retaining its existing dependency snippets. The recorded run passed all 28 authored Liquid/template files with performance warnings about externally hosted Google Fonts and static CDN image markup.
+
+## PostHog analytics
+
+The Shopify custom pixel sends page views, product views, confirmed cart additions, checkout starts and completed checkouts to the Won of One PostHog project (639134). Filter events by `source = shopify_storefront`. The pixel uses Shopify's anonymous client ID and analytics permission. Only public catalogue paths and selected commerce fields are sent. The public project token can ingest events and grants no read access.
+
+1. In Shopify Admin, open **Settings → Customer events**. Add a custom pixel named **WO1 PostHog**, or update the existing pixel with that name. Paste the contents of [posthog.js](customer-events/posthog.js). Set **Customer privacy → Permission** to **Required** and select **Analytics**. Save and connect the pixel.
+2. To capture links that change the catalogue without reloading, upload `assets/wo1-route-events.js` from the theme overlay and add its script tag from `layout/wo1.liquid` to the corresponding live layout after `content_for_header`. Preserve the live JS and CSS filenames when applying this one-line change.
+3. Use Shopify Pixel Helper in a fresh browser session. With analytics allowed, open a collection, visit a product through a catalogue link, add an available size and open checkout. In PostHog Live events, confirm the page paths, product handle, variant and checkout start. With analytics declined, verify that the pixel sends no requests. A completed checkout can be verified with a Shopify test order.

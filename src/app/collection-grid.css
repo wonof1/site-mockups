@@ -1,0 +1,22 @@
+/* Balance the last collection rows while keeping products in catalogue order. */
+@media (width > 1000px) {
+  /* Five remaining styles fit as three plus two. Earlier rows stay four across. */
+  .collection .products:has(> :last-child:nth-child(4n + 5)) {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    > .product-card { grid-column: span 3; }
+    > .product-card:nth-last-child(-n + 5) { grid-column: span 4; }
+  }
+}
+@media (650px < width <= 1000px) {
+  /* Four remaining styles fit as two pairs. Earlier rows stay three across. */
+  .collection .products:has(> :last-child:nth-child(3n + 4)) {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    > .product-card { grid-column: span 2; }
+    > .product-card:nth-last-child(-n + 4) { grid-column: span 3; }
+  }
+}
+@media (max-width: 650px) {
+  .collection .products:has(> :last-child:nth-child(2n + 3)) > .product-card:first-child {
+    grid-column: 1 / -1;
+  }
+}
